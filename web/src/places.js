@@ -1,0 +1,23 @@
+// Where each destination sits on the world map: flag code, longitude and latitude of its flag, and its name in the map data.
+export const places = {
+  egypt: ['eg', 30.2, 27.2], india: ['in', 78.2, 21.8],
+  france: ['fr', 2.4, 46.8], italy: ['it', 10.6, 44.9], uk: ['gb', -1.6, 52.7, 'United Kingdom'], spain: ['es', -3.7, 40.2], germany: ['de', 10.3, 51.4],
+  netherlands: ['nl', 5.3, 52.5], greece: ['gr', 22.4, 39.2], switzerland: ['ch', 7.6, 46.8], portugal: ['pt', -8.2, 39.6], austria: ['at', 14.3, 47.5],
+  ireland: ['ie', -8, 53.2], belgium: ['be', 4.2, 50.8], luxembourg: ['lu', 6.1, 49.7], denmark: ['dk', 9.4, 56], sweden: ['se', 15.2, 61.6], norway: ['no', 8.8, 61],
+  finland: ['fi', 26.2, 63.4], iceland: ['is', -18.6, 65], estonia: ['ee', 25.8, 58.8], latvia: ['lv', 25.2, 56.9], lithuania: ['lt', 23.9, 55.3],
+  poland: ['pl', 19.3, 52.1], czechia: ['cz', 15.2, 49.8], slovakia: ['sk', 19.4, 48.7], hungary: ['hu', 19.3, 47.1], slovenia: ['si', 14.7, 46],
+  croatia: ['hr', 16.3, 45], bosnia: ['ba', 17.9, 44.1, 'Bosnia and Herz.'], serbia: ['rs', 20.8, 44.2], montenegro: ['me', 19.1, 42.8], albania: ['al', 20, 41.1],
+  'north-macedonia': ['mk', 21.8, 41.4, 'Macedonia'], kosovo: ['xk', 20.9, 42.7], bulgaria: ['bg', 25.2, 42.7], romania: ['ro', 24.9, 45.9],
+  ukraine: ['ua', 31.4, 49.1], moldova: ['md', 28.5, 47.2], belarus: ['by', 28, 53.6], russia: ['ru', 44, 57.5], vatican: ['va', 12.45, 41.9],
+  monaco: ['mc', 7.42, 43.73], 'san-marino': ['sm', 12.46, 43.5], andorra: ['ad', 1.55, 42.55], liechtenstein: ['li', 9.55, 47.15], malta: ['mt', 14.4, 35.9], cyprus: ['cy', 33.1, 35],
+  turkey: ['tr', 33.6, 39.2], georgia: ['ge', 43.4, 42.2], armenia: ['am', 44.7, 40.4], azerbaijan: ['az', 48, 40.4], kazakhstan: ['kz', 67.5, 48.3],
+  china: ['cn', 104, 35], japan: ['jp', 138.2, 36.4], 'south-korea': ['kr', 127.9, 36.4], thailand: ['th', 101.2, 15.8], vietnam: ['vn', 107.8, 15.4],
+  indonesia: ['id', 113.6, -1], cambodia: ['kh', 105, 12.4], nepal: ['np', 84, 28.3], 'sri-lanka': ['lk', 80.7, 7.6], singapore: ['sg', 103.8, 1.35],
+  uae: ['ae', 54.4, 24, 'United Arab Emirates'], jordan: ['jo', 36.6, 31.1],
+  morocco: ['ma', -6.6, 31.8], kenya: ['ke', 37.9, 0.6], tanzania: ['tz', 34.8, -6.3], 'south-africa': ['za', 23.7, -30], ethiopia: ['et', 39.3, 8.9], madagascar: ['mg', 46.7, -19.4],
+  usa: ['us', -100, 39.6, 'United States of America'], canada: ['ca', -106, 57], mexico: ['mx', -102.5, 23.9], cuba: ['cu', -79, 22], peru: ['pe', -75, -9.6],
+  guatemala: ['gt', -90.4, 15.6], belize: ['bz', -88.6, 17.3], honduras: ['hn', -86.6, 14.9], 'el-salvador': ['sv', -88.9, 13.7], nicaragua: ['ni', -85, 12.9],
+  'costa-rica': ['cr', -84, 9.9], panama: ['pa', -80.2, 8.6], jamaica: ['jm', -77.3, 18.1], haiti: ['ht', -72.7, 19], 'dominican-republic': ['do', -70.2, 18.9, 'Dominican Rep.'],
+  venezuela: ['ve', -65.8, 7.4], ecuador: ['ec', -78.4, -1.4], bolivia: ['bo', -64.6, -16.8], paraguay: ['py', -58.2, -23.2], uruguay: ['uy', -56, -32.8],
+  brazil: ['br', -52, -10], argentina: ['ar', -65.2, -35], chile: ['cl', -71.2, -29], colombia: ['co', -73.2, 4], australia: ['au', 134, -25], 'new-zealand': ['nz', 172.4, -42],
+};

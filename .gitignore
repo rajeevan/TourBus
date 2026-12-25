@@ -1,0 +1,6 @@
+# The signing key stays out of the repository. See "Releases" in README.md.
+*.keystore
+*.jks
+# Written by web/build.mjs
+android/app/src/main/assets/index.html
+.DS_Store

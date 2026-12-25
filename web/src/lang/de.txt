@@ -1,0 +1,596 @@
+# egypt|Ägypten|Pyramiden, der Nil und versunkene Tempel|giza=Gizeh;nile=Nilstraße;desert=Wüstenstraße;luxor=Luxor;colossi=Kolossstraße;coast=Alexandria
+pyramid|Große Pyramide|Sie wurde vor etwa 4.500 Jahren für König Cheops gebaut. Rund 3.800 Jahre lang war sie das höchste Bauwerk der Erde.
+sphinx|Große Sphinx|Sie wurde aus einem einzigen Kalksteinrücken gehauen und ist etwa 73 Meter lang.
+nile|Feluken auf dem Nil|Diese Segelboote fahren mit dem Nordwind flussaufwärts und treiben dann mit der Strömung zurück.
+philae|Tempel von Philae|Dieser Isis-Tempel wurde Block für Block auf eine höhere Insel versetzt, um ihn vor dem steigenden Wasser zu retten.
+step|Stufenpyramide|Sie wurde für König Djoser gebaut und ist die älteste Pyramide Ägyptens.
+bent|Knickpyramide|Die Baumeister änderten auf halber Höhe die Neigung. So bekam sie ihre seltsame Form.
+karnak|Tempel von Karnak|Eine fast 3 Kilometer lange Allee aus Sphinxen verband ihn mit dem Luxor-Tempel.
+kings|Tal der Könige|Hier liegen mehr als 60 Gräber versteckt. Das von Tutanchamun wurde 1922 gefunden.
+colossi|Memnonkolosse|Im Altertum hieß es, eine dieser Statuen singe bei Sonnenaufgang.
+siwa|Oase Siwa|Quellen halten diese grüne Insel am Leben, weit draußen in der Westlichen Wüste.
+abu|Abu Simbel|Zweimal im Jahr scheint die aufgehende Sonne bis ganz nach hinten auf die Statuen.
+lighthouse|Leuchtturm von Alexandria|Er war eines der sieben Weltwunder und wies Schiffen weit über tausend Jahre lang den Weg.
+# india|Indien|Paläste, Teehügel und das Taj Mahal|delhi=Delhi;rajasthan=Rajasthan;ganges=Gangesstraße;agra=Agra;mumbai=Mumbai-Straße;hampi=Hampi;madurai=Tempelstraße;munnar=Teehügel;kerala=Kerala
+indiagate|India Gate|Dieser 42 Meter hohe Bogen in Delhi erinnert an indische Soldaten, die im Ersten Weltkrieg und danach starben.
+qutub|Qutub Minar|Der Bau dieses Ziegelturms begann vor mehr als 800 Jahren. Er ist etwa 73 Meter hoch.
+hawa|Hawa Mahal|Der Palast der Winde hat 953 kleine Fenster, durch die eine kühle Brise weht.
+amber|Fort Amber|Drinnen gibt es einen Saal voller kleiner Spiegel. Er soll schon im Licht einer einzigen Kerze funkeln.
+varanasi|Varanasi|Mehr als 80 Treppen, Ghats genannt, führen hier hinunter zum Ganges.
+golden|Goldener Tempel|Der heiligste Ort der Sikhs. Seine Küche gibt jeden Tag allen Menschen kostenlos zu essen.
+taj|Taj Mahal|Kaiser Shah Jahan ließ es zur Erinnerung an seine Frau Mumtaz Mahal bauen.
+gateway|Gateway of India|Dieser Bogen von 1924 begrüßte Menschen, die mit dem Schiff in Mumbai ankamen.
+chariot|Steinwagen von Hampi|Er sieht aus, als könnte er losrollen. In Wahrheit ist er ein kleiner Tempel aus Stein.
+meenakshi|Minakshi-Tempel|Tausende bemalte Figuren bedecken die Türme dieses Tempels in Madurai.
+tea|Teehügel von Munnar|Hier wächst Tee auf etwa 1.600 Metern Höhe, wo die Luft kühl und neblig ist.
+kerala|Backwaters von Kerala|Hausboote wie diese brachten früher Reis über die Kanäle und Seen.
+# france|Frankreich|Schlösser, Lavendel und der Eiffelturm
+fr-arc|Triumphbogen|Napoleon gab diesen Bogen 1806 in Auftrag. Der Bau dauerte dreißig Jahre.
+fr-michel|Mont-Saint-Michel|Bei Flut umgibt das Meer diese Abtei. Bei Ebbe kannst du um sie herumlaufen.
+fr-chambord|Schloss Chambord|Dieses Jagdschloss hat eine berühmte Doppeltreppe. Zwei Menschen können hinaufsteigen, ohne sich zu begegnen.
+fr-notredame|Notre-Dame de Paris|2019 wurde diese Kathedrale durch ein Feuer beschädigt. Im Dezember 2024 öffnete sie wieder.
+fr-eiffel|Eiffelturm|Er wurde für eine Weltausstellung im Jahr 1889 gebaut und sollte nur zwanzig Jahre stehen bleiben.
+# italy|Italien|Schiefe Türme, Gondeln und Gladiatoren
+it-pisa|Schiefer Turm von Pisa|Er neigte sich schon während des Baus, weil der Boden auf einer Seite weich ist.
+it-venice|Venedig|Venedig steht auf mehr als hundert kleinen Inseln. Die Straßen sind dort Kanäle.
+it-florence|Dom von Florenz|Die Kuppel von 1436 ist bis heute die größte, die je aus Ziegeln gebaut wurde.
+it-milan|Mailänder Dom|Der Bau begann 1386 und dauerte fast sechshundert Jahre.
+it-colosseum|Kolosseum|Rund 50.000 Menschen konnten hier die Spiele im alten Rom ansehen.
+# uk|Vereinigtes Königreich|Burgen, Steinkreise und Big Ben
+uk-stonehenge|Stonehenge|Menschen stellten diese Steine vor etwa 4.500 Jahren auf. Manche kamen aus Wales, weit im Westen.
+uk-edinburgh|Edinburgh Castle|Die Burg sitzt auf dem Schlot eines alten Vulkans, hoch über der Stadt.
+uk-caernarfon|Caernarfon Castle|König Eduard I. begann 1283 mit dieser großen Burg in Wales.
+uk-bigben|Big Ben|Big Ben ist eigentlich der Name der großen Glocke in diesem Uhrturm.
+uk-towerbridge|Tower Bridge|Die Straße teilt sich in der Mitte und klappt hoch, damit große Schiffe durchfahren können.
+# spain|Spanien|Windmühlen, Paläste und hohe Türme
+es-alhambra|Alhambra|Maurische Könige lebten in diesem Palast in Granada, zwischen Brunnen und verzierten Wänden.
+es-mancha|Windmühlen der Mancha|In einer berühmten alten Geschichte hält Don Quijote solche Windmühlen für Riesen.
+es-segovia|Aquädukt von Segovia|Die Römer stapelten diese Granitblöcke ohne Mörtel, und er steht noch immer.
+es-guggenheim|Guggenheim Bilbao|Dieses Museum ist mit dünnen Titanplatten verkleidet, die wie Fischschuppen glänzen.
+es-sagrada|Sagrada Família|Antoni Gaudí entwarf diese Kirche in Barcelona. Seit 1882 wird an ihr gebaut.
+# germany|Deutschland|Dome, Fachwerkstädte und ein Märchenschloss
+de-brandenburg|Brandenburger Tor|Fast dreißig Jahre lang verlief die Berliner Mauer direkt vor diesem Tor.
+de-cologne|Kölner Dom|Es dauerte mehr als 600 Jahre, bis er fertig war. Seine zwei Türme sind 157 Meter hoch.
+de-frauenkirche|Dresdner Frauenkirche|1945 wurde sie zerstört, dann mit vielen alten Steinen wieder aufgebaut und 2005 neu geweiht.
+de-tvtower|Berliner Fernsehturm|Mit 368 Metern ist er das höchste Bauwerk Deutschlands. In der Kugel kannst du essen, während sie sich dreht.
+de-neuschwanstein|Schloss Neuschwanstein|König Ludwig II. von Bayern baute dieses Traumschloss. Es soll Märchenfilme inspiriert haben.
+# netherlands|Niederlande|Tulpen, Windmühlen und Grachten
+nl-kinderdijk|Windmühlen von Kinderdijk|Hier stehen neunzehn Windmühlen. Sie pumpten Wasser ab, um das tiefe Land trocken zu halten.
+nl-amsterdam|Amsterdamer Grachten|Alte Grachtenhäuser sind schmal, weil die Besitzer Steuern für die Breite ihres Hauses zahlten.
+nl-keukenhof|Keukenhof|Jeden Herbst pflanzen Gärtner hier etwa sieben Millionen Blumenzwiebeln von Hand.
+nl-rijksmuseum|Rijksmuseum|Hier hängt Rembrandts Nachtwache, und ein Radweg führt mitten durch das Gebäude.
+nl-erasmus|Erasmusbrücke|In Rotterdam nennt man diese Brücke den Schwan, wegen ihres hohen, gebogenen Halses.
+# greece|Griechenland|Weiße Dörfer und antike Tempel
+gr-whitetower|Weißer Turm von Thessaloniki|Er war einmal Teil der Stadtmauer. Heute windet sich ein Museum durch seine Stockwerke.
+gr-santorini|Santorin|Diese Insel ist der Rand eines riesigen Vulkans, der vor mehr als 3.500 Jahren ausbrach.
+gr-meteora|Meteora|Mönche bauten diese Klöster auf hohe Felsen und wurden in Netzen hinaufgezogen.
+gr-epidaurus|Theater von Epidauros|Sogar in der höchsten Reihe hörst du eine leise Stimme auf der Bühne.
+gr-parthenon|Parthenon|Die Menschen von Athen bauten diesen Tempel vor fast 2.500 Jahren für die Göttin Athene.
+# switzerland|Schweiz|Berge, Seen und gemütliche Chalets
+ch-chapel|Kapellbrücke|Diese überdachte Holzbrücke in Luzern stammt aus dem 14. Jahrhundert. Nach einem Brand 1993 wurde sie wieder aufgebaut.
+ch-chillon|Schloss Chillon|Das Schloss steht auf einem Felsen im Genfersee, nur ein paar Schritte vom Ufer entfernt.
+ch-zytglogge|Zytglogge in Bern|Kurz vor jeder vollen Stunde tanzen kleine Figuren an diesem alten Uhrturm.
+ch-jetdeau|Jet d’Eau|Dieser Springbrunnen in Genf schießt Wasser etwa 140 Meter hoch in die Luft.
+ch-matterhorn|Matterhorn|Dieser 4.478 Meter hohe Gipfel wurde 1865 zum ersten Mal bestiegen. Seine Form ist weltberühmt.
+# portugal|Portugal|Bunte Paläste am Ozean
+pt-evora|Römischer Tempel von Évora|Vierzehn seiner Säulen stehen nach fast zweitausend Jahren noch immer.
+pt-roca|Cabo da Roca|Dieses windige Kap ist der westlichste Punkt des europäischen Festlands.
+pt-porto|Brücke Dom Luís I|Diese Eisenbrücke in Porto hat zwei Ebenen: oben fahren Straßenbahnen, unten Autos.
+pt-bomjesus|Bom Jesus do Monte|Hunderte Stufen führen im Zickzack den Hügel hinauf zu dieser Kirche bei Braga.
+pt-belem|Turm von Belém|Entdecker segelten an diesem Turm in Lissabon vorbei, wenn sie über die Meere aufbrachen.
+# austria|Österreich|Alpenseen, Musik und Schlösser
+at-riesenrad|Wiener Riesenrad|Dieses Rad dreht sich seit 1897 über dem Wiener Prater.
+at-hallstatt|Hallstatt|Im Berg hinter diesem Dorf graben Menschen seit rund 7.000 Jahren nach Salz.
+at-salzburg|Festung Hohensalzburg|Mozart wurde in der Stadt unter dieser Festung geboren. Sie ist eine der größten Burgen Europas.
+at-stephens|Stephansdom|Etwa 230.000 glänzende Ziegel bedecken das Zickzackdach dieser Kirche in Wien.
+at-schonbrunn|Schloss Schönbrunn|Das Sommerschloss des Kaisers hat 1.441 Zimmer. Im Garten liegt der älteste Zoo der Welt.
+# ireland|Irland|Grüne Hügel, Klippen und alte Burgen
+ie-glendalough|Glendalough|Mönche bauten diesen runden Turm vor etwa tausend Jahren. Die Tür liegt hoch über dem Boden.
+ie-moher|Klippen von Moher|Diese Klippen fallen mehr als 200 Meter tief zum Atlantik ab.
+ie-blarney|Blarney Castle|Wer oben den Stein von Blarney küsst, kann danach angeblich wunderbar reden.
+ie-hapenny|Ha’penny Bridge|Um über diese Brücke in Dublin zu gehen, musste man früher einen halben Penny zahlen.
+ie-cashel|Rock of Cashel|Die Könige von Munster herrschten von diesem Felsen aus, lange bevor die Normannen nach Irland kamen.
+# belgium|Belgien|Belfriede, Marktplätze und das Atomium
+be-bruges|Belfried von Brügge|Bis zur Spitze sind es 366 Stufen. Die 47 Glocken spielen noch immer Melodien über der Stadt.
+be-gravensteen|Gravensteen in Gent|Die Grafen von Flandern bauten diese Burg 1180 mitten in die Stadt.
+be-waterloo|Löwenhügel|Dieser Hügel mit einem Löwen erinnert an die Schlacht von Waterloo, die Napoleon 1815 verlor.
+be-grandplace|Großer Platz in Brüssel|Alle zwei Jahre liegt im August ein Teppich aus Blumen auf diesem Platz in Brüssel.
+be-atomium|Atomium|Es zeigt die Atome eines Eisenkristalls, 165 Milliarden Mal vergrößert.
+# luxembourg|Luxemburg|Ein kleines Land mit Burgen und tiefen Tälern
+lu-vianden|Burg Vianden|Nach 1820 verfiel sie zur Ruine. Seit den 1970er-Jahren wurde sie sorgfältig wiederhergestellt.
+lu-schiessen|Schiessentümpel|Diese kleine Steinbrücke führt über drei Wasserfälle, in einem Tal namens Kleine Luxemburger Schweiz.
+lu-adolphe|Adolphe-Brücke|Als sie 1903 gebaut wurde, war sie die größte Steinbogenbrücke der Welt.
+lu-notredame|Kathedrale Notre-Dame|Drei schlanke Türme ragen über die Altstadt von Luxemburg.
+lu-palace|Großherzoglicher Palast|Luxemburg ist das letzte Land der Welt mit einem Großherzog. Dies ist der Palast in der Stadt.
+# denmark|Dänemark|Wikinger, Schlösser und eine kleine Meerjungfrau
+dk-kronborg|Schloss Kronborg|In diesem Schloss spielt Shakespeares Theaterstück Hamlet.
+dk-mermaid|Die kleine Meerjungfrau|Seit 1913 schaut sie über den Hafen von Kopenhagen. Das Märchen ist von Hans Christian Andersen.
+dk-viking|Wikingerschiffe von Roskilde|Hier siehst du fünf echte Wikingerschiffe aus dem Roskilde-Fjord. Sie lagen 900 Jahre unter Wasser.
+dk-roundtower|Runder Turm|In diesem Turm in Kopenhagen führt ein breiter Weg nach oben. Zar Peter der Große soll ihn hinaufgeritten sein.
+dk-nyhavn|Nyhavn|Hans Christian Andersen wohnte an diesem bunten Hafen und schrieb hier einige seiner ersten Märchen.
+# sweden|Schweden|Rote Häuschen, ein königliches Kriegsschiff und helle Wälder
+se-cityhall|Stadthaus von Stockholm|Jedes Jahr im Dezember findet hier das Festessen zum Nobelpreis statt.
+se-vasa|Die Vasa|Dieses Kriegsschiff sank 1628 auf seiner ersten Fahrt. Nach 333 Jahren wurde es gehoben und steht jetzt im Museum.
+se-dala|Dalapferd|Bemalte Holzpferde kommen aus Dalarna. Das riesige Pferd in Avesta ist 13 Meter hoch.
+se-torso|Turning Torso|Dieser Turm in Malmö dreht sich vom Boden bis zur Spitze um ein Viertel.
+se-kalmar|Schloss Kalmar|Die nordischen Königreiche einigten sich hier 1397 auf einen gemeinsamen Herrscher.
+# norway|Norwegen|Fjorde, Stabkirchen und Schnee im Norden
+no-borgund|Stabkirche Borgund|Zimmerleute bauten diese Kirche um 1180 aus Holz. Drachenköpfe bewachen ihr Dach.
+no-preikestolen|Preikestolen|Dieser flache Felsen ragt 604 Meter über dem Lysefjord auf. Am Rand gibt es keinen Zaun.
+no-holmenkollen|Holmenkollen-Schanze|Skispringer fliegen hier über Oslo den Hügel hinunter. Der erste Wettkampf war 1892.
+no-opera|Opernhaus Oslo|Du darfst auf dem weißen Dach laufen, das schräg bis ins Wasser führt.
+no-bryggen|Bryggen in Bergen|Kaufleute aus Deutschland handelten in diesen Holzhäusern Hunderte Jahre lang mit getrocknetem Fisch.
+# finland|Finnland|Verschneite Wälder und die Heimat des Weihnachtsmanns
+fi-helsinki|Dom von Helsinki|Diese weiße Kirche steht in Helsinki am oberen Ende einer riesigen Treppe.
+fi-olavinlinna|Burg Olavinlinna|Jeden Sommer werden in dieser Burg auf einer Insel in Savonlinna Opern gesungen.
+fi-santa|Dorf des Weihnachtsmanns|Der Polarkreis verläuft mitten durch dieses Dorf bei Rovaniemi.
+fi-uspenski|Uspenski-Kathedrale|Dreizehn goldene Spitzen glänzen auf dieser roten Backsteinkirche in Helsinki.
+fi-sibelius|Sibelius-Denkmal|Mehr als 600 Stahlrohre ehren Jean Sibelius, den großen finnischen Komponisten.
+# iceland|Island|Geysire, Wasserfälle und schwarze Strände
+is-hallgrims|Hallgrímskirkja|Diese Kirche in Reykjavík sieht mit Absicht aus wie Säulen aus erkalteter Lava.
+is-strokkur|Geysir Strokkur|Alle paar Minuten schießt dieser Geysir heißes Wasser bis zu 20 Meter hoch, manchmal noch höher.
+is-reynisfjara|Strand von Reynisfjara|Der Sand ist schwarz, weil er aus Lava besteht. Die Klippe sieht aus wie eine riesige Orgel.
+is-turf|Torfhäuser|Die Isländer deckten ihre Häuser mit Gras, um die Kälte draußen zu halten.
+is-skogafoss|Skógafoss|In der Gischt dieses Wasserfalls siehst du oft einen Regenbogen. Das Wasser fällt 60 Meter tief.
+# estonia|Estland|Mittelalterliche Türme an der Ostsee
+ee-viru|Viru-Tor|Diese zwei Türme bewachten früher den Weg in die Altstadt von Tallinn.
+ee-kuressaare|Burg Kuressaare|Bischöfe bauten diese Burg auf der Insel Saaremaa. Sie ist eine der am besten erhaltenen im Baltikum.
+ee-nevsky|Alexander-Newski-Kathedrale|Elf Glocken läuten in dieser Kathedrale auf dem Domberg in Tallinn. Die größte wiegt etwa 15 Tonnen.
+ee-townhall|Rathaus von Tallinn|Eine kleine Wetterfahne namens Alter Thomas wacht seit 1530 über Tallinn.
+ee-narva|Hermannsfeste in Narva|Der Fluss unter dieser Burg ist die Grenze zu Russland. Am anderen Ufer steht noch eine Festung.
+# latvia|Lettland|Barocke Schlösser und die Altstadt von Riga
+lv-freedom|Freiheitsdenkmal|Die Frau an der Spitze hält drei goldene Sterne hoch, einen für jede alte Region Lettlands.
+lv-turaida|Burg Turaida|Der Name kommt aus der alten livischen Sprache und bedeutet Garten der Götter.
+lv-rundale|Schloss Rundāle|Der Architekt dieses Schlosses entwarf auch den Winterpalast in Sankt Petersburg.
+lv-stpeters|Petrikirche in Riga|Auf der Turmspitze sitzt ein goldener Hahn, 123 Meter über dem Boden.
+lv-blackheads|Schwarzhäupterhaus|Junge Kaufleute trafen sich hier und tanzten. Ein Schild sagt, dass 1510 in Riga einer der ersten geschmückten Weihnachtsbäume stand.
+# lithuania|Litauen|Eine Inselburg und ein Berg voller Kreuze
+lt-gediminas|Gediminas-Turm|Der Legende nach wurde Vilnius hier gegründet, nachdem ein Fürst von einem eisernen Wolf geträumt hatte.
+lt-crosses|Berg der Kreuze|Pilger haben auf diesem kleinen Hügel weit über 100.000 Kreuze aufgestellt.
+lt-cathedral|Kathedrale von Vilnius|Der Glockenturm steht neben der Kirche. Er war einmal Teil der Burgmauer.
+lt-anne|St.-Anna-Kirche|Die Vorderseite besteht aus 33 Arten von Ziegeln. Napoleon wollte sie angeblich mit nach Paris nehmen.
+lt-trakai|Wasserburg Trakai|Großfürsten von Litauen lebten in dieser Burg mitten in einem See.
+# poland|Polen|Backsteinburgen, Marktplätze und ein Drache
+pl-crane|Krantor in Danzig|Dieser Holzkran hob im 15. Jahrhundert Ladung aus Schiffen. Menschen liefen in großen Rädern, um ihn anzutreiben.
+pl-malbork|Marienburg|Der Fläche nach ist sie die größte Burg der Welt. Ritter begannen im 13. Jahrhundert mit dem Bau.
+pl-mary|Marienkirche in Krakau|Jede Stunde spielt ein Trompeter vom höheren Turm. Die Melodie hört immer mittendrin auf.
+pl-palace|Kultur- und Wissenschaftspalast|Er ist 237 Meter hoch und hat Theater, Museen und sogar ein Schwimmbad.
+pl-wawel|Wawel-Schloss|Der Legende nach lebte in einer Höhle unter diesem Hügel in Krakau ein Drache.
+# czechia|Tschechien|Prags Brücken, Uhren und Burgen
+cz-clock|Astronomische Uhr in Prag|Die Uhr läuft seit 1410. Jede Stunde ziehen kleine Figuren der Apostel vorbei.
+cz-charles|Karlsbrücke|Dreißig Statuen säumen diese Brücke. König Karl IV. legte 1357 den ersten Stein.
+cz-karlstejn|Burg Karlštejn|Kaiser Karl IV. baute diese Burg, um die Kronjuwelen sicher zu verwahren.
+cz-dancing|Tanzendes Haus|Dieses Gebäude in Prag heißt auch Ginger und Fred, nach zwei berühmten Tänzern.
+cz-castle|Prager Burg|Sie ist die größte alte Burg der Welt. In ihren Mauern steht der Veitsdom.
+# slovakia|Slowakei|Burgen auf Hügeln unter der Tatra
+sk-ufo|UFO-Brücke|Das Restaurant oben auf dieser Brücke in Bratislava sieht aus wie eine fliegende Untertasse.
+sk-bratislava|Burg Bratislava|Die Einwohner sagen, diese weiße Burg über der Donau sehe aus wie ein umgedrehter Tisch.
+sk-spis|Zipser Burg|Sie ist eine der größten Burgruinen Mitteleuropas. Rundherum leben Ziesel.
+sk-blue|Die Blaue Kirche|Hier ist alles blau: die Wände, die Dachziegel und sogar die Bänke.
+sk-bojnice|Schloss Bojnice|Mit Wassergraben und Türmen sieht es aus wie im Märchen. Hier feiern Gespenster und Monster ein Fest.
+# hungary|Ungarn|Brücken, Basteien und ein riesiges Parlament
+hu-heroes|Heldenplatz|Der Erzengel Gabriel steht oben auf der Säule, 36 Meter über dem Platz.
+hu-chain|Kettenbrücke|1849 wurde sie die erste feste Brücke zwischen Buda und Pest. Steinerne Löwen bewachen beide Enden.
+hu-bastion|Fischerbastei|Ihre sieben Türme stehen für die sieben Stämme, die Ungarn gründeten.
+hu-matthias|Matthiaskirche|Hier wurden Könige gekrönt. Das Dach glänzt mit Hunderten bunten Ziegeln.
+hu-parliament|Ungarisches Parlament|Es hat 691 Räume und etwa 20 Kilometer Treppen.
+# slovenia|Slowenien|Der Bleder See, Drachen und eine Burg in der Höhle
+si-dragon|Drachenbrücke|Der Drache ist das Wahrzeichen von Ljubljana. Der Legende nach kämpfte hier der Held Jason gegen einen Drachen.
+si-piran|Piran|Dieses Städtchen an der Adria wurde durch Salz reich.
+si-predjama|Höhlenburg Predjama|Sie ist in den Eingang einer Höhle gebaut. Ein geheimer Tunnel half einst einem Ritter bei einer Belagerung.
+si-ljubljana|Burg von Ljubljana|An klaren Tagen siehst du vom Turm aus ein Drittel des ganzen Landes.
+si-bled|Bleder See|Läute die Kirchenglocke auf dieser Insel und wünsch dir etwas. Man sagt, es geht in Erfüllung.
+# croatia|Kroatien|Städte mit Mauern an einem leuchtend blauen Meer
+hr-pula|Arena von Pula|Diese römische Arena ist 2.000 Jahre alt. Noch heute gibt es hier Filme und Konzerte.
+hr-dubrovnik|Dubrovnik|Du kannst auf der Stadtmauer um die ganze Altstadt laufen, fast zwei Kilometer weit.
+hr-plitvice|Plitvicer Seen|Sechzehn Seen fließen hier über Wasserfälle ineinander. Das Wasser sieht grün, blau oder grau aus.
+hr-marks|St.-Markus-Kirche in Zagreb|Die bunten Dachziegel zeigen die Wappen von Kroatien und der Stadt Zagreb.
+hr-split|Diokletianpalast|Ein römischer Kaiser baute diesen Palast in Split als Alterssitz. Heute leben Menschen darin, und es gibt Läden.
+# bosnia|Bosnien und Herzegowina|Alte Brücken, Basare und Wasserfälle
+ba-sebilj|Sebilj in Sarajevo|Wer aus diesem Brunnen trinkt, kommt angeblich nach Sarajevo zurück.
+ba-mostar|Stari Most in Mostar|Seit Hunderten von Jahren springen junge Leute von dieser Brücke in den kalten Fluss.
+ba-jajce|Wasserfall von Jajce|Nur wenige Städte haben so einen Wasserfall in der Mitte, wo ein Fluss in einen anderen stürzt.
+ba-begova|Gazi-Husrev-Beg-Moschee|Sie wurde 1530 gebaut und war eine der ersten Moscheen der Welt mit elektrischem Licht.
+ba-vijecnica|Rathaus von Sarajevo|Die Bibliothek hier brannte 1992 ab. Erst nach mehr als zwanzig Jahren öffnete sie wieder.
+# serbia|Serbien|Donaufestungen und eine große weiße Kirche
+rs-kalemegdan|Festung von Belgrad|Hier treffen sich zwei große Flüsse, die Save und die Donau. Viele Heere kämpften um diesen Hügel.
+rs-golubac|Festung Golubac|Zehn Türme bewachen hier die Donau, am Anfang einer tiefen Schlucht, die Eisernes Tor heißt.
+rs-djavolja|Đavolja Varoš|Der Name bedeutet Teufelsstadt. Regen formte 202 Türme aus Erde, jeder mit einem Hut aus Stein.
+rs-petrovaradin|Festung Petrovaradin|Die Zeiger der Uhr sind vertauscht: Der große zeigt die Stunden, damit Fischer sie von weitem lesen konnten.
+rs-sava|Dom des Heiligen Sava|Er ist eine der größten orthodoxen Kirchen der Welt. Die Kuppel wurde 1989 in einem Stück hochgehoben.
+# montenegro|Montenegro|Schwarze Berge über einer stillen Bucht
+me-kotor|Kotor|Die Mauern klettern den Berg hinter der Altstadt hinauf, und in den Straßen regieren die Katzen.
+me-rocks|Maria vom Felsen|Seeleute schufen diese Insel selbst, indem sie hier Hunderte Jahre lang Steine ins Meer warfen.
+me-tara|Đurđevića-Tara-Brücke|Der Fluss Tara fließt weit unter dieser Brücke durch die tiefste Schlucht Europas.
+me-ostrog|Kloster Ostrog|Mönche bauten dieses weiße Kloster im 17. Jahrhundert direkt in eine hohe Felswand.
+me-stefan|Sveti Stefan|Diese winzige Insel war ein Fischerdorf. Ein Streifen Sand verbindet sie mit dem Strand.
+# albania|Albanien|Städte aus Stein und eine Stadt der tausend Fenster
+al-skanderbeg|Skanderbeg-Platz|Der Held Skanderbeg verteidigte Albanien 25 Jahre lang. Sein Denkmal steht mitten in Tirana.
+al-gjirokaster|Gjirokastër|Sie heißt die Stadt aus Stein, weil ihre Dächer aus flachem grauem Schiefer sind.
+al-berat|Berat|Berat heißt die Stadt der tausend Fenster. Schau den Hügel hinauf, dann siehst du warum.
+al-ethem|Et’hem-Bey-Moschee|Die Wände sind mit Bäumen, Brücken und Wasserfällen bemalt. Das ist in einer Moschee selten.
+al-butrint|Butrint|Griechen, Römer und Venezianer lebten in dieser Stadt. Heute ist sie eine stille Ruine im Wald.
+# north-macedonia|Nordmazedonien|Der Ohridsee und seine Kirchen am Ufer
+mk-stonebridge|Steinerne Brücke in Skopje|Diese Brücke verbindet den alten Basar mit dem Hauptplatz. Sie ist auf der Flagge der Stadt zu sehen.
+mk-bones|Bucht der Knochen|So sah ein Dorf aus, das vor 3.000 Jahren auf Holzpfählen im Ohridsee stand. Dies ist ein Nachbau.
+mk-samuel|Festung des Samuil|Zar Samuil herrschte vor etwa tausend Jahren von Ohrid aus. Achtzehn Türme schützten seine Festung.
+mk-cross|Millenniumskreuz|Dieses 66 Meter hohe Kreuz auf dem Berg Vodno siehst du aus ganz Skopje.
+mk-kaneo|Kirche St. Johannes in Kaneo|Diese kleine Kirche steht auf einem Felsen über dem Ohridsee, einem der ältesten Seen Europas.
+# kosovo|Kosovo|Das alte Prizren und eine sehr junge Hauptstadt
+xk-newborn|Newborn-Denkmal|Diese großen Buchstaben kamen 2008, als der Kosovo seine Unabhängigkeit erklärte. Jedes Jahr werden sie neu bemalt.
+xk-prizren|Sinan-Pascha-Moschee|Seit 1615 wacht sie über den Fluss und die alte Steinbrücke von Prizren.
+xk-library|Nationalbibliothek in Pristina|Sie hat 99 Kuppeln und steckt in einem Netz aus Metall. Die Leute streiten, ob sie hässlich oder wunderbar ist.
+xk-gracanica|Kloster Gračanica|König Milutin baute diese Kirche um 1321. Innen sind die Wände voller alter Malereien.
+xk-fortress|Festung Prizren|Steig am Abend hinauf: Von hier liegt dir ganz Prizren zu Füßen.
+# bulgaria|Bulgarien|Rosentäler, Klöster und rote Felsen
+bg-tsarevets|Festung Zarewez|Bulgarische Zaren herrschten fast zweihundert Jahre lang von diesem Hügel in Weliko Tarnowo aus.
+bg-belogradchik|Felsen von Belogradtschik|Wind und Wasser formten diese roten Felsen. Manche sehen darin Mönche, Bären und einen Reiter.
+bg-plovdiv|Römisches Theater von Plowdiw|Arbeiter entdeckten dieses Theater in den 1970er-Jahren nach einem Erdrutsch wieder. Heute gibt es hier Aufführungen.
+bg-nevsky|Alexander-Newski-Kathedrale|Ihre goldenen Kuppeln glänzen über Sofia. Etwa fünftausend Menschen passen hinein.
+bg-rila|Rila-Kloster|Schwarze und weiße Streifen ziehen sich über die Bögen. Ein heiliger Einsiedler gründete es vor über tausend Jahren.
+# romania|Rumänien|Bemalte Kirchen und Draculas Schloss
+ro-ateneu|Rumänisches Athenäum|Menschen in ganz Rumänien gaben je eine Münze, um diesen Konzertsaal in Bukarest mitzubezahlen.
+ro-column|Endlose Säule|Der Bildhauer Constantin Brâncuși schuf sie 1938 zur Erinnerung an Soldaten des Ersten Weltkriegs.
+ro-voronet|Kloster Voroneț|Die Außenwände sind von oben bis unten bemalt. Das besondere Blau ist weltbekannt.
+ro-peles|Schloss Peleș|Es war das erste Schloss Europas, das ganz mit eigenem Strom beleuchtet wurde.
+ro-bran|Schloss Bran|Besucher suchen hier Graf Dracula, aber den gibt es nur in einem Buch.
+# ukraine|Ukraine|Goldene Kuppeln und endlose Sonnenblumen
+ua-goldengate|Goldenes Tor von Kyjiw|Vor tausend Jahren war dies das Haupttor von Kyjiw. Was du heute siehst, wurde um die Ruine herum neu gebaut.
+ua-kamianets|Burg Kamjanez-Podilskyj|Diese Burg bewacht eine Brücke zu einer Stadt auf einem Felsen. Der Fluss fließt fast ganz um sie herum.
+ua-lviv|Oper von Lwiw|Unter diesem Opernhaus fließt ein Fluss durch einen Tunnel. Auf dem Dach stehen große Bronzefiguren.
+ua-motherland|Mutter-Heimat-Statue|Sie ist größer als die Freiheitsstatue, auch wenn man die Sockel nicht mitzählt.
+ua-sophia|Sophienkathedrale|Die ältesten Teile dieser Kathedrale in Kyjiw stammen aus dem 11. Jahrhundert. Innen gibt es goldene Mosaike.
+# moldova|Moldau|Weinberge, Höhlenklöster und Weinstädte
+md-arch|Triumphbogen in Chișinău|Die Glocke in diesem Bogen wurde aus dem Metall erbeuteter Kanonen gegossen.
+md-orhei|Orheiul Vechi|Mönche gruben dieses Kloster in einen Felsen über dem Fluss. Du kannst ihre Höhlenräume noch besuchen.
+md-soroca|Festung Soroca|Fürst Stefan der Große begann mit dieser vollkommen runden Burg am Fluss Dnister.
+md-nativity|Kathedrale der Geburt Christi|Die weiße Kathedrale von Chișinău steht in einem Park, gleich neben einem Blumenmarkt.
+md-milestii|Weinkeller Mileștii Mici|Die Keller ziehen sich etwa 200 Kilometer unter der Erde entlang. Besucher fahren mit dem Auto hindurch.
+# belarus|Belarus|Märchenschlösser und wilde Wisente
+by-gates|Tore von Minsk|Diese Zwillingstürme begrüßen alle, die mit dem Zug ankommen. An einem hängt eine sehr große Uhr.
+by-mir|Schloss Mir|Die fünf Türme haben Muster aus Ziegeln und weißem Putz. Keine zwei sind gleich.
+by-nesvizh|Schloss Njaswisch|Nachts soll die Schwarze Dame, ein trauriger Geist, durch diese Säle gehen.
+by-library|Nationalbibliothek von Belarus|Sie hat die Form eines geschliffenen Diamanten. Nachts spielen Tausende Lichter auf dem Glas.
+by-bison|Wald von Białowieża|Wisente sind die schwersten Landtiere Europas. In diesem uralten Wald leben sie wild.
+# russia|Russland|Zwiebeltürme, goldene Brunnen und Schnee
+ru-winter|Winterpalast|Dieser Palast in Sankt Petersburg gehört zur Eremitage, einem Museum, in dem Dutzende Katzen die Keller bewachen.
+ru-peterhof|Brunnen von Peterhof|Mehr als hundert Brunnen laufen hier ohne Pumpen. Das Wasser fließt einfach bergab.
+ru-kizhi|Kirche von Kischi|Zimmerleute bauten diese Holzkirche mit 22 Kuppeln vor mehr als 300 Jahren.
+ru-spasskaya|Erlöserturm|Dieser Torturm des Moskauer Kremls hat eine Uhr, deren Glocken das neue Jahr einläuten.
+ru-basil|Basilius-Kathedrale|Neun kleine Kirchen stehen unter diesen bunten Kuppeln am Roten Platz zusammen.
+# vatican|Vatikanstadt|Das kleinste Land der Welt
+va-square|Petersplatz|Zwei gebogene Reihen mit 284 Säulen scheinen jeden zu umarmen, der hier steht.
+va-stairs|Wendeltreppe der Vatikanischen Museen|Zwei Treppen winden sich umeinander. Wer hinaufgeht, trifft nie jemanden, der hinuntergeht.
+va-gardens|Vatikanische Gärten|Die Gärten bedecken etwa die Hälfte des ganzen Landes.
+va-sistine|Sixtinische Kapelle|Michelangelo bemalte die Decke in etwa vier Jahren. In diesem Raum werden neue Päpste gewählt.
+va-basilica|Petersdom|Er ist eine der größten Kirchen der Welt. Du kannst in die große Kuppel hinaufsteigen.
+# monaco|Monaco|Jachten, Paläste und Rennwagen
+mc-casino|Casino von Monte Carlo|Derselbe Architekt entwarf die Pariser Oper. Bürger von Monaco dürfen hier nicht spielen.
+mc-harbour|Port Hercule|Einmal im Jahr rasen Formel-1-Autos durch die Straßen rund um diesen Hafen.
+mc-ocean|Ozeanographisches Museum|Das Museum wächst direkt aus der Klippe über dem Meer. Der Taucher Jacques Cousteau leitete es früher.
+mc-cathedral|Kathedrale von Monaco|Fürstin Grace, früher ein Hollywoodstar, heiratete hier 1956.
+mc-palace|Fürstenpalast|Dieselbe Familie, die Grimaldis, regiert hier seit mehr als 700 Jahren.
+# san-marino|San Marino|Drei Türme auf einem Berg
+sm-gate|Porta San Francesco|Dies ist das Tor zur Altstadt. San Marino nennt sich die älteste Republik der Welt.
+sm-cesta|Cesta-Turm|Der zweite der drei Türme steht auf dem höchsten Punkt des Monte Titano. Er zeigt ein Museum alter Waffen.
+sm-basilica|Basilika von San Marino|Sie ist dem heiligen Marinus geweiht, dem Steinmetz, der das Land im Jahr 301 gegründet haben soll.
+sm-palazzo|Palazzo Pubblico|San Marino hat zwei Staatsoberhäupter zugleich. Alle sechs Monate wechseln sie.
+sm-guaita|Guaita-Turm|Er ist der älteste der drei Türme auf dem Monte Titano. Ein Teil war früher ein Gefängnis.
+# andorra|Andorra|Kleine Steinkirchen hoch in den Pyrenäen
+ad-vall|Casa de la Vall|Das Parlament von Andorra traf sich etwa dreihundert Jahre lang in diesem Haus.
+ad-engolasters|Sant Miquel d’Engolasters|Der Turm ist viel zu hoch für so eine winzige Kirche. Sie stammt aus dem 12. Jahrhundert.
+ad-bridge|Brücke von Margineda|Ab dem 14. Jahrhundert zogen Händler mit ihren Maultieren über diese Steinbrücke.
+ad-caldea|Caldea|Wasser aus heißen Quellen in den Bergen füllt die Becken in diesem Glasturm.
+ad-caselles|Sant Joan de Caselles|Diese kleine Kirche ist etwa neunhundert Jahre alt. Ihre alten Wandbilder sind noch da.
+# liechtenstein|Liechtenstein|Ein winziges Fürstentum in den Alpen
+li-redhouse|Rotes Haus in Vaduz|Dieses alte rote Haus mit seinem Treppengiebel steht über den Weinbergen von Vaduz.
+li-gutenberg|Burg Gutenberg|Sie sitzt auf einem einzelnen Hügel über dem Dorf Balzers. Schon in der Steinzeit lebten hier Menschen.
+li-bridge|Alte Rheinbrücke|Geh durch diese Holzbrücke, und du bist in der Schweiz. Die Grenze liegt in der Mitte.
+li-florin|Kathedrale St. Florin|Die Fürstenfamilie von Liechtenstein ist neben dieser Kirche in Vaduz begraben.
+li-vaduz|Schloss Vaduz|Hier wohnt der Fürst. Am Staatsfeiertag im August lädt er alle zu einem Fest ein.
+# malta|Malta|Honigfarbene Mauern und bemalte Boote
+mt-mdina|Tor von Mdina|Mdina heißt die stille Stadt, weil fast keine Autos hineinfahren dürfen.
+mt-luzzu|Luzzu-Boote von Marsaxlokk|Die gemalten Augen auf diesen Booten sollen die Fischer auf See beschützen.
+mt-hagar|Ħaġar Qim|Dieser Tempel ist mehr als 5.000 Jahre alt. Damit ist er älter als die Pyramiden von Gizeh.
+mt-mosta|Kuppel von Mosta|1942 fiel während eines Gottesdienstes eine Bombe durch diese Kuppel. Sie explodierte nicht, und niemand wurde verletzt.
+mt-angelo|Fort St. Angelo|1565 hielten die Malteserritter in dieser Festung monatelang gegen ein viel größeres Heer aus.
+# cyprus|Zypern|Aphrodites Insel aus Sonne und Stein
+cy-kolossi|Burg Kolossi|Ritter machten hier einen süßen Wein namens Commandaria. Es gibt ihn noch heute.
+cy-aphrodite|Felsen der Aphrodite|In der alten griechischen Sage stieg die Göttin der Liebe genau hier aus dem Meeresschaum.
+cy-tombs|Königsgräber|Hier liegen keine Könige, nur reiche Familien. Die Gräber wurden aus dem Fels gehauen.
+cy-lazarus|Lazaruskirche|Es heißt, Lazarus, den Jesus wieder zum Leben erweckte, wurde später Bischof hier in Larnaka.
+cy-paphos|Burg von Paphos|Diese Hafenburg war auch schon Gefängnis und Salzlager. Heute gibt es davor Konzerte.
+# turkey|Türkei|Ballons, Basare und der Bosporus
+tr-galata|Galataturm|Eine Geschichte aus dem 17. Jahrhundert erzählt von einem Mann, der mit selbst gebauten Flügeln von diesem Turm über den Bosporus flog.
+tr-ephesus|Celsus-Bibliothek|Diese Bibliothek in Ephesos hatte einst etwa 12.000 Schriftrollen. Sie wurde vor fast 1.900 Jahren gebaut.
+tr-pamukkale|Pamukkale|Warmes Quellwasser hinterließ hier Schicht um Schicht weißen Kalk. Der Name bedeutet Baumwollburg.
+tr-cappadocia|Kappadokien|Menschen gruben Häuser, Kirchen und ganze unterirdische Städte in diesen weichen Fels. Bei Sonnenaufgang fliegen hier Ballons.
+tr-sophia|Hagia Sophia|Als sie 537 öffnete, war sie das größte Gebäude der Welt. Sie war Kirche, Moschee, Museum und ist jetzt wieder Moschee.
+# georgia|Georgien|Türme in den Bergen und alte Klöster
+ge-narikala|Narikala und Alt-Tiflis|Tiflis begann an heißen Schwefelquellen. Unter diesen Ziegelkuppeln kannst du noch immer warm baden.
+ge-svaneti|Türme von Swanetien|Familien in diesen hohen Dörfern bauten Steintürme, um sicher zu sein. Viele sind etwa tausend Jahre alt.
+ge-vardzia|Wardsia|Die Höhlenstadt von Königin Tamar hatte Hunderte Räume, eine Kirche und sogar Weinkeller im Fels.
+ge-peace|Friedensbrücke|Jeden Abend blinken Tausende kleine Lichter auf dieser Glasbrücke in Tiflis.
+ge-gergeti|Dreifaltigkeitskirche von Gergeti|Diese Kirche steht auf 2.170 Metern Höhe unter dem Berg Kasbek. In Gefahr wurden hier Schätze versteckt.
+# armenia|Armenien|Rosa Stein, alte Kirchen und ein hoher See
+am-square|Platz der Republik in Jerewan|Jerewan heißt die rosa Stadt, weil so viele Häuser aus rosa Vulkangestein gebaut sind.
+am-garni|Tempel von Garni|Dieser Tempel für einen Sonnengott ist der einzige seiner Art, der in Armenien noch steht. Er blickt über ein tiefes Tal.
+am-geghard|Kloster Geghard|Ein Teil dieses Klosters wurde aus dem Berg selbst gehauen, vom Dach bis hinunter zum Boden.
+am-sevan|Sewanawank am Sewansee|Der Sewansee liegt 1.900 Meter über dem Meer. Diese dunklen Steinkirchen wurden 874 gegründet.
+am-khorvirap|Chor Virap und der Ararat|Der heilige Gregor war hier dreizehn Jahre in einer Grube gefangen. Dahinter, jenseits der Grenze, ragt der Ararat auf.
+# azerbaijan|Aserbaidschan|Das Land des Feuers am Kaspischen Meer
+az-maiden|Jungfrauenturm|Niemand weiß sicher, wer Bakus ältesten Turm baute oder warum er diese seltsame lange Seite hat.
+az-gobustan|Schlammvulkane von Gobustan|Aserbaidschan hat mehr Schlammvulkane als jedes andere Land. Der blubbernde Schlamm ist kalt.
+az-sheki|Palast der Khane von Scheki|Die Fenster sind Puzzles aus Tausenden bunten Glasstücken, zusammengesetzt ohne Nägel oder Leim.
+az-heydar|Heydər-Əliyev-Zentrum|Die Architektin Zaha Hadid entwarf dieses Gebäude in Baku ohne eine einzige gerade Linie am Dach.
+az-flame|Flammentürme|Nachts leuchten diese drei Türme in Baku wie riesige Flammen. Seit ewigen Zeiten brennt hier Erdgas aus dem Boden.
+# kazakhstan|Kasachstan|Weite Steppe, Raketen und eine glänzende Hauptstadt
+kz-zenkov|Christi-Himmelfahrt-Kathedrale in Almaty|Diese Holzkathedrale ist 56 Meter hoch. 1911 erschütterte ein starkes Erdbeben die Stadt, doch sie blieb fast unversehrt.
+kz-baikonur|Weltraumbahnhof Baikonur|Juri Gagarin, der erste Mensch im Weltall, startete hier am 12. April 1961.
+kz-charyn|Scharyn-Schlucht|Wind und Wasser formten diese roten Türme in Millionen von Jahren. Ein Teil heißt Tal der Burgen.
+kz-khan|Khan Shatyr|In diesem riesigen Zelt in Astana gibt es einen Strand. Draußen kann es im Winter minus dreißig Grad kalt sein.
+kz-bayterek|Bajterek-Turm|In einer alten Legende legt ein Zaubervogel ein goldenes Ei in den Baum des Lebens. Dieser Turm in Astana trägt das Ei.
+# jordan|Jordanien|Eine rosarote Stadt und ein Meer, in dem du schwebst
+jo-amman|Zitadelle von Amman|Die riesige Steinhand hier gehörte einst zu einer etwa zwölf Meter hohen Statue des Herkules.
+jo-jerash|Gerasa|Diese römische Stadt lag Hunderte Jahre unter Sand. Deshalb ist so viel von ihr erhalten.
+jo-deadsea|Totes Meer|Das Wasser ist so salzig, dass du wie ein Korken schwimmst. Das Ufer ist der tiefste Ort an Land.
+jo-wadirum|Wadi Rum|Diese rote Wüste sieht dem Mars so ähnlich, dass hier viele Filme über den Mars gedreht wurden.
+jo-petra|Petra|Die Nabatäer schlugen dieses Schatzhaus vor etwa 2.000 Jahren direkt in den rosaroten Fels.
+# uae|Vereinigte Arabische Emirate|Wüstendünen und der höchste Turm|left=Altes Dubai;right=Abu Dhabi
+ae-fahidi|Al Fahidi im alten Dubai|Diese Windtürme fangen die Brise ein und drücken sie ins Haus. Sie halfen schon lange vor den Ventilatoren.
+ae-burjarab|Burj Al Arab|Dieses Hotel hat die Form eines Schiffssegels und steht auf einer eigenen künstlichen Insel.
+ae-mosque|Scheich-Zayid-Moschee|Diese weiße Moschee in Abu Dhabi hat 82 Kuppeln und Platz für etwa 40.000 Besucher.
+ae-liwa|Dünen von Liwa|Liwa liegt am Rand des Leeren Viertels, der größten zusammenhängenden Sandwüste der Erde.
+ae-burjkhalifa|Burj Khalifa|Mit 828 Metern ist er das höchste Gebäude der Welt. Von oben kannst du die Sonne zweimal untergehen sehen.
+# canada|Kanada|Donnernde Wasserfälle, Wälder und türkise Seen|left=Rocky Mountains;right=Totempfad
+ca-quebec|Château Frontenac|Dieses Schloss in Québec ist eigentlich ein Hotel. Darunter bauten französische Siedler 1608 ihre ersten Häuser.
+ca-moraine|Moraine Lake|Feiner Gesteinsstaub aus den Gletschern gibt diesem See in den Rocky Mountains sein leuchtendes Blau.
+ca-totem|Totempfähle im Stanley Park|Künstler der First Nations erzählen mit diesen Pfählen die Geschichte einer Familie, mit Tieren wie Rabe, Bär und Wal.
+ca-cntower|CN Tower in Toronto|Mehr als dreißig Jahre lang war dieser 553 Meter hohe Turm der höchste der Welt. Du kannst draußen am Rand entlanggehen.
+ca-niagara|Niagarafälle|Auf der kanadischen Seite biegt sich der Wasserfall wie ein Hufeisen. Jede Sekunde fällt genug Wasser für ein olympisches Becken.
+# usa|Vereinigte Staaten|Schluchten, bunte Städte und die Freiheitsstatue|left=Goldener Westen;right=Wüstenstraße
+us-lincoln|Lincoln Memorial|Auf diesen Stufen in Washington hielt Martin Luther King 1963 seine Rede „I have a dream“.
+us-goldengate|Golden Gate Bridge|Ihre Farbe heißt International Orange. Schiffe sehen sie sogar im berühmten Nebel von San Francisco.
+us-canyon|Grand Canyon|Der Fluss Colorado brauchte Millionen Jahre, um diese Schlucht zu graben. An manchen Stellen ist sie 1.800 Meter tief.
+us-rushmore|Mount Rushmore|Vier Präsidenten blicken aus diesem Berg: Washington, Jefferson, Roosevelt und Lincoln. Jedes Gesicht ist 18 Meter hoch.
+us-liberty|Freiheitsstatue|Dieses Geschenk aus Frankreich kam 1885 in mehr als 200 Kisten an. Sie ist grün, weil Kupfer sich so verfärbt.
+# mexico|Mexiko|Städte der Maya und Azteken, Vulkane und Farben|left=Altes Mexiko;right=Maya-Küste
+mx-teotihuacan|Teotihuacán|Die Azteken fanden diese riesige Stadt schon verlassen vor. Sie nannten sie den Ort, an dem Götter geboren wurden.
+mx-guanajuato|Guanajuato|Diese Stadt wurde durch Silber reich. Viele Straßen verlaufen in Tunneln unter den Häusern.
+mx-tulum|Tulum|Die Maya bauten diese Stadt mit Mauer direkt über dem Karibischen Meer. Die Burg wies Schiffen den sicheren Weg.
+mx-cathedral|Kathedrale von Mexiko-Stadt|Die Stadt steht auf einem alten Seeboden. Die schwere Kathedrale sinkt langsam in den weichen Grund.
+mx-chichen|Chichén Itzá|Zweimal im Jahr lässt die untergehende Sonne eine Schlange aus Schatten die Treppe dieser Maya-Pyramide hinabkriechen.
+# cuba|Kuba|Alte Autos, Musik und spanische Festungen
+cu-capitolio|El Capitolio in Havanna|Es ähnelt dem Kapitol in Washington. Ein großer Diamant im Boden markiert den Nullpunkt der kubanischen Straßen.
+cu-vinales|Tal von Viñales|Diese runden Hügel heißen Mogotes. Dazwischen bauen Bauern Tabak an und pflügen noch mit Ochsen.
+cu-trinidad|Trinidad|Zucker machte diese Stadt vor langer Zeit reich. Die bunten Häuser und Pflasterstraßen haben sich seitdem kaum verändert.
+cu-street|Oldtimer von Havanna|Viele Autos hier stammen aus den 1950er-Jahren. Mit klugen Reparaturen und selbst gebauten Teilen fahren sie noch immer.
+cu-morro|Festung El Morro|Jahrhundertelang schützte diese Festung den Hafen von Havanna vor Piraten. Jeden Abend um neun ertönt noch ein Kanonenschuss.
+# jamaica|Jamaika|Reggae, Wasserfälle und blaue Berge
+jm-devon|Devon House|George Stiebel, einer der ersten schwarzen Millionäre der Karibik, baute dieses Haus 1881. Es ist für sein Eis beliebt.
+jm-dunns|Dunn’s River Falls|Du kannst diesen Wasserfall vom Strand bis nach oben erklettern, Hand in Hand in einer langen Kette.
+jm-portroyal|Fort Charles in Port Royal|Port Royal war eine berühmte Piratenstadt. 1692 versank der größte Teil bei einem Erdbeben im Meer.
+jm-marley|Bob Marleys Kingston|Bob Marley machte den Reggae aus Jamaika weltberühmt. Sein Haus in Kingston ist heute ein Museum.
+jm-bluemountains|Blue Mountains|Kaffee aus diesen nebligen Bergen gehört zu den begehrtesten der Welt.
+# haiti|Haiti|Die Bergfestung eines freien Volkes
+ht-iron|Eisenmarkt in Port-au-Prince|Dieser Markt aus Eisen wurde in Frankreich gebaut. Nach dem Erdbeben von 2010 stand er innerhalb eines Jahres wieder.
+ht-jacmel|Jacmel|Künstler in Jacmel basteln für den jährlichen Karneval riesige Tiermasken aus Papier.
+ht-sanssouci|Palast Sans-Souci|König Henri Christophe lebte in diesem prächtigen Palast. Ein Erdbeben machte ihn 1842 zu der Ruine, die du heute siehst.
+ht-bassinbleu|Bassin Bleu|Man erzählt, dass in diesem tiefen blauen Becken Wassergeister mit langem Haar leben und sich in den Höhlen verstecken.
+ht-citadelle|Citadelle Laferrière|1804 befreiten sich die Menschen hier aus der Sklaverei. Danach bauten sie diese riesige Festung, um frei zu bleiben.
+# dominican-republic|Dominikanische Republik|Die erste Stadt der Neuen Welt und lange Strände
+do-cathedral|Erste Kathedrale Amerikas|Santo Domingo ist die älteste spanische Stadt in Amerika. Diese Kathedrale wurde um 1540 fertig.
+do-alcazar|Alcázar de Colón|Diego Kolumbus, der Sohn des Entdeckers, lebte in diesem Palast. Er ist aus Korallenstein gebaut.
+do-limon|Wasserfall El Limón|Die meisten Besucher reiten auf einem Pferd durch den Wald zu diesem 40 Meter hohen Wasserfall.
+do-bavaro|Strand von Punta Cana|Korallenriffe vor der Küste brechen die großen Wellen. So bleibt das Wasser ruhig und warm.
+do-altos|Altos de Chavón|Dieses Dorf sieht 500 Jahre alt aus, wurde aber um 1980 gebaut. Im Steintheater treten berühmte Sänger auf.
+# guatemala|Guatemala|Pyramiden im Dschungel und rauchende Vulkane|left=Vulkanstraße;right=Hochlandstraße
+gt-antigua|Bogen Santa Catalina in Antigua|Durch diesen gelben Bogen konnten Nonnen die Straße überqueren, ohne gesehen zu werden.
+gt-atitlan|Atitlán-See|Dieser tiefe See füllt den Krater eines uralten Vulkans. In den Dörfern ringsum spricht man noch Maya-Sprachen.
+gt-quirigua|Stelen von Quiriguá|Einer dieser Steine ist mehr als zehn Meter hoch. Er ist der höchste, den die Maya je bearbeitet haben.
+gt-chichi|Markt von Chichicastenango|Donnerstags und sonntags kommen Tausende hierher, um gewebte Stoffe, Masken und Blumen zu verkaufen.
+gt-tikal|Tikal|Der Tempel des Großen Jaguars ragt 47 Meter über den Dschungel. Rundherum leben Brüllaffen.
+# belize|Belize|Ein blaues Loch im Meer und Maya-Tempel
+bz-swing|Drehbrücke in Belize City|Fast hundert Jahre lang drehten Arbeiter diese Brücke von Hand, damit Boote durchfahren konnten.
+bz-caracol|Caracol|Dieser Maya-Tempel ist noch immer eines der höchsten Gebäude in ganz Belize. Er ist etwa 43 Meter hoch.
+bz-cave|Höhle Actun Tunichil Muknal|Du schwimmst in diese Höhle hinein und siehst Töpfe und Knochen der Maya, die dort seit tausend Jahren liegen.
+bz-xunantunich|Xunantunich|Der Name bedeutet steinerne Frau, nach einem Geist, der diese Treppen hinaufsteigen und in der Wand verschwinden soll.
+bz-bluehole|Great Blue Hole|Dieses runde Loch im Meer ist 300 Meter breit und mehr als 120 Meter tief. Früher war es eine trockene Höhle.
+# honduras|Honduras|Maya-Könige aus Stein und Koralleninseln
+hn-comayagua|Kathedrale von Comayagua|Ihre Uhr ist eine der ältesten der Welt. Sie wurde vor etwa 900 Jahren gebaut und geht noch immer.
+hn-pulhapanzak|Pulhapanzak-Wasserfall|Mutige Besucher folgen einem Führer hinter das fallende Wasser in eine kleine Höhle.
+hn-roatan|Roatán|Roatán liegt am zweitlängsten Korallenriff der Welt. Taucher kommen von überall hierher.
+hn-fernando|Festung San Fernando de Omoa|Spanien baute diese runde Festung, um seine Silberschiffe vor Piraten zu schützen.
+hn-copan|Copán|Die Treppe von Copán trägt den längsten bekannten Maya-Text, mit mehr als 2.000 gemeißelten Zeichen.
+# el-salvador|El Salvador|Kleines Land, große Vulkane und tolle Wellen
+sv-santaana|Kathedrale von Santa Ana|Mit ihren dünnen Spitzen und weißen Verzierungen sieht diese Kirche aus wie aus Zucker.
+sv-izalco|Vulkan Izalco|Seeleute nannten den Izalco Leuchtturm des Pazifiks. Fast 200 Jahre lang sah man seine glühende Lava vom Meer aus.
+sv-tunco|Strand El Tunco|Surfer lieben die langen Wellen hier. Der große Felsen soll wie ein Schwein aussehen, und tunco heißt Schwein.
+sv-ceren|Joya de Cerén|Vor etwa 1.400 Jahren begrub Vulkanasche dieses Bauerndorf der Maya. Sogar die Bohnen in den Töpfen blieben erhalten.
+sv-tazumal|Tazumal|Mehr als tausend Jahre lang lebten Menschen um diese Pyramide. Sie handelten bis nach Mexiko und Panama.
+# nicaragua|Nicaragua|Zwillingsvulkane in einem riesigen See
+ni-leon|Kathedrale von León|Du darfst auf dem strahlend weißen Dach laufen, aber nur ohne Schuhe.
+ni-granada|Granada|Granada ist eine der ältesten Städte auf dem amerikanischen Festland, gegründet 1524. Du kannst sie mit der Pferdekutsche erkunden.
+ni-masaya|Vulkan Masaya|Hier schaust du in einen Krater und siehst glühend rote Lava. Früher nannte man ihn den Mund der Hölle.
+ni-castillo|El Castillo|1762 feuerte Rafaela Herrera, die 19-jährige Tochter des Kapitäns, die Kanonen ab, um diese Festung zu verteidigen.
+ni-ometepe|Insel Ometepe|Zwei Vulkane bilden eine Insel. Der See ist so groß, dass er eigene Wellen hat, und sogar Haie lebten darin.
+# costa-rica|Costa Rica|Faultiere, Frösche und Nebelwald
+cr-teatro|Nationaltheater in San José|Kaffeebauern zahlten eine Extrasteuer, um dieses Theater zu bauen. Es öffnete 1897.
+cr-monteverde|Hängebrücken von Monteverde|In diesem Nebelwald läufst du zwischen den Baumwipfeln. Hier lebt der seltene Quetzal, ein prächtiger Vogel.
+cr-rioceleste|Río Celeste|Wo zwei klare Bäche zusammenfließen, wird dieser Fluss leuchtend blau. Der Legende nach wuschen die Götter hier ihre Pinsel aus, nachdem sie den Himmel gemalt hatten.
+cr-manuel|Manuel Antonio|In diesem kleinen Park hängen Faultiere über dem Strand, und Affen schauen in jede offene Tasche.
+cr-arenal|Vulkan Arenal|Alle hielten den Arenal für einen gewöhnlichen Berg, bis er 1968 erwachte. Heute kannst du in seinen heißen Quellen baden.
+# panama|Panama|Wo ein Kanal zwei Ozeane verbindet
+pa-viejo|Panamá Viejo|Dieser Turm ist vom ersten Panama-Stadt übrig. Der Pirat Henry Morgan griff die Stadt 1671 an.
+pa-casco|Casco Viejo|Nachdem die alte Stadt abgebrannt war, baute man diese neue auf einer Landspitze, mit dicken Mauern gegen Piraten.
+pa-guna|Guna-Yala-Inseln|Die Guna verwalten diese Inseln selbst. Es gibt etwa eine für jeden Tag des Jahres.
+pa-biomuseo|Biomuseo|Der Architekt Frank Gehry faltete dieses Dach wie buntes Papier. Drinnen erfährst du, wie Panama zwei Kontinente verband.
+pa-canal|Panamakanal|Schleusen heben große Schiffe 26 Meter hoch und senken sie wieder. So kommen sie von einem Ozean zum anderen.
+# colombia|Kolumbien|Gold, Kaffee und eine bunte Stadt mit Mauern|left=Kaffeehügel;right=Verlorener Dschungel
+co-monserrate|Monserrate in Bogotá|Eine Seilbahn bringt dich zu dieser weißen Kirche, 3.152 Meter über dem Meer.
+co-cocora|Cocora-Tal|Wachspalmen sind die höchsten Palmen der Welt. Manche werden 60 Meter hoch, so hoch wie ein Haus mit zwanzig Stockwerken.
+co-ciudadperdida|Ciudad Perdida|Diese verlorene Stadt der Tairona ist älter als Machu Picchu. Man wandert etwa vier Tage, um sie zu sehen.
+co-guatape|Der Felsen von Guatapé|Etwa 700 Stufen führen im Zickzack durch einen Spalt in diesem Riesenfelsen. Oben siehst du ein Labyrinth aus blauen Seen.
+co-cartagena|Cartagena|Dicke Mauern hielten Piraten vom spanischen Gold fern. Der gelbe Uhrturm ist noch immer das Haupttor.
+# venezuela|Venezuela|Der höchste Wasserfall der Erde
+ve-coro|Coro|Die Häuser dieser alten Stadt sind aus Lehm und in warmen Farben bemalt. Am Stadtrand beginnen echte Sanddünen.
+ve-losroques|Los Roques|Rosa Flamingos und Meeresschildkröten leben rund um diese Koralleninseln in der Karibik.
+ve-merida|Seilbahn von Mérida|Sie ist eine der höchsten Seilbahnen der Welt und fährt bis auf 4.765 Meter, wo Schnee liegen kann.
+ve-roraima|Roraima|Dieser flache Berg ragt so hoch über den Dschungel, dass manche seiner Pflanzen und Frösche nirgendwo sonst leben.
+ve-angel|Salto Ángel|Dieser Wasserfall stürzt 979 Meter hinab, so tief wie kein anderer. Viel Wasser wird zu Nebel, bevor es unten ankommt.
+# ecuador|Ecuador|Die Mitte der Welt und Riesenschildkröten
+ec-basilica|Basilika in Quito|Schau dir diese Kirche genau an. Statt Monstern sitzen Schildkröten, Affen und Gürteltiere an den Wänden.
+ec-mitad|Mitte der Welt|Der Äquator gab Ecuador seinen Namen. Hier kannst du mit je einem Fuß in jeder Hälfte der Welt stehen.
+ec-galapagos|Galápagos-Inseln|Die Tiere hier brachten Charles Darwin auf große Ideen über den Wandel des Lebens. Riesenschildkröten können über 100 Jahre alt werden.
+ec-quilotoa|Kratersee Quilotoa|Dieser grüne See füllt einen Vulkan, der sich vor etwa 800 Jahren selbst in die Luft sprengte.
+ec-cotopaxi|Cotopaxi|Auf diesem aktiven Vulkan liegt das ganze Jahr Schnee, obwohl er fast am Äquator steht. Er ist 5.897 Meter hoch.
+# peru|Peru|Inkastädte hoch in den Anden|left=Verlorene Städte;right=Küste und Schlucht
+pe-cusco|Cusco|Cusco war die Hauptstadt des Inkareichs. Die Spanier setzten ihre Kirchen auf die starken Mauern der Inka.
+pe-rainbow|Regenbogenberg|Verschiedene Mineralien malen Streifen auf diesen Berg. Bis vor Kurzem war er unter Eis verborgen.
+pe-nazca|Nazca-Linien|Menschen zeichneten diese riesigen Bilder vor etwa 2.000 Jahren in die Wüste. Am besten siehst du sie aus der Luft.
+pe-colca|Colca-Schlucht|Diese Schlucht ist etwa doppelt so tief wie der Grand Canyon. Riesige Kondore segeln im Morgenwind darüber.
+pe-machu|Machu Picchu|Die Inka bauten diese Stadt um 1450 auf einen Bergrücken. Die Steine passen so gut, dass kein Mörtel nötig war.
+# bolivia|Bolivien|Ein Spiegel aus Salz und eine Stadt in den Wolken
+bo-lapaz|Seilbahnen von La Paz|In La Paz fahren die Leute mit der Seilbahn zur Arbeit, so wie andere mit der U-Bahn. Die Stadt liegt etwa 3.600 Meter hoch.
+bo-tiwanaku|Sonnentor|Dieses Tor in Tiwanaku wurde aus einem einzigen Steinblock gehauen, lange vor der Zeit der Inka.
+bo-titicaca|Titicacasee|Er ist der höchste See, auf dem große Schiffe fahren. Aus Schilf flechten Menschen hier Boote und sogar ganze Inseln.
+bo-potosi|Potosí und Cerro Rico|Aus diesem roten Berg kam so viel Silber, dass Potosí einst eine der größten Städte der Welt war.
+bo-uyuni|Salar de Uyuni|Dies ist die größte Salzfläche der Welt. Nach Regen wird sie zum Spiegel, und du scheinst durch den Himmel zu laufen.
+# brazil|Brasilien|Rio, Regenwald und Karneval|left=Amazonas;right=Stadt der Zukunft
+br-pelourinho|Pelourinho in Salvador|Trommler füllen diese steilen alten Straßen mit Musik. Salvador war die erste Hauptstadt Brasiliens.
+br-amazon|Amazonas-Regenwald|Etwa jede zehnte bekannte Tier- und Pflanzenart lebt am Amazonas. In den Flüssen schwimmen rosa Delfine.
+br-brasilia|Kathedrale von Brasília|Sechzehn weiße Säulen strecken sich wie Hände nach oben. Die Stadt Brasília wurde auf dem Papier geplant, in der Form eines Flugzeugs.
+br-iguazu|Iguaçu-Wasserfälle|Dies ist eine ganze Wand aus Wasser, mit etwa 275 Wasserfällen nebeneinander. Brasilien und Argentinien teilen sie sich.
+br-redeemer|Christusstatue|Sie breitet ihre Arme 28 Meter weit über Rio de Janeiro aus. Ein paar Mal im Jahr schlägt der Blitz ein.
+# paraguay|Paraguay|Jesuitenstädte und der donnernde Itaipú-Damm
+py-lopez|López-Palast in Asunción|In diesem Palast arbeitet der Präsident von Paraguay. Abends leuchtet er sanft über dem Fluss.
+py-trinidad|Jesuitenmission Trinidad|Guaraní und Priester bauten diese rote Steinstadt im 18. Jahrhundert. In die Wände sind Engel gemeißelt, die Musik machen.
+py-itaipu|Itaipú-Staudamm|Dieser Damm am Fluss Paraná erzeugt den meisten Strom Paraguays und bringt auch Licht in Millionen Häuser in Brasilien.
+py-chaco|Der Chaco|Der Chaco ist eine heiße, dornige Ebene, in der wenige Menschen leben. Flaschenbäume speichern Wasser in ihrem dicken Stamm.
+py-caacupe|Basilika von Caacupé|Jeden Dezember gehen etwa eine Million Menschen zu Fuß zu dieser Kirche, manche tagelang.
+# uruguay|Uruguay|Gauchos, Strände und eine riesige Hand
+uy-salvo|Palacio Salvo in Montevideo|Als er 1928 öffnete, war er eines der höchsten Gebäude Südamerikas.
+uy-colonia|Colonia del Sacramento|Schmuggler liebten dieses alte portugiesische Städtchen. Der Leuchtturm steht in der Ruine eines Klosters.
+uy-gaucho|Gaucho-Ranch|In Uruguay gibt es etwa drei Kühe pro Einwohner. Gauchos auf Pferden kümmern sich noch immer um sie.
+uy-casapueblo|Casapueblo|Der Künstler Carlos Páez Vilaró baute dieses weiße Haus in 36 Jahren von Hand, ein bisschen wie ein Vogel sein Nest.
+uy-hand|Die Hand von Punta del Este|Ein Künstler schuf diese riesige Hand 1982 in nur sechs Tagen. Es sieht aus, als käme jemand aus dem Sand.
+# argentina|Argentinien|Tango, Gletscher und weite Pampa|left=Buenos Aires;right=Patagonien
+ar-obelisco|Obelisk von Buenos Aires|Der Obelisk steht an einer der breitesten Straßen der Welt. 1936 wurde er in nur einem Monat gebaut.
+ar-boca|La Boca|Die Leute strichen diese Blechhäuser mit übrig gebliebener Schiffsfarbe. Auf der Straße wird Tango getanzt.
+ar-fitzroy|Fitz Roy|Die Menschen hier nannten ihn den rauchenden Berg, weil so oft eine Wolke um den Gipfel hängt.
+ar-manos|Cueva de las Manos|Menschen bliesen Farbe um ihre Hände auf diese Felswand. Die ältesten Abdrücke sind etwa 9.000 Jahre alt.
+ar-perito|Perito-Moreno-Gletscher|Diese Wand aus Eis ist etwa so hoch wie ein Haus mit zwanzig Stockwerken. Große Blöcke brechen ab und stürzen in den See.
+# chile|Chile|Steinriesen, die trockenste Wüste und eisige Türme|left=Atacama-Wüste;right=Seengebiet
+cl-valparaiso|Valparaíso|Seit mehr als hundert Jahren bringen kleine Aufzüge die Leute diese bunten Straßen hinauf.
+cl-atacama|Tal des Mondes|An manchen Orten der Atacama-Wüste regnet es fast nie. Forscher testen hier Roboter für den Mars.
+cl-osorno|Vulkan Osorno|Der Osorno ist ein perfekter Kegel mit einer weißen Mütze aus Schnee. Er spiegelt sich im See darunter.
+cl-torres|Torres del Paine|Drei Türme aus Granit gaben diesem Park seinen Namen. Darunter leben Pumas und wilde Guanakos.
+cl-moai|Moai der Osterinsel|Die Rapanui schufen fast tausend dieser Steinriesen. Unter der Erde haben viele einen ganzen Körper.
+# china|China|Die Große Mauer, Pandas und die Verbotene Stadt|left=Berge und Flüsse;right=Alte Hauptstadt
+cn-heaven|Himmelstempel|Hier beteten Kaiser für eine gute Ernte. Die große runde Halle wurde ohne einen einzigen Nagel gebaut.
+cn-guilin|Li-Fluss und Guilin|Diese spitzen Hügel am Li-Fluss sind auf der Rückseite des chinesischen 20-Yuan-Scheins zu sehen.
+cn-panda|Große Pandas von Chengdu|Ein Panda frisst etwa zwölf Stunden am Tag Bambus. Ein neugeborener Panda ist nur so lang wie ein Bleistift.
+cn-forbidden|Verbotene Stadt|500 Jahre lang durfte nur der Hof des Kaisers hinein. Der Palast soll 9.999 Zimmer haben, eins weniger als der Himmel.
+cn-wall|Chinesische Mauer|Alle Teile der Mauer zusammen sind mehr als 21.000 Kilometer lang. Das ist etwa der halbe Weg um die Erde.
+# japan|Japan|Der Fuji, Tempel und Kirschblüten|left=Kyoto;right=Hiroshima und Himeji
+jp-tokyo|Sensō-ji in Tokio|Dies ist der älteste Tempel in Tokio. Die rote Laterne in seinem Tor wiegt etwa 700 Kilo.
+jp-kinkaku|Goldener Pavillon in Kyoto|Die oberen zwei Stockwerke sind mit echtem Gold bedeckt. Der Teich ist als Spiegel gedacht.
+jp-itsukushima|Tor von Itsukushima|Bei Flut scheint dieses große Tor bei Hiroshima zu schweben. Es steht durch sein eigenes Gewicht, ohne Halt im Boden.
+jp-himeji|Burg Himeji|Sie heißt Burg des weißen Reihers, weil sie aussieht wie ein weißer Vogel, der gleich losfliegt.
+jp-fuji|Fuji|Japans höchster Berg ist ein schlafender Vulkan von 3.776 Metern. Zuletzt brach er 1707 aus.
+# south-korea|Südkorea|Bemalte Paläste und das lebhafte Seoul|left=Bergtempel;right=Vulkaninsel
+kr-seoultower|N Seoul Tower|Verliebte hängen hier Tausende Schlösser auf, als Zeichen, dass ihre Liebe hält.
+kr-bulguksa|Bulguksa-Tempel|Zwei Steinbrücken mit 33 Stufen führen zu diesem Tempel, als gingest du von der Erde in den Himmel.
+kr-seongsan|Seongsan Ilchulbong auf Jeju|Dieser alte Vulkan stieg aus dem Meer. Viele klettern früh am Morgen hinauf, um den Sonnenaufgang zu sehen.
+kr-hanok|Hanok-Dorf Bukchon|Diese alten Häuser haben warme Böden. Die Hitze des Küchenfeuers strömt unter den Zimmern hindurch.
+kr-gyeongbok|Gyeongbokgung-Palast|In diesem Palast in Seoul gibt es noch die Wachablösung in bunten alten Uniformen. Er wurde 1395 erbaut.
+# thailand|Thailand|Goldene Tempel und Inseln wie Türme|left=Altes Siam;right=Der goldene Norden
+th-arun|Wat Arun|Dieser Tempel der Morgenröte in Bangkok ist mit Scherben chinesischer Teller bedeckt.
+th-ayutthaya|Ayutthaya|In dieser alten Hauptstadt sind Baumwurzeln um den Steinkopf eines Buddhas gewachsen.
+th-phangnga|Bucht von Phang Nga|Diese Bucht ist voller Felsen, die wie Türme aufragen. Einer davon war in einem James-Bond-Film zu sehen.
+th-suthep|Doi Suthep in Chiang Mai|Es heißt, ein weißer Elefant wählte diesen Ort. Er stieg auf den Hügel, trompetete dreimal und legte sich hin.
+th-grandpalace|Großer Palast in Bangkok|Hier wohnt der Smaragd-Buddha. Der König wechselt seine goldenen Kleider dreimal im Jahr, für jede Jahreszeit.
+# vietnam|Vietnam|Reisterrassen, Laternen und eine Bucht voller Inseln|left=Kaiserstraße;right=Reisstraße
+vn-pillar|Einsäulenpagode in Hanoi|Dieser kleine Tempel steht auf einer einzigen Säule, wie eine Lotusblume, die aus dem Wasser wächst.
+vn-hue|Kaiserstadt Huế|Vietnams Kaiser lebten bis 1945 hinter diesen Mauern. Das mittlere Tor war nur für sie.
+vn-sapa|Reisterrassen von Sa Pa|Familien haben diese Stufen von Hand in die Berge gegraben. Im Frühsommer spiegelt das Wasser darin den Himmel.
+vn-hoian|Hội An|In Vollmondnächten schaltet diese alte Stadt die Lampen aus und zündet Hunderte Seidenlaternen an.
+vn-halong|Hạ-Long-Bucht|Der Legende nach schuf ein Drache diese Inseln, indem er Juwelen ausspuckte. Es sind fast zweitausend.
+# indonesia|Indonesien|Inseltempel, Drachen und Vulkane|left=Bali;right=Java
+id-monas|Monas in Jakarta|Die Flamme auf diesem 132 Meter hohen Turm ist mit Gold überzogen.
+id-tanahlot|Tanah Lot|Bei Flut wird dieser Tempel auf Bali zur Insel. Seeschlangen sollen ihn bewachen.
+id-prambanan|Prambanan|Der Legende nach musste ein Prinz in einer Nacht tausend Tempel bauen, um eine Prinzessin zu gewinnen. Einer fehlte ihm.
+id-bromo|Bromo|Du durchquerst ein Meer aus Sand bis zu diesem rauchenden Vulkan. Jedes Jahr werfen Menschen Gaben in seinen Krater.
+id-borobudur|Borobudur|Dies ist der größte buddhistische Tempel der Welt. Der Weg rundherum bis nach oben ist etwa fünf Kilometer lang.
+# cambodia|Kambodscha|Angkor, die verlorene Stadt im Dschungel|left=Dschungeltempel;right=Seestraße
+kh-palace|Königspalast in Phnom Penh|Der Boden der Silberpagode besteht hier aus mehr als 5.000 Silberfliesen.
+kh-taprohm|Ta Prohm|Riesige Bäume sind über diesen Tempel gewachsen. Ihre Wurzeln halten die Mauern wie gewaltige Finger zusammen.
+kh-tonlesap|Schwimmende Dörfer am Tonlé Sap|In der Regenzeit wird dieser See fünfmal so groß. Häuser, Läden und sogar Schulen schwimmen mit nach oben.
+kh-bayon|Bayon|Mehr als 200 riesige Steingesichter lächeln von den Türmen dieses Tempels herab.
+kh-angkor|Angkor Wat|Dies ist der größte Tempel der Welt. Er ist so beliebt, dass er auf der Flagge Kambodschas zu sehen ist.
+# nepal|Nepal|Auf dem Weg zum Mount Everest|left=See und Lumbini;right=Alte Königreiche
+np-swayam|Swayambhunath|Er heißt auch Affentempel, weil hier so viele Affen leben. Die gemalten Augen blicken in alle Richtungen.
+np-pokhara|Pokhara und der Phewa-See|In diesem See spiegelt sich der Fischschwanzberg. Niemand darf ihn besteigen, denn er ist heilig.
+np-lumbini|Lumbini|Hier wurde vor mehr als 2.500 Jahren der Buddha geboren.
+np-bhaktapur|Bhaktapur|Dieser Tempel hat fünf Dächer. Paare aus steinernen Ringern, Elefanten und Löwen bewachen die Treppe.
+np-everest|Mount Everest|Der höchste Berg der Erde misst 8.849 Meter. Edmund Hillary und Tenzing Norgay standen 1953 als Erste auf dem Gipfel.
+# sri-lanka|Sri Lanka|Löwenfelsen, Teehügel und Elefanten|left=Teeland;right=Südküste
+lk-anuradhapura|Ruwanwelisaya in Anuradhapura|Diese weiße Kuppel ist mehr als 2.100 Jahre alt. Rundherum steht eine lange Reihe steinerner Elefanten.
+lk-ella|Neun-Bogen-Brücke in Ella|Die Erbauer nahmen nur Stein, Ziegel und Zement, ganz ohne Stahl. Noch immer fahren Züge hier durch die Teehügel.
+lk-galle|Festung Galle|Portugiesische und niederländische Baumeister schufen diese Mauern. In der Nähe sitzen Fischer auf Pfählen über den Wellen.
+lk-kandy|Zahntempel in Kandy|Hier wird ein Zahn des Buddha aufbewahrt. Jeden Sommer ziehen geschmückte Elefanten in einem Umzug mit tausend Lichtern vorbei.
+lk-sigiriya|Sigiriya, der Löwenfelsen|Ein König baute seinen Palast auf diesen 180 Meter hohen Felsen. Du steigst zwischen den Pranken eines Riesenlöwen hinauf.
+# singapore|Singapur|Eine Gartenstadt der Zukunft|left=Kleine Gassen;right=Die Gärten
+sg-raffles|Raffles Hotel|Unter dem Billardzimmer wurde hier einmal ein Tiger gefunden. Er war aus einem Zirkus ausgerissen.
+sg-shophouses|Peranakan-Häuser|Diese schmalen Häuser mischen chinesische, malaiische und europäische Stile, mit bunten Fliesen an den Wänden.
+sg-flyer|Singapore Flyer|Eine Runde in diesem 165 Meter hohen Rad dauert eine halbe Stunde. An klaren Tagen siehst du drei Länder.
+sg-supertrees|Superbäume der Gardens by the Bay|Auf diesen Bäumen aus Stahl wachsen echte Pflanzen. Sie fangen Sonnenlicht ein und zeigen jeden Abend eine Lichtshow.
+sg-marina|Marina Bay Sands und der Merlion|Auf diesen drei Türmen liegt ein Park mit einem langen Schwimmbecken. Der Merlion ist halb Löwe, halb Fisch.
+# morocco|Marokko|Lehmburgen, blaue Gassen und die Wüste|left=Atlas und Wüste;right=Königsstädte
+ma-hassan|Hassan-II.-Moschee in Casablanca|Ein Teil dieser Moschee steht über dem Ozean. Ihr Turm ist etwa 200 Meter hoch.
+ma-aitben|Aït Benhaddou|Dieses Dorf aus Lehm war ein Halt für Kamelkarawanen. Hier wurden viele Filme gedreht, zum Beispiel Gladiator.
+ma-chefchaouen|Chefchaouen, die blaue Stadt|Jeden Frühling streichen die Leute ihre Häuser blau. Manche sagen, das hält Mücken fern.
+ma-merzouga|Saharadünen bei Merzouga|Die Dünen werden hier bis zu 150 Meter hoch. Der Wind lässt sie wandern, und manchmal summen sie.
+ma-marrakech|Koutoubia in Marrakesch|Der 77 Meter hohe Turm wacht seit etwa 1190 über die Stadt. Auf dem Platz in der Nähe gibt es Geschichtenerzähler und Trommler.
+# kenya|Kenia|Safari im Land der Löwen|left=Rift Valley;right=Küstenbahn
+ke-nairobi|Giraffen von Nairobi|Direkt neben Nairobi liegt ein Park mit wilden Giraffen und Löwen. Dahinter siehst du Hochhäuser.
+ke-nakuru|Flamingos im Rift Valley|Manchmal stehen mehr als eine Million Flamingos in diesen Seen. Ihr Futter macht sie rosa.
+ke-mountkenya|Mount Kenya|Kenia ist nach diesem Berg benannt. Er liegt fast am Äquator, aber nahe dem Gipfel gibt es Eis.
+ke-tsavo|Rote Elefanten von Tsavo|Elefanten sehen hier rot aus, weil sie in rotem Staub baden. Eine Bahn quert den Park auf hohen Stützen.
+ke-mara|Masai Mara|Jedes Jahr durchqueren mehr als eine Million Gnus und Zebras den Fluss Mara, um frisches Gras zu finden.
+# tanzania|Tansania|Kilimandscharo, Sansibar und die Serengeti|left=Weite Ebenen;right=Gewürzinseln
+tz-tarangire|Affenbrotbäume von Tarangire|Ein Affenbrotbaum speichert Tausende Liter Wasser in seinem dicken Stamm. Elefanten wissen das und kauen die Rinde.
+tz-serengeti|Serengeti|Serengeti bedeutet in der Sprache der Massai endlose Ebene. Löwen ruhen gern auf den runden Felsen.
+tz-ngorongoro|Ngorongoro-Krater|Ein riesiger Vulkan stürzte ein und schuf diesen Kessel, fast 20 Kilometer breit. Etwa 25.000 Tiere leben darin.
+tz-zanzibar|Stone Town auf Sansibar|Diese Insel ist berühmt für Nelken und andere Gewürze. Die alten Häuser haben große geschnitzte Holztüren.
+tz-kili|Kilimandscharo|Dies ist der höchste Berg Afrikas, 5.895 Meter. In etwa sechs Tagen wanderst du vom Regenwald bis zum Eis.
+# south-africa|Südafrika|Tafelberg, Pinguine und Safari|left=Kapküste;right=Berge und Safari
+za-union|Union Buildings in Pretoria|Hier wurde Nelson Mandela 1994 Präsident. Seine neun Meter hohe Statue öffnet die Arme für alle.
+za-robben|Pinguine am Boulders Beach|An diesem Strand bei Kapstadt leben wilde Pinguine. Sie klingen wie ein Esel.
+za-capepoint|Kap der Guten Hoffnung|Seeleute nannten es früher Kap der Stürme. Auf den Klippen um den Leuchtturm leben Paviane.
+za-kruger|Kruger-Nationalpark|Hier suchen Besucher die Big Five: Löwe, Leopard, Elefant, Nashorn und Büffel.
+za-table|Tafelberg in Kapstadt|Dieser Berg ist flach wie ein Tisch. Wenn eine Wolke darauf liegt, nennt man sie das Tischtuch.
+# ethiopia|Äthiopien|Kirchen aus dem Fels und der Blaue Nil|left=Burgen und Wasserfälle;right=Altes Königreich
+et-addis|Dreifaltigkeitskathedrale in Addis Abeba|Äthiopien hat einen eigenen Kalender mit dreizehn Monaten. Der Kaffee wurde in diesem Land entdeckt.
+et-bluenile|Wasserfälle des Blauen Nils|Die Menschen hier nennen sie rauchendes Wasser. Der Blaue Nil beginnt in Äthiopien und fließt bis nach Ägypten.
+et-gondar|Fasil Ghebbi, die Burgen von Gondar|Kaiser Fasilides baute hier vor fast 400 Jahren seine Burg. Im Garten wurden Löwen gehalten.
+et-axum|Obelisken von Aksum|Diese Steine sind etwa 1.700 Jahre alt und sehen aus wie hohe Häuser mit Türen und Fenstern. Einer steht noch 23 Meter hoch.
+et-lalibela|Felsenkirchen von Lalibela|Elf Kirchen wurden vor 800 Jahren in den harten Fels gehauen. Diese hier hat die Form eines Kreuzes.
+# madagascar|Madagaskar|Insel der Lemuren und riesigen Baobabs|left=Regenwald;right=Westküste
+mg-rova|Rova von Antananarivo|Dieser Palast der Königin steht auf dem höchsten Hügel der Hauptstadt. Zuerst war er aus Holz, später kam Stein darum.
+mg-andasibe|Lemuren von Andasibe|Wilde Lemuren leben nur auf Madagaskar. Der Indri singt so laut, dass du ihn zwei Kilometer weit hörst.
+mg-tsingy|Tsingy de Bemaraha|Tsingy heißt der Ort, an dem man nicht barfuß gehen kann. Es ist ein Wald aus scharfen Steinnadeln.
+mg-nosybe|Insel Nosy Be|Die Hälfte aller Chamäleonarten der Welt lebt auf Madagaskar. Im Spätsommer schwimmen Buckelwale vorbei.
+mg-baobabs|Allee der Baobabs|Diese Bäume sind 30 Meter hoch und können Hunderte Jahre alt sein. Man nennt sie auch verkehrt herum gewachsene Bäume.
+# australia|Australien|Roter Fels, Riff und Kängurus|left=Das Outback;right=Ozeanstraße
+au-harbour|Sydney Harbour Bridge|Sie heißt auch Kleiderbügel. Du kannst über ihren Bogen klettern, 134 Meter über dem Wasser.
+au-uluru|Uluru|Dieser heilige Fels der Anangu wechselt den ganzen Tag die Farbe. Bei Sonnenuntergang glüht er leuchtend rot.
+au-reef|Great Barrier Reef|Es ist das größte Riff der Welt, mehr als 2.300 Kilometer lang. Winzige Tiere, die Korallen, haben es gebaut.
+au-apostles|Zwölf Apostel|Nur acht dieser Felstürme stehen noch. Die Wellen nagen sie langsam weg.
+au-opera|Opernhaus Sydney|Die weißen Muscheln sind mit mehr als einer Million Fliesen bedeckt. Der Bau dauerte vierzehn Jahre.
+# new-zealand|Neuseeland|Fjorde, Geysire und Hobbit-Häuser|left=Nordinsel;right=Südinsel
+nz-auckland|Sky Tower in Auckland|Auckland heißt Stadt der Segel, weil so viele Leute ein Boot haben. Du kannst an einem Seil von diesem Turm springen.
+nz-hobbiton|Hobbingen|Dieses kleine Dorf wurde für die Filme zu Der Herr der Ringe gebaut. Die runden Türen haben viele Farben.
+nz-rotorua|Geysire von Rotorua|Heißes Wasser schießt bis zu 30 Meter hoch aus dem Boden. Die Māori kochen Essen im heißen Dampf.
+nz-tekapo|Kirche am Lake Tekapo|Feiner Steinstaub aus Gletschern macht diesen See leuchtend blau. Nachts sind die Sterne hier besonders klar.
+nz-milford|Milford Sound|Hier regnet es an etwa 180 Tagen im Jahr. Dann stürzen Hunderte Wasserfälle die Klippen hinunter.

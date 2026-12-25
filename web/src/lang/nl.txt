@@ -1,0 +1,596 @@
+# egypt|Egypte|Piramides, de Nijl en verdwenen tempels|giza=Gizeh;nile=Nijlweg;desert=Woestijnweg;luxor=Luxor;colossi=Kolossenweg;coast=Alexandrië
+pyramid|Grote Piramide|Ongeveer 4.500 jaar geleden gebouwd voor koning Cheops. Zo’n 3.800 jaar lang was dit het hoogste gebouw op aarde.
+sphinx|Grote Sfinx|Uitgehakt uit één rug van kalksteen en ongeveer 73 meter lang.
+nile|Feloeken op de Nijl|Deze zeilboten varen met de noordenwind stroomopwaarts en drijven daarna met de stroom terug.
+philae|Tempel van Philae|Deze tempel van Isis is blok voor blok naar een hoger eiland verplaatst, om hem te redden van het stijgende water.
+step|Trappenpiramide|Gemaakt voor koning Djoser. Het is de oudste piramide van Egypte.
+bent|Knikpiramide|De bouwers veranderden halverwege de helling. Daardoor kreeg hij deze vreemde vorm.
+karnak|Tempel van Karnak|Een laan met sfinxen van bijna 3 kilometer verbond deze tempel met de tempel van Luxor.
+kings|Vallei der Koningen|Hier liggen meer dan 60 graven verborgen. Dat van Toetanchamon werd in 1922 gevonden.
+colossi|Kolossen van Memnon|In de oudheid zei men dat een van deze beelden bij zonsopgang zong.
+siwa|Oase Siwa|Bronnen houden dit groene eiland in leven, ver weg in de Westelijke Woestijn.
+abu|Aboe Simbel|Twee keer per jaar schijnt de opkomende zon helemaal naar binnen, tot op de beelden achterin.
+lighthouse|Vuurtoren van Alexandrië|Een van de zeven wereldwonderen. Hij wees schepen meer dan duizend jaar de weg naar huis.
+# india|India|Paleizen, theeheuvels en de Taj Mahal|delhi=Delhi;rajasthan=Rajasthan;ganges=Gangesweg;agra=Agra;mumbai=Mumbaiweg;hampi=Hampi;madurai=Tempelweg;munnar=Theeheuvels;kerala=Kerala
+indiagate|India Gate|Deze boog van 42 meter in Delhi herdenkt Indiase soldaten die in en na de Eerste Wereldoorlog stierven.
+qutub|Qutub Minar|Meer dan 800 jaar geleden begon de bouw van deze bakstenen toren. Hij is ongeveer 73 meter hoog.
+hawa|Hawa Mahal|Het Paleis van de Winden heeft 953 raampjes, waar koele wind doorheen waait.
+amber|Amber Fort|Binnen is een zaal met kleine spiegels. Die zou al schitteren bij het licht van één kaars.
+varanasi|Varanasi|Meer dan 80 trappen, ghats genoemd, leiden hier naar de rivier de Ganges.
+golden|Gouden Tempel|De heiligste plek van de sikhs. De keuken geeft elke dag iedereen gratis te eten.
+taj|Taj Mahal|Keizer Shah Jahan bouwde hem ter herinnering aan zijn vrouw, Mumtaz Mahal.
+gateway|Gateway of India|Deze boog uit 1924 verwelkomde mensen die per schip in Mumbai aankwamen.
+chariot|Stenen wagen van Hampi|Hij lijkt klaar om weg te rijden, maar het is een kleine tempel van steen.
+meenakshi|Meenakshi-tempel|Duizenden beschilderde beelden bedekken de torens van deze tempel in Madurai.
+tea|Theeheuvels van Munnar|Hier groeit thee op ongeveer 1.600 meter hoogte, waar de lucht koel en mistig is.
+kerala|Backwaters van Kerala|Met zulke woonboten werd vroeger rijst over de kanalen en meren vervoerd.
+# france|Frankrijk|Kastelen, lavendel en de Eiffeltoren
+fr-arc|Arc de Triomphe|Napoleon gaf in 1806 opdracht voor deze boog. De bouw duurde dertig jaar.
+fr-michel|Mont-Saint-Michel|Bij vloed staat deze abdij in de zee. Bij eb kun je eromheen lopen.
+fr-chambord|Kasteel van Chambord|Dit jachtkasteel heeft een beroemde dubbele trap. Twee mensen kunnen naar boven zonder elkaar tegen te komen.
+fr-notredame|Notre-Dame van Parijs|Deze kathedraal werd in 2019 beschadigd door brand. In december 2024 gingen de deuren weer open.
+fr-eiffel|Eiffeltoren|Gebouwd voor een wereldtentoonstelling in 1889. Hij zou maar twintig jaar blijven staan.
+# italy|Italië|Scheve torens, gondels en gladiatoren
+it-pisa|Toren van Pisa|Al tijdens de bouw ging hij scheef staan, omdat de grond aan één kant zacht is.
+it-venice|Venetië|Venetië ligt op meer dan honderd eilandjes. De straten zijn er kanalen.
+it-florence|Kathedraal van Florence|De bakstenen koepel uit 1436 is nog altijd de grootste die ooit van baksteen is gebouwd.
+it-milan|Dom van Milaan|De bouw begon in 1386 en ging bijna zeshonderd jaar door.
+it-colosseum|Colosseum|Ongeveer 50.000 mensen konden hier naar de spelen van het oude Rome kijken.
+# uk|Verenigd Koninkrijk|Kastelen, steencirkels en de Big Ben
+uk-stonehenge|Stonehenge|Mensen zetten deze stenen ongeveer 4.500 jaar geleden neer. Sommige kwamen uit Wales, ver in het westen.
+uk-edinburgh|Kasteel van Edinburgh|Het kasteel staat op de prop van een oude vulkaan, hoog boven de stad.
+uk-caernarfon|Kasteel van Caernarfon|Koning Edward I begon in 1283 aan dit grote kasteel in Wales.
+uk-bigben|Big Ben|Big Ben is eigenlijk de naam van de grote klok die in deze toren hangt en luidt.
+uk-towerbridge|Tower Bridge|De weg gaat in het midden open, zodat hoge schepen erdoor kunnen varen.
+# spain|Spanje|Windmolens, paleizen en hoge torens
+es-alhambra|Alhambra|Moorse koningen woonden in dit paleis in Granada, tussen fonteinen en versierde muren.
+es-mancha|Windmolens van La Mancha|In een beroemd oud verhaal ziet Don Quichot zulke windmolens aan voor reuzen.
+es-segovia|Aquaduct van Segovia|De Romeinen stapelden deze blokken graniet zonder cement, en hij staat er nog steeds.
+es-guggenheim|Guggenheim Bilbao|Dit museum is bedekt met dunne platen titanium, die glanzen als vissenschubben.
+es-sagrada|Sagrada Família|Antoni Gaudí ontwierp deze kerk in Barcelona. Er wordt al sinds 1882 aan gebouwd.
+# germany|Duitsland|Kathedralen, vakwerkhuizen en een sprookjeskasteel
+de-brandenburg|Brandenburger Tor|Bijna dertig jaar lang liep de Berlijnse Muur vlak voor deze poort langs.
+de-cologne|Dom van Keulen|Het duurde meer dan 600 jaar voor hij af was. De twee torens zijn 157 meter hoog.
+de-frauenkirche|Frauenkirche in Dresden|Verwoest in 1945 en herbouwd met veel van de oude stenen. In 2005 ging de kerk weer open.
+de-tvtower|Televisietoren van Berlijn|Met 368 meter is dit het hoogste gebouw van Duitsland. In de draaiende bol kun je eten.
+de-neuschwanstein|Slot Neuschwanstein|Koning Ludwig II van Beieren bouwde dit droomkasteel. Het zou sprookjesfilms hebben geïnspireerd.
+# netherlands|Nederland|Tulpen, windmolens en grachten
+nl-kinderdijk|Molens van Kinderdijk|Hier staan negentien molens. Ze pompten water weg om het lage land droog te houden.
+nl-amsterdam|Amsterdamse grachten|Oude grachtenhuizen zijn smal, omdat eigenaren belasting betaalden voor de breedte van hun huis.
+nl-keukenhof|Keukenhof|Elke herfst planten tuinmannen hier met de hand ongeveer zeven miljoen bloembollen.
+nl-rijksmuseum|Rijksmuseum|Hier hangt de Nachtwacht van Rembrandt. Er loopt een fietspad dwars door het gebouw.
+nl-erasmus|Erasmusbrug|In Rotterdam noemen ze deze brug de Zwaan, vanwege zijn hoge gebogen nek.
+# greece|Griekenland|Witte dorpen en oude tempels
+gr-whitetower|Witte Toren van Thessaloniki|Hij hoorde ooit bij de stadsmuur. Nu slingert er een museum door de verdiepingen omhoog.
+gr-santorini|Santorini|Dit eiland is de rand van een enorme vulkaan, die meer dan 3.500 jaar geleden ontplofte.
+gr-meteora|Meteora|Monniken bouwden deze kloosters op hoge rotsen en werden in netten omhooggetrokken.
+gr-epidaurus|Theater van Epidaurus|Zelfs op de hoogste rij hoor je een zachte stem op het toneel.
+gr-parthenon|Parthenon|De inwoners van Athene bouwden deze tempel bijna 2.500 jaar geleden voor de godin Athena.
+# switzerland|Zwitserland|Bergen, meren en gezellige chalets
+ch-chapel|Kapelbrug|Deze overdekte houten brug in Luzern komt uit de 14e eeuw. Na een brand in 1993 is hij herbouwd.
+ch-chillon|Kasteel van Chillon|Het kasteel staat op een rots in het Meer van Genève, maar een paar stappen van de oever.
+ch-zytglogge|Zytglogge in Bern|Vlak voor elk heel uur dansen er kleine figuren op deze oude klokkentoren.
+ch-jetdeau|Jet d’Eau|Deze fontein in Genève spuit water ongeveer 140 meter de lucht in.
+ch-matterhorn|Matterhorn|Deze top van 4.478 meter werd in 1865 voor het eerst beklommen. De vorm is wereldberoemd.
+# portugal|Portugal|Kleurige paleizen aan de oceaan
+pt-evora|Romeinse tempel van Évora|Na bijna tweeduizend jaar staan veertien van de zuilen nog overeind.
+pt-roca|Cabo da Roca|Deze winderige kaap is het meest westelijke punt van het Europese vasteland.
+pt-porto|Dom Luís I-brug|Deze ijzeren brug in Porto heeft twee lagen: boven rijden trams en onder auto’s.
+pt-bomjesus|Bom Jesus do Monte|Honderden treden zigzaggen de heuvel op naar deze kerk bij Braga.
+pt-belem|Toren van Belém|Ontdekkingsreizigers voeren langs deze toren in Lissabon als ze de oceaan overstaken.
+# austria|Oostenrijk|Bergmeren, muziek en paleizen
+at-riesenrad|Reuzenrad van Wenen|Dit rad draait al sinds 1897 boven het Prater, een park in Wenen.
+at-hallstatt|Hallstatt|In de berg achter dit dorp graven mensen al zo’n 7.000 jaar naar zout.
+at-salzburg|Vesting Hohensalzburg|Mozart werd geboren in de stad onder deze vesting, een van de grootste burchten van Europa.
+at-stephens|Stephansdom|Ongeveer 230.000 glanzende tegels bedekken het zigzagdak van deze kerk in Wenen.
+at-schonbrunn|Slot Schönbrunn|Het zomerpaleis van de keizer heeft 1.441 kamers. In de tuin ligt de oudste dierentuin ter wereld.
+# ireland|Ierland|Groene heuvels, zeekliffen en oude kastelen
+ie-glendalough|Glendalough|Monniken bouwden deze ronde toren zo’n duizend jaar geleden. De deur zit hoog boven de grond.
+ie-moher|Kliffen van Moher|Deze kliffen storten meer dan 200 meter omlaag in de Atlantische Oceaan.
+ie-blarney|Kasteel van Blarney|Wie de Blarney Stone bovenin kust, wordt volgens de mensen een geweldige prater.
+ie-hapenny|Ha’penny Bridge|Om over deze brug in Dublin te lopen, moest je vroeger een halve penny betalen.
+ie-cashel|Rots van Cashel|De koningen van Munster regeerden vanaf deze rots, lang voordat de Normandiërs naar Ierland kwamen.
+# belgium|België|Belforten, marktpleinen en het Atomium
+be-bruges|Belfort van Brugge|Je klimt 366 treden naar de top. De 47 klokken spelen nog altijd liedjes over de stad.
+be-gravensteen|Gravensteen in Gent|De graven van Vlaanderen bouwden dit kasteel in 1180 midden in de stad.
+be-waterloo|Leeuw van Waterloo|Deze heuvel met een leeuw herinnert aan de slag bij Waterloo, waar Napoleon in 1815 verloor.
+be-grandplace|Grote Markt van Brussel|Om het jaar ligt er in augustus een tapijt van bloemen op dit plein in Brussel.
+be-atomium|Atomium|Het laat de atomen van een ijzerkristal zien, 165 miljard keer vergroot.
+# luxembourg|Luxemburg|Een klein land met kastelen en diepe dalen
+lu-vianden|Kasteel van Vianden|Na 1820 werd het een ruïne. Vanaf de jaren 70 is het zorgvuldig hersteld.
+lu-schiessen|Schiessentümpel|Dit stenen bruggetje gaat over drie watervallen, in een dal dat Klein Zwitserland heet.
+lu-adolphe|Adolfbrug|Bij de bouw in 1903 was dit de grootste stenen boogbrug ter wereld.
+lu-notredame|Notre-Dame van Luxemburg|Drie slanke torens rijzen op boven de oude binnenstad van Luxemburg.
+lu-palace|Groothertogelijk paleis|Luxemburg is het laatste land ter wereld met een groothertog. Dit is het paleis in de stad.
+# denmark|Denemarken|Vikingen, kastelen en een kleine zeemeermin
+dk-kronborg|Kasteel Kronborg|Shakespeare liet zijn toneelstuk Hamlet in dit kasteel spelen.
+dk-mermaid|De kleine zeemeermin|Sinds 1913 kijkt ze uit over de haven van Kopenhagen. Het verhaal is van Hans Christian Andersen.
+dk-viking|Vikingschepen van Roskilde|Hier zie je vijf echte vikingschepen uit de fjord van Roskilde. Ze lagen 900 jaar onder water.
+dk-roundtower|Ronde Toren|In deze toren in Kopenhagen loopt een breed pad omhoog. Tsaar Peter de Grote zou er te paard op zijn gereden.
+dk-nyhavn|Nyhavn|Hans Christian Andersen woonde aan deze kleurige haven en schreef er enkele van zijn eerste sprookjes.
+# sweden|Zweden|Rode huisjes, een koninklijk oorlogsschip en lichte bossen
+se-cityhall|Stadhuis van Stockholm|Elk jaar in december is hier het diner van de Nobelprijs.
+se-vasa|De Vasa|Dit oorlogsschip zonk in 1628 op zijn eerste reis. Na 333 jaar werd het opgetild. Nu staat het in een museum.
+se-dala|Dalapaard|Beschilderde houten paarden komen uit Dalarna. Het reuzenpaard in Avesta is 13 meter hoog.
+se-torso|Turning Torso|Deze toren in Malmö maakt van de grond tot de top een kwartslag.
+se-kalmar|Kasteel van Kalmar|De noordelijke koninkrijken spraken hier in 1397 af om samen één heerser te hebben.
+# norway|Noorwegen|Fjorden, staafkerken en sneeuw in het noorden
+no-borgund|Staafkerk van Borgund|Timmerlieden bouwden deze kerk rond 1180 van hout. Drakenkoppen bewaken het dak.
+no-preikestolen|Preikestolen|Deze platte rots hangt 604 meter boven de Lysefjord. Er staat geen hek langs de rand.
+no-holmenkollen|Skischans Holmenkollen|Skispringers vliegen boven Oslo van deze heuvel. De eerste wedstrijd was in 1892.
+no-opera|Operagebouw van Oslo|Je mag over het witte dak lopen, dat schuin het water in gaat.
+no-bryggen|Bryggen in Bergen|Kooplieden uit Duitsland handelden vanuit deze houten huizen honderden jaren in gedroogde vis.
+# finland|Finland|Besneeuwde bossen en het huis van de Kerstman
+fi-helsinki|Kathedraal van Helsinki|Deze witte kerk staat in Helsinki boven aan een enorme trap.
+fi-olavinlinna|Kasteel Olavinlinna|Elke zomer worden er opera’s gezongen in dit kasteel op een eiland in Savonlinna.
+fi-santa|Dorp van de Kerstman|De poolcirkel loopt dwars door dit dorp bij Rovaniemi.
+fi-uspenski|Uspenski-kathedraal|Dertien gouden toppen glanzen op deze rode bakstenen kerk in Helsinki.
+fi-sibelius|Sibeliusmonument|Meer dan 600 stalen pijpen eren Jean Sibelius, de grote Finse componist.
+# iceland|IJsland|Geisers, watervallen en zwarte stranden
+is-hallgrims|Hallgrímskirkja|Deze kerk in Reykjavik is ontworpen als zuilen van afgekoelde lava.
+is-strokkur|Geiser Strokkur|Om de paar minuten spuit deze geiser heet water tot 20 meter hoog, en soms hoger.
+is-reynisfjara|Strand van Reynisfjara|Het zand is zwart omdat het van lava komt. De rots lijkt op een reusachtig orgel.
+is-turf|Graszodenhuizen|IJslanders bedekten hun huizen met gras om de kou buiten te houden.
+is-skogafoss|Skógafoss|In de nevel van deze waterval zie je vaak een regenboog. Het water valt 60 meter naar beneden.
+# estonia|Estland|Middeleeuwse torens aan de Oostzee
+ee-viru|Virupoort|Deze twee torens bewaakten vroeger de weg naar de oude stad van Tallinn.
+ee-kuressaare|Kasteel van Kuressaare|Bisschoppen bouwden dit kasteel op het eiland Saaremaa. Het is een van de best bewaarde van de Baltische landen.
+ee-nevsky|Alexander Nevski-kathedraal|Elf klokken luiden in deze kathedraal op de Toompea-heuvel in Tallinn. De grootste weegt ongeveer 15 ton.
+ee-townhall|Raadhuis van Tallinn|Een windwijzer met de naam Oude Thomas waakt al sinds 1530 over Tallinn.
+ee-narva|Kasteel van Narva|De rivier onder dit kasteel is de grens met Rusland. Aan de overkant staat nog een vesting.
+# latvia|Letland|Barokke paleizen en de oude stad van Riga
+lv-freedom|Vrijheidsmonument|De vrouw bovenop houdt drie gouden sterren omhoog, één voor elke oude streek van Letland.
+lv-turaida|Kasteel Turaida|De naam komt uit de oude taal Lijfs en betekent tuin van de goden.
+lv-rundale|Paleis Rundāle|De architect van dit paleis ontwierp ook het Winterpaleis in Sint-Petersburg.
+lv-stpeters|Sint-Pieterskerk in Riga|Op de punt van de toren zit een gouden haan, 123 meter hoog.
+lv-blackheads|Zwarthoofdenhuis|Jonge kooplieden kwamen hier samen en dansten er. Volgens een bord stond in Riga in 1510 een van de eerste versierde kerstbomen.
+# lithuania|Litouwen|Een eilandkasteel en een heuvel vol kruisen
+lt-gediminas|Gediminastoren|Volgens de legende werd Vilnius hier gesticht nadat een hertog droomde van een ijzeren wolf.
+lt-crosses|Heuvel der Kruisen|Pelgrims hebben op deze kleine heuvel ruim 100.000 kruisen achtergelaten.
+lt-cathedral|Kathedraal van Vilnius|De klokkentoren staat los van de kerk. Hij hoorde ooit bij de muur van het kasteel.
+lt-anne|Sint-Annakerk|De voorkant bestaat uit 33 soorten baksteen. Napoleon zou de kerk mee naar Parijs hebben willen nemen.
+lt-trakai|Waterkasteel van Trakai|Grootvorsten van Litouwen woonden in dit kasteel midden in een meer.
+# poland|Polen|Bakstenen kastelen, marktpleinen en een draak
+pl-crane|Kraan van Gdańsk|Deze houten kraan tilde in de 15e eeuw lading uit schepen. Mensen liepen in grote raderen om hem aan te drijven.
+pl-malbork|Kasteel Malbork|Naar oppervlakte is dit het grootste kasteel ter wereld. Ridders begonnen in de 13e eeuw met de bouw.
+pl-mary|Mariakerk in Krakau|Elk uur speelt een trompetter vanaf de hoogste toren. Het wijsje stopt altijd halverwege.
+pl-palace|Paleis van Cultuur en Wetenschap|Het is 237 meter hoog en heeft theaters, musea en zelfs een zwembad.
+pl-wawel|Kasteel Wawel|Volgens de legende woonde er een draak in een grot onder deze heuvel in Krakau.
+# czechia|Tsjechië|De bruggen, klokken en kastelen van Praag
+cz-clock|Astronomische klok van Praag|De klok loopt sinds 1410. Elk uur trekken er kleine beelden van de apostelen voorbij.
+cz-charles|Karelsbrug|Op deze brug staan dertig beelden. Koning Karel IV legde in 1357 de eerste steen.
+cz-karlstejn|Kasteel Karlštejn|Keizer Karel IV bouwde dit kasteel om de kroonjuwelen veilig te bewaren.
+cz-dancing|Dansende Huis|Dit gebouw in Praag wordt ook Ginger en Fred genoemd, naar twee beroemde dansers.
+cz-castle|Praagse Burcht|Dit is de grootste oude burcht ter wereld. Binnen de muren staat de Sint-Vituskathedraal.
+# slovakia|Slowakije|Burchten op heuvels onder het Tatragebergte
+sk-ufo|UFO-brug|Het restaurant boven op deze brug in Bratislava lijkt op een vliegende schotel.
+sk-bratislava|Burcht van Bratislava|Deze witte burcht boven de Donau lijkt volgens de inwoners op een omgekeerde tafel.
+sk-spis|Burcht van Spiš|Dit is een van de grootste burchtruïnes van Midden-Europa. Er wonen grondeekhoorns omheen.
+sk-blue|De Blauwe Kerk|Alles is hier blauw: de muren, de dakpannen en zelfs de banken binnen.
+sk-bojnice|Kasteel Bojnice|Met zijn gracht en torens lijkt het een sprookje. Er is hier een feest met spoken en monsters.
+# hungary|Hongarije|Bruggen, bastions en een reusachtig parlement
+hu-heroes|Heldenplein|De engel Gabriël staat boven op de zuil, 36 meter boven het plein.
+hu-chain|Kettingbrug|In 1849 werd dit de eerste vaste brug tussen Boeda en Pest. Stenen leeuwen bewaken beide kanten.
+hu-bastion|Vissersbastion|De zeven torens staan voor de zeven stammen die Hongarije stichtten.
+hu-matthias|Matthiaskerk|Hier werden koningen gekroond. Het dak glanst met honderden gekleurde tegels.
+hu-parliament|Hongaars parlement|Het heeft 691 kamers en ongeveer 20 kilometer aan trappen.
+# slovenia|Slovenië|Het Meer van Bled, draken en een kasteel in een grot
+si-dragon|Drakenbrug|De draak is het symbool van Ljubljana. Volgens de legende vocht de held Jason hier met een draak.
+si-piran|Piran|Dit stadje aan de Adriatische Zee werd rijk door zout.
+si-predjama|Kasteel Predjama|Het is in de opening van een grot gebouwd. Een geheime tunnel hielp ooit een ridder tijdens een beleg.
+si-ljubljana|Kasteel van Ljubljana|Bij helder weer zie je vanaf de toren een derde van het hele land.
+si-bled|Meer van Bled|Luid de kerkklok op dit eiland en doe een wens. Men zegt dat die uitkomt.
+# croatia|Kroatië|Ommuurde steden aan een helderblauwe zee
+hr-pula|Arena van Pula|Deze Romeinse arena is 2.000 jaar oud. Er zijn nog altijd films en concerten.
+hr-dubrovnik|Dubrovnik|Je kunt over de stadsmuren helemaal rond de oude stad lopen, bijna twee kilometer.
+hr-plitvice|Plitvicemeren|Zestien meren stromen hier via watervallen in elkaar over. Het water lijkt groen, blauw of grijs.
+hr-marks|Sint-Marcuskerk in Zagreb|De gekleurde dakpannen laten de wapens van Kroatië en van de stad Zagreb zien.
+hr-split|Paleis van Diocletianus|Een Romeinse keizer bouwde dit paleis in Split voor zijn oude dag. Nu wonen er mensen en zijn er winkels.
+# bosnia|Bosnië en Herzegovina|Oude bruggen, bazaars en watervallen
+ba-sebilj|Sebilj in Sarajevo|Wie uit deze fontein drinkt, komt volgens de mensen terug naar Sarajevo.
+ba-mostar|Stari Most in Mostar|Jongeren duiken al honderden jaren van deze brug in de koude rivier.
+ba-jajce|Waterval van Jajce|Weinig steden hebben zo’n waterval in het midden, waar de ene rivier in de andere valt.
+ba-begova|Gazi Husrev-beg-moskee|Deze moskee uit 1530 was een van de eerste ter wereld met elektrisch licht.
+ba-vijecnica|Stadhuis van Sarajevo|De bibliotheek hier brandde in 1992 af. Pas na meer dan twintig jaar ging ze weer open.
+# serbia|Servië|Vestingen aan de Donau en een grote witte kerk
+rs-kalemegdan|Vesting van Belgrado|Hier komen twee grote rivieren samen, de Sava en de Donau. Veel legers vochten om deze heuvel.
+rs-golubac|Vesting Golubac|Tien torens bewaken hier de Donau, aan het begin van een diepe kloof die de IJzeren Poort heet.
+rs-djavolja|Đavolja Varoš|De naam betekent duivelsstad. Regen sleet hier 202 torens van aarde uit, elk met een stenen hoed.
+rs-petrovaradin|Vesting Petrovaradin|De wijzers van de klok zijn omgewisseld: de grote wijst de uren aan, zodat vissers hem van ver konden lezen.
+rs-sava|Kerk van de Heilige Sava|Dit is een van de grootste orthodoxe kerken ter wereld. De koepel werd in 1989 in één stuk opgetild.
+# montenegro|Montenegro|Zwarte bergen boven een stille baai
+me-kotor|Kotor|De muren klimmen tegen de berg achter de oude stad op. In de straten zijn katten de baas.
+me-rocks|Onze-Lieve-Vrouw van de Rotsen|Zeelui maakten dit eiland zelf, door hier honderden jaren lang stenen in zee te laten vallen.
+me-tara|Đurđevića-Tarabrug|De rivier de Tara stroomt ver onder deze brug door de diepste kloof van Europa.
+me-ostrog|Klooster Ostrog|Monniken bouwden dit witte klooster in de 17e eeuw recht in een hoge rotswand.
+me-stefan|Sveti Stefan|Dit kleine eiland was een vissersdorp. Een strook zand verbindt het met het strand.
+# albania|Albanië|Stenen steden en een stad met duizend ramen
+al-skanderbeg|Skanderbegplein|De held Skanderbeg verdedigde Albanië 25 jaar lang. Zijn standbeeld staat midden in Tirana.
+al-gjirokaster|Gjirokastër|Dit heet de stad van steen, omdat de daken van platte grijze leisteen zijn.
+al-berat|Berat|Berat heet de stad van de duizend ramen. Kijk omhoog langs de heuvel en je ziet waarom.
+al-ethem|Et’hem Bey-moskee|De muren zijn beschilderd met bomen, bruggen en watervallen. Dat zie je zelden in een moskee.
+al-butrint|Butrint|Grieken, Romeinen en Venetianen woonden in deze stad. Nu is het een stille ruïne in het bos.
+# north-macedonia|Noord-Macedonië|Het Meer van Ohrid en zijn kerkjes
+mk-stonebridge|Stenen Brug in Skopje|Deze brug verbindt de oude bazaar met het grote plein. Hij staat op de vlag van de stad.
+mk-bones|Baai van de Botten|Dit is een kopie van een dorp dat 3.000 jaar geleden op houten palen in het Meer van Ohrid stond.
+mk-samuel|Vesting van Samuel|Tsaar Samuel regeerde ongeveer duizend jaar geleden vanuit Ohrid. Achttien torens beschermden zijn vesting.
+mk-cross|Millenniumkruis|Dit kruis van 66 meter op de berg Vodno zie je vanuit heel Skopje.
+mk-kaneo|Sint-Janskerk in Kaneo|Dit kerkje staat op een rots boven het Meer van Ohrid, een van de oudste meren van Europa.
+# kosovo|Kosovo|Het oude Prizren en een heel jonge hoofdstad
+xk-newborn|Newborn-monument|Deze grote letters kwamen er in 2008, toen Kosovo zich onafhankelijk verklaarde. Elk jaar krijgen ze nieuwe verf.
+xk-prizren|Sinan Pasja-moskee|Sinds 1615 kijkt hij uit over de rivier en de oude stenen brug van Prizren.
+xk-library|Nationale bibliotheek in Pristina|Hij heeft 99 koepels en zit in een net van metaal. Mensen vinden hem prachtig of juist lelijk.
+xk-gracanica|Klooster Gračanica|Koning Milutin bouwde deze kerk rond 1321. Binnen zijn de muren bedekt met oude schilderingen.
+xk-fortress|Vesting van Prizren|Klim ’s avonds omhoog: vanaf hier ligt heel Prizren aan je voeten.
+# bulgaria|Bulgarije|Rozendalen, kloosters en rode rotsen
+bg-tsarevets|Vesting Tsarevets|Bulgaarse tsaren regeerden bijna tweehonderd jaar vanaf deze heuvel in Veliko Tarnovo.
+bg-belogradchik|Rotsen van Belogradchik|Wind en water vormden deze rode rotsen. Mensen zien er monniken, beren en een ruiter in.
+bg-plovdiv|Romeins theater van Plovdiv|Werklui vonden dit theater in de jaren 70 terug na een aardverschuiving. Er zijn nu weer voorstellingen.
+bg-nevsky|Alexander Nevski-kathedraal|De gouden koepels glanzen boven Sofia. Er passen ongeveer vijfduizend mensen in.
+bg-rila|Klooster van Rila|Zwarte en witte strepen lopen over de bogen. Een heilige kluizenaar stichtte het meer dan duizend jaar geleden.
+# romania|Roemenië|Beschilderde kerken en het kasteel van Dracula
+ro-ateneu|Roemeens Atheneum|Mensen uit heel Roemenië gaven elk één munt om deze concertzaal in Boekarest te helpen betalen.
+ro-column|Oneindige Zuil|Beeldhouwer Constantin Brâncuși maakte hem in 1938 ter herinnering aan soldaten uit de Eerste Wereldoorlog.
+ro-voronet|Klooster Voroneț|De buitenmuren zijn van boven tot onder beschilderd. Het bijzondere blauw is wereldberoemd.
+ro-peles|Kasteel Peleș|Dit was het eerste kasteel van Europa dat helemaal met eigen stroom werd verlicht.
+ro-bran|Kasteel Bran|Bezoekers zoeken hier graaf Dracula, maar die bestaat alleen in een boek.
+# ukraine|Oekraïne|Gouden koepels en eindeloze zonnebloemen
+ua-goldengate|Gouden Poort van Kyiv|Duizend jaar geleden was dit de hoofdpoort van Kyiv. Wat je nu ziet, is om de ruïne heen herbouwd.
+ua-kamianets|Kasteel van Kamjanets-Podilsky|Dit kasteel bewaakt een brug naar een stad op een rots. De rivier stroomt er bijna helemaal omheen.
+ua-lviv|Opera van Lviv|Onder dit operagebouw stroomt een rivier door een tunnel. Op het dak staan grote bronzen beelden.
+ua-motherland|Moeder Moederland|Ze is groter dan het Vrijheidsbeeld, zelfs als je de voetstukken niet meetelt.
+ua-sophia|Sint-Sofiakathedraal|De oudste delen van deze kathedraal in Kyiv zijn uit de 11e eeuw. Binnen zijn er gouden mozaïeken.
+# moldova|Moldavië|Wijngaarden, grotkloosters en wijnsteden
+md-arch|Triomfboog in Chișinău|De klok in deze boog is gegoten van het metaal van veroverde kanonnen.
+md-orhei|Orheiul Vechi|Monniken groeven dit klooster uit in een rots boven de rivier. Je kunt hun kamers nog bezoeken.
+md-soroca|Fort van Soroca|Vorst Stefan de Grote begon aan dit volmaakt ronde kasteel aan de rivier de Dnjestr.
+md-nativity|Geboortekathedraal|De witte kathedraal van Chișinău staat in een park met een bloemenmarkt ernaast.
+md-milestii|Wijnkelders Mileștii Mici|De kelders lopen ongeveer 200 kilometer onder de grond door. Bezoekers rijden er met de auto in rond.
+# belarus|Belarus|Sprookjeskastelen en wilde bizons
+by-gates|Poorten van Minsk|Deze tweelingtorens verwelkomen mensen die met de trein komen. Op één zit een heel grote klok.
+by-mir|Kasteel Mir|De vijf torens hebben patronen van baksteen en wit pleister. Geen twee zijn gelijk.
+by-nesvizh|Kasteel van Nesvizj|’s Nachts zou de Zwarte Dame, een verdrietige geest, door deze zalen lopen.
+by-library|Nationale bibliotheek van Belarus|Hij heeft de vorm van een geslepen diamant. ’s Nachts spelen er duizenden lichtjes op het glas.
+by-bison|Woud van Białowieża|Wisenten zijn de zwaarste landdieren van Europa. In dit oeroude bos leven ze in het wild.
+# russia|Rusland|Uivormige koepels, gouden fonteinen en sneeuw
+ru-winter|Winterpaleis|Dit paleis in Sint-Petersburg hoort bij de Hermitage, een museum waar tientallen katten de kelders bewaken.
+ru-peterhof|Fonteinen van Peterhof|Meer dan honderd fonteinen werken hier zonder pompen. Het water loopt gewoon omlaag.
+ru-kizhi|Kerk van Kizji|Timmerlieden bouwden deze houten kerk met 22 koepels meer dan 300 jaar geleden.
+ru-spasskaya|Spasskajatoren|Deze poorttoren van het Kremlin in Moskou heeft een klok die het nieuwe jaar inluidt.
+ru-basil|Pokrovkathedraal|Negen kleine kerken staan samen onder deze kleurige koepels op het Rode Plein.
+# vatican|Vaticaanstad|Het kleinste land ter wereld
+va-square|Sint-Pietersplein|Twee gebogen rijen met 284 zuilen lijken iedereen die hier staat te omhelzen.
+va-stairs|Wenteltrap van de Vaticaanse Musea|Twee trappen draaien om elkaar heen. Wie omhoog gaat, komt nooit iemand tegen die omlaag gaat.
+va-gardens|Vaticaanse Tuinen|De tuinen beslaan ongeveer de helft van het hele land.
+va-sistine|Sixtijnse Kapel|Michelangelo beschilderde het plafond in ongeveer vier jaar. In deze zaal worden nieuwe pausen gekozen.
+va-basilica|Sint-Pietersbasiliek|Dit is een van de grootste kerken ter wereld. Je kunt omhoog klimmen in de grote koepel.
+# monaco|Monaco|Jachten, paleizen en raceauto’s
+mc-casino|Casino van Monte Carlo|Dezelfde architect ontwierp de opera van Parijs. Inwoners van Monaco mogen hier niet gokken.
+mc-harbour|Port Hercule|Eén keer per jaar racen Formule 1-auto’s door de straten rond deze haven.
+mc-ocean|Oceanografisch Museum|Het museum rijst recht uit de rots boven zee op. Duiker Jacques Cousteau had hier ooit de leiding.
+mc-cathedral|Kathedraal van Monaco|Prinses Grace, vroeger een filmster in Hollywood, trouwde hier in 1956.
+mc-palace|Prinselijk paleis|Dezelfde familie, de Grimaldi’s, regeert hier al meer dan 700 jaar.
+# san-marino|San Marino|Drie torens op een berg
+sm-gate|Porta San Francesco|Dit is de poort naar de oude stad. San Marino noemt zichzelf de oudste republiek ter wereld.
+sm-cesta|Cesta-toren|De tweede van de drie torens staat op het hoogste punt van de Monte Titano. Er is een museum met oude wapens.
+sm-basilica|Basiliek van San Marino|Gewijd aan de heilige Marinus, de steenhouwer die het land in het jaar 301 zou hebben gesticht.
+sm-palazzo|Palazzo Pubblico|San Marino heeft twee staatshoofden tegelijk. Elk half jaar komen er nieuwe.
+sm-guaita|Guaita-toren|Dit is de oudste van de drie torens op de Monte Titano. Een deel was vroeger een gevangenis.
+# andorra|Andorra|Stenen kerkjes hoog in de Pyreneeën
+ad-vall|Casa de la Vall|Het parlement van Andorra kwam ongeveer driehonderd jaar in dit huis bijeen.
+ad-engolasters|Sant Miquel d’Engolasters|De toren is veel te hoog voor zo’n klein kerkje. Het is gebouwd in de 12e eeuw.
+ad-bridge|Brug van Margineda|Vanaf de 14e eeuw liepen kooplieden met hun muilezels over deze stenen brug.
+ad-caldea|Caldea|Water uit warme bronnen in de bergen vult de baden in deze glazen toren.
+ad-caselles|Sant Joan de Caselles|Dit kerkje is ongeveer negenhonderd jaar oud. De oude muurschilderingen zijn er nog.
+# liechtenstein|Liechtenstein|Een klein vorstendom in de Alpen
+li-redhouse|Rode Huis in Vaduz|Dit oude rode huis met zijn trapgevel staat boven de wijngaarden van Vaduz.
+li-gutenberg|Burcht Gutenberg|Hij staat op een losse heuvel boven het dorp Balzers. In de steentijd woonden hier al mensen.
+li-bridge|Oude Rijnbrug|Loop door deze houten brug en je bent in Zwitserland. De grens ligt in het midden.
+li-florin|Sint-Florinuskathedraal|De vorstelijke familie van Liechtenstein ligt naast deze kerk in Vaduz begraven.
+li-vaduz|Kasteel van Vaduz|Hier woont de vorst. Op de nationale feestdag in augustus nodigt hij iedereen uit voor een feest.
+# malta|Malta|Honingkleurige muren en beschilderde boten
+mt-mdina|Poort van Mdina|Mdina heet de stille stad, omdat er bijna geen auto’s mogen rijden.
+mt-luzzu|Luzzu-boten van Marsaxlokk|De geschilderde ogen op deze vissersboten zouden vissers op zee beschermen.
+mt-hagar|Ħaġar Qim|Deze tempel is meer dan 5.000 jaar oud. Dat is ouder dan de piramides van Gizeh.
+mt-mosta|Koepel van Mosta|In 1942 viel er tijdens een dienst een bom door deze koepel. Hij ontplofte niet en niemand raakte gewond.
+mt-angelo|Fort St. Angelo|In 1565 hielden de ridders van Malta in dit fort maandenlang stand tegen een veel groter leger.
+# cyprus|Cyprus|Aphrodites eiland van zon en steen
+cy-kolossi|Kasteel van Kolossi|Ridders maakten hier een zoete wijn, de Commandaria. Die wordt nog steeds gemaakt.
+cy-aphrodite|Rots van Aphrodite|Volgens het oude Griekse verhaal kwam de godin van de liefde precies hier uit het zeeschuim.
+cy-tombs|Koningsgraven|Hier liggen geen koningen, alleen rijke families. De graven zijn uit de rots gehakt.
+cy-lazarus|Sint-Lazaruskerk|Volgens het verhaal wekte Jezus Lazarus weer tot leven. Later werd hij bisschop, hier in Larnaca.
+cy-paphos|Kasteel van Paphos|Dit havenfort was ook gevangenis en zoutopslag. Nu zijn er concerten voor de deur.
+# turkey|Turkije|Luchtballonnen, bazaars en de Bosporus
+tr-galata|Galatatoren|Een verhaal uit de 17e eeuw gaat over een man die van deze toren over de Bosporus vloog, met zelfgemaakte vleugels.
+tr-ephesus|Bibliotheek van Celsus|Deze bibliotheek in Efeze had ooit zo’n 12.000 boekrollen. Ze is bijna 1.900 jaar geleden gebouwd.
+tr-pamukkale|Pamukkale|Warm bronwater liet hier laag na laag witte kalk achter. De naam betekent katoenkasteel.
+tr-cappadocia|Cappadocië|Mensen hakten huizen, kerken en hele ondergrondse steden in deze zachte rots. Bij zonsopgang vliegen er ballonnen.
+tr-sophia|Hagia Sophia|Bij de opening in 537 was dit het grootste gebouw ter wereld. Het was een kerk, een moskee, een museum en nu weer een moskee.
+# georgia|Georgië|Bergtorens en oude kloosters
+ge-narikala|Narikala en oud Tbilisi|Tbilisi begon bij warme zwavelbronnen. Onder deze bakstenen koepels kun je nog altijd een warm bad nemen.
+ge-svaneti|Torens van Svaneti|Families in deze hoge dorpen bouwden stenen torens om veilig te zijn. Veel ervan zijn zo’n duizend jaar oud.
+ge-vardzia|Vardzia|De grottenstad van koningin Tamar had honderden kamers, een kerk en zelfs wijnkelders in de rots.
+ge-peace|Vredesbrug|Elke avond knipperen er duizenden lichtjes op deze glazen brug in Tbilisi.
+ge-gergeti|Drie-eenheidskerk van Gergeti|Deze kerk staat op 2.170 meter hoogte, onder de berg Kazbek. Bij gevaar werden hier schatten verstopt.
+# armenia|Armenië|Roze steen, oude kerken en een hooggelegen meer
+am-square|Plein van de Republiek in Jerevan|Jerevan heet de roze stad, omdat zoveel huizen van roze vulkaansteen zijn.
+am-garni|Tempel van Garni|Deze tempel voor een zonnegod is de enige in zijn soort die in Armenië nog staat. Hij kijkt uit over een diep dal.
+am-geghard|Klooster Geghard|Een deel van dit klooster is uit de berg zelf gehakt, van het dak naar beneden tot de vloer.
+am-sevan|Sevanavank aan het Sevanmeer|Het Sevanmeer ligt 1.900 meter boven zee. Deze donkere stenen kerken zijn in 874 gesticht.
+am-khorvirap|Khor Virap en de berg Ararat|De heilige Gregorius zat hier dertien jaar opgesloten in een put. Daarachter, over de grens, ligt de berg Ararat.
+# azerbaijan|Azerbeidzjan|Het land van vuur aan de Kaspische Zee
+az-maiden|Maagdentoren|Niemand weet zeker wie de oudste toren van Bakoe bouwde, of waarom hij die vreemde lange zijkant heeft.
+az-gobustan|Moddervulkanen van Gobustan|Azerbeidzjan heeft meer moddervulkanen dan elk ander land. De borrelende modder is koud.
+az-sheki|Paleis van de kans van Sjeki|De ramen zijn puzzels van duizenden stukjes gekleurd glas, in elkaar gezet zonder spijkers of lijm.
+az-heydar|Heydar Aliyev-centrum|Architect Zaha Hadid ontwierp dit gebouw in Bakoe zonder één rechte lijn in het dak.
+az-flame|Vlamtorens|’s Nachts lichten deze drie torens in Bakoe op als reuzenvlammen. Al eeuwen brandt hier aardgas uit de grond.
+# kazakhstan|Kazachstan|Wijde steppe, raketten en een glanzende hoofdstad
+kz-zenkov|Hemelvaartkathedraal in Almaty|Deze houten kathedraal is 56 meter hoog. In 1911 schudde een zware aardbeving de stad, maar de kerk had bijna geen schade.
+kz-baikonur|Kosmodroom Bajkonoer|Joeri Gagarin, de eerste mens in de ruimte, vertrok hier op 12 april 1961.
+kz-charyn|Charyn-kloof|Wind en water sleten deze rode torens in miljoenen jaren uit. Eén deel heet de Vallei der Kastelen.
+kz-khan|Khan Shatyr|Deze reuzentent in Astana heeft binnen een strand. Buiten kan het in de winter dertig graden vriezen.
+kz-bayterek|Bajterek-toren|In een oude legende legt een tovervogel een gouden ei in de levensboom. Deze toren in Astana draagt dat ei.
+# jordan|Jordanië|Een rozerode stad en een zee waarin je drijft
+jo-amman|Citadel van Amman|De reusachtige stenen hand hier hoorde ooit bij een beeld van Hercules van ongeveer twaalf meter hoog.
+jo-jerash|Jerash|Deze Romeinse stad lag honderden jaren onder het zand. Daarom is er zoveel van bewaard gebleven.
+jo-deadsea|Dode Zee|Het water is zo zout dat je drijft als een kurk. De oever is de laagste plek op het land.
+jo-wadirum|Wadi Rum|Deze rode woestijn lijkt zo op Mars dat hier veel films over Mars zijn gemaakt.
+jo-petra|Petra|De Nabateeërs hakten deze schatkamer zo’n 2.000 jaar geleden recht in de rozerode rots.
+# uae|Verenigde Arabische Emiraten|Woestijnduinen en de hoogste toren|left=Oud Dubai;right=Abu Dhabi
+ae-fahidi|Al Fahidi in oud Dubai|Deze windtorens vangen de bries en duwen die het huis in. Ze werkten al lang voordat er ventilatoren waren.
+ae-burjarab|Burj Al Arab|Dit hotel heeft de vorm van een scheepszeil en staat op een eigen kunstmatig eiland.
+ae-mosque|Sjeik Zayed-moskee|Deze witte moskee in Abu Dhabi heeft 82 koepels en plaats voor ongeveer 40.000 bezoekers.
+ae-liwa|Duinen van Liwa|Liwa ligt aan de rand van het Lege Kwartier, de grootste aaneengesloten zandwoestijn op aarde.
+ae-burjkhalifa|Burj Khalifa|Met 828 meter is dit het hoogste gebouw ter wereld. Vanaf de top kun je de zon twee keer zien ondergaan.
+# canada|Canada|Donderende watervallen, bossen en turquoise meren|left=Rocky Mountains;right=Totempad
+ca-quebec|Château Frontenac|Dit kasteel in Quebec is eigenlijk een hotel. Eronder bouwden Franse kolonisten in 1608 hun eerste huizen.
+ca-moraine|Moraine Lake|Fijn steenstof van de gletsjers geeft dit meer in de Rocky Mountains zijn felblauwe kleur.
+ca-totem|Totempalen van Stanley Park|Kunstenaars van de First Nations vertellen met deze palen het verhaal van een familie, met dieren als de raaf, beer en walvis.
+ca-cntower|CN Tower in Toronto|Meer dan dertig jaar was deze toren van 553 meter de hoogste ter wereld. Je kunt er buiten langs de rand lopen.
+ca-niagara|Niagarawatervallen|Aan de Canadese kant buigt de waterval als een hoefijzer. Elke seconde valt er genoeg water voor een olympisch zwembad.
+# usa|Verenigde Staten|Kloven, bruisende steden en het Vrijheidsbeeld|left=Gouden Westen;right=Woestijnweg
+us-lincoln|Lincoln Memorial|Op deze trappen in Washington hield Martin Luther King in 1963 zijn toespraak ‘I have a dream’.
+us-goldengate|Golden Gate Bridge|De kleur heet internationaal oranje. Schepen zien de brug zelfs in de beroemde mist van San Francisco.
+us-canyon|Grand Canyon|De rivier de Colorado sleet deze kloof in miljoenen jaren uit. Op sommige plekken is hij 1.800 meter diep.
+us-rushmore|Mount Rushmore|Vier presidenten kijken uit deze berg: Washington, Jefferson, Roosevelt en Lincoln. Elk gezicht is 18 meter hoog.
+us-liberty|Vrijheidsbeeld|Dit cadeau van Frankrijk kwam in 1885 aan in meer dan 200 kisten. Het is groen omdat koper zo verkleurt.
+# mexico|Mexico|Maya- en Azteekse steden, vulkanen en kleur|left=Oud Mexico;right=Mayakust
+mx-teotihuacan|Teotihuacán|De Azteken vonden deze enorme stad al verlaten. Ze noemden hem de plek waar goden werden geboren.
+mx-guanajuato|Guanajuato|Deze stad werd rijk door zilver. Veel straten lopen door tunnels onder de huizen.
+mx-tulum|Tulum|De Maya’s bouwden deze ommuurde stad vlak boven de Caribische Zee. Het kasteel wees schepen de veilige weg.
+mx-cathedral|Kathedraal van Mexico-Stad|De stad staat op de bodem van een oud meer. De zware kathedraal zakt langzaam weg in de zachte grond.
+mx-chichen|Chichén Itzá|Twee keer per jaar laat de ondergaande zon een slang van schaduw langs de trap van deze Mayapiramide kruipen.
+# cuba|Cuba|Oude auto’s, muziek en Spaanse forten
+cu-capitolio|El Capitolio in Havana|Het lijkt op het Capitool in Washington. Een grote diamant in de vloer is het nulpunt van de Cubaanse wegen.
+cu-vinales|Vallei van Viñales|Deze ronde heuvels heten mogotes. Boeren telen er tabak en ploegen nog met ossen.
+cu-trinidad|Trinidad|Suiker maakte deze stad lang geleden rijk. De kleurige huizen en straatkeien zijn sindsdien nauwelijks veranderd.
+cu-street|Oude auto’s van Havana|Veel auto’s hier komen uit de jaren 50. Eigenaren houden ze rijdend met slimme reparaties en zelfgemaakte onderdelen.
+cu-morro|Kasteel El Morro|Eeuwenlang beschermde dit fort de haven van Havana tegen piraten. Elke avond om negen uur klinkt er nog een kanonschot.
+# jamaica|Jamaica|Reggae, watervallen en blauwe bergen
+jm-devon|Devon House|George Stiebel, een van de eerste zwarte miljonairs van de Cariben, bouwde dit huis in 1881. Het is geliefd om zijn ijs.
+jm-dunns|Dunn’s River Falls|Je kunt deze waterval van het strand tot de top beklimmen, hand in hand in een lange rij.
+jm-portroyal|Fort Charles in Port Royal|Port Royal was een beroemde piratenstad. In 1692 verdween het grootste deel door een aardbeving in zee.
+jm-marley|Het Kingston van Bob Marley|Bob Marley maakte de reggae uit Jamaica wereldberoemd. Zijn huis in Kingston is nu een museum.
+jm-bluemountains|Blue Mountains|Koffie uit deze mistige bergen is een van de meest gewilde ter wereld.
+# haiti|Haïti|De bergvesting van een vrij volk
+ht-iron|IJzeren Markt in Port-au-Prince|Deze ijzeren markt is in Frankrijk gemaakt. Na de aardbeving van 2010 is hij binnen een jaar herbouwd.
+ht-jacmel|Jacmel|Kunstenaars in Jacmel maken van papier reusachtige dierenmaskers voor het jaarlijkse carnaval.
+ht-sanssouci|Paleis Sans-Souci|Koning Henri Christophe woonde in dit grote paleis. Door een aardbeving in 1842 werd het de ruïne die je nu ziet.
+ht-bassinbleu|Bassin Bleu|Volgens een verhaal wonen er watergeesten met lang haar in dit diepe blauwe bad. Ze verstoppen zich in de grotten.
+ht-citadelle|Citadelle Laferrière|In 1804 bevrijdden de mensen hier zich uit de slavernij. Daarna bouwden ze deze reusachtige vesting om vrij te blijven.
+# dominican-republic|Dominicaanse Republiek|De eerste stad van de Nieuwe Wereld en lange stranden
+do-cathedral|Eerste kathedraal van Amerika|Santo Domingo is de oudste Spaanse stad van Amerika. Deze kathedraal was rond 1540 klaar.
+do-alcazar|Alcázar de Colón|Diego Columbus, de zoon van de ontdekkingsreiziger, woonde in dit paleis. Het is gebouwd van koraalsteen.
+do-limon|Waterval El Limón|De meeste bezoekers rijden te paard door het bos naar deze waterval van 40 meter.
+do-bavaro|Strand van Punta Cana|Koraalriffen voor de kust breken de hoge golven. Zo blijft het water rustig en warm.
+do-altos|Altos de Chavón|Dit dorp lijkt 500 jaar oud, maar het is rond 1980 gebouwd. Beroemde zangers treden op in het stenen theater.
+# guatemala|Guatemala|Junglepiramides en rokende vulkanen|left=Vulkaanweg;right=Hooglandweg
+gt-antigua|Boog van Santa Catalina in Antigua|Door deze gele boog konden nonnen de straat oversteken zonder gezien te worden.
+gt-atitlan|Meer van Atitlán|Dit diepe meer vult de krater van een oude vulkaan. In de dorpen eromheen spreken ze nog Mayatalen.
+gt-quirigua|Stèles van Quiriguá|Een van deze stenen is meer dan tien meter hoog. Het is de hoogste steen die de Maya’s ooit bewerkten.
+gt-chichi|Markt van Chichicastenango|Op donderdag en zondag komen hier duizenden mensen om geweven stoffen, maskers en bloemen te verkopen.
+gt-tikal|Tikal|De Tempel van de Grote Jaguar steekt 47 meter boven de jungle uit. Overal eromheen leven brulapen.
+# belize|Belize|Een blauw gat in zee en Mayatempels
+bz-swing|Draaibrug in Belize City|Bijna honderd jaar lang draaiden arbeiders deze brug met de hand open, zodat boten erdoor konden.
+bz-caracol|Caracol|Deze Mayatempel is nog altijd een van de hoogste gebouwen van heel Belize. Hij is ongeveer 43 meter hoog.
+bz-cave|Grot Actun Tunichil Muknal|Je zwemt deze grot in om potten en botten van de Maya’s te zien, die er al duizend jaar liggen.
+bz-xunantunich|Xunantunich|De naam betekent stenen vrouw, naar een geest die deze trappen op zou lopen en in de muur verdwijnt.
+bz-bluehole|Great Blue Hole|Dit ronde gat in zee is 300 meter breed en meer dan 120 meter diep. Ooit was het een droge grot.
+# honduras|Honduras|Gebeeldhouwde Mayakoningen en koraaleilanden
+hn-comayagua|Kathedraal van Comayagua|De klok is een van de oudste ter wereld. Hij is zo’n 900 jaar geleden gemaakt en loopt nog steeds.
+hn-pulhapanzak|Pulhapanzak-waterval|Dappere bezoekers volgen een gids achter het vallende water, een kleine grot in.
+hn-roatan|Roatán|Roatán ligt aan het op één na langste koraalrif ter wereld. Duikers komen er overal vandaan.
+hn-fernando|Vesting San Fernando de Omoa|Spanje bouwde dit ronde fort om zijn zilverschepen tegen piraten te beschermen.
+hn-copan|Copán|Op de trap van Copán staat de langste Mayatekst die ooit is gevonden, met meer dan 2.000 gebeeldhouwde tekens.
+# el-salvador|El Salvador|Klein land, grote vulkanen en hoge golven
+sv-santaana|Kathedraal van Santa Ana|Met zijn dunne punten en wit kantwerk lijkt deze kerk van suiker gemaakt.
+sv-izalco|Vulkaan Izalco|Zeelui noemden Izalco de vuurtoren van de Stille Oceaan. Bijna 200 jaar lang zag je de gloeiende lava vanaf zee.
+sv-tunco|Strand El Tunco|Surfers houden van de lange golven hier. De grote rots lijkt op een varken, en tunco betekent varken.
+sv-ceren|Joya de Cerén|Ongeveer 1.400 jaar geleden bedolf vulkaanas dit boerendorp van de Maya’s. Zelfs de bonen in de potten bleven bewaard.
+sv-tazumal|Tazumal|Meer dan duizend jaar woonden er mensen rond deze piramide. Ze handelden tot in Mexico en Panama.
+# nicaragua|Nicaragua|Tweelingvulkanen in een reusachtig meer
+ni-leon|Kathedraal van León|Je mag over het stralend witte dak lopen, maar alleen zonder schoenen.
+ni-granada|Granada|Granada is een van de oudste steden op het Amerikaanse vasteland, gesticht in 1524. Je kunt er in een paardenkoets rondrijden.
+ni-masaya|Vulkaan Masaya|Hier kijk je in een krater en zie je gloeiend rode lava. Vroeger heette dit de mond van de hel.
+ni-castillo|El Castillo|In 1762 vuurde Rafaela Herrera, de 19-jarige dochter van de kapitein, de kanonnen af om dit fort te verdedigen.
+ni-ometepe|Eiland Ometepe|Twee vulkanen vormen één eiland. Het meer is zo groot dat het eigen golven heeft, en er leefden zelfs haaien.
+# costa-rica|Costa Rica|Luiaards, kikkers en nevelwoud
+cr-teatro|Nationaal Theater in San José|Koffieboeren betaalden extra belasting om dit theater te bouwen. Het ging in 1897 open.
+cr-monteverde|Hangbruggen van Monteverde|In dit nevelwoud loop je tussen de boomtoppen. Hier leeft de zeldzame quetzal, een prachtige vogel.
+cr-rioceleste|Río Celeste|Deze rivier wordt felblauw waar twee heldere beken samenkomen. Volgens een legende spoelden de goden hier hun kwasten uit nadat ze de hemel hadden geverfd.
+cr-manuel|Manuel Antonio|In dit kleine park hangen luiaards boven het strand. Aapjes kijken in elke open tas.
+cr-arenal|Vulkaan Arenal|Iedereen dacht dat Arenal gewoon een berg was, tot hij in 1968 wakker werd. Nu kun je uitrusten in zijn warme bronnen.
+# panama|Panama|Waar een kanaal twee oceanen verbindt
+pa-viejo|Panamá Viejo|Deze toren is over van het eerste Panama-Stad. De piraat Henry Morgan viel de stad in 1671 aan.
+pa-casco|Casco Viejo|Nadat de oude stad was afgebrand, bouwden mensen deze nieuwe op een punt in zee, met dikke muren tegen piraten.
+pa-guna|Guna Yala-eilanden|De Guna besturen deze eilanden zelf. Er is er ongeveer één voor elke dag van het jaar.
+pa-biomuseo|Biomuseo|Architect Frank Gehry vouwde dit dak als gekleurd papier. Binnen lees je hoe Panama twee werelddelen verbond.
+pa-canal|Panamakanaal|Sluizen tillen grote schepen 26 meter omhoog en weer omlaag. Zo varen ze van de ene oceaan naar de andere.
+# colombia|Colombia|Goud, koffie en een kleurige ommuurde stad|left=Koffieheuvels;right=Verloren jungle
+co-monserrate|Monserrate in Bogotá|Een kabelbaan brengt je naar deze witte kerk, 3.152 meter boven zee.
+co-cocora|Cocoravallei|Waspalmen zijn de hoogste palmen ter wereld. Sommige worden 60 meter, zo hoog als een gebouw van twintig verdiepingen.
+co-ciudadperdida|Ciudad Perdida|Deze verloren stad van de Tairona is ouder dan Machu Picchu. Je loopt ongeveer vier dagen om hem te zien.
+co-guatape|De rots van Guatapé|Ongeveer 700 treden zigzaggen door een spleet in deze reuzenrots. Boven zie je een doolhof van blauwe meren.
+co-cartagena|Cartagena|Dikke muren hielden piraten weg van het Spaanse goud. De gele klokkentoren is nog altijd de hoofdpoort.
+# venezuela|Venezuela|De hoogste waterval op aarde
+ve-coro|Coro|De huizen in deze oude stad zijn van aarde, geschilderd in warme kleuren. Aan de rand van de stad beginnen echte zandduinen.
+ve-losroques|Los Roques|Roze flamingo’s en zeeschildpadden leven rond deze koraaleilanden in de Caribische Zee.
+ve-merida|Kabelbaan van Mérida|Dit is een van de hoogste kabelbanen ter wereld. Hij gaat naar 4.765 meter, waar sneeuw kan liggen.
+ve-roraima|Roraima|Deze platte berg steekt zo hoog boven de jungle uit dat sommige planten en kikkers nergens anders leven.
+ve-angel|Angelwaterval|Deze waterval stort 979 meter naar beneden, de hoogste ter wereld. Veel water wordt nevel voordat het de grond raakt.
+# ecuador|Ecuador|Het midden van de wereld en reuzenschildpadden
+ec-basilica|Basiliek in Quito|Kijk goed naar deze kerk. In plaats van monsters zitten er schildpadden, apen en gordeldieren op de muren.
+ec-mitad|Het midden van de wereld|Ecuador is naar de evenaar genoemd. Hier kun je met één voet in elke helft van de wereld staan.
+ec-galapagos|Galapagoseilanden|De dieren hier brachten Charles Darwin op grote ideeën over hoe het leven verandert. Reuzenschildpadden kunnen ouder dan 100 worden.
+ec-quilotoa|Kratermeer Quilotoa|Dit groene meer vult een vulkaan die zichzelf zo’n 800 jaar geleden opblies.
+ec-cotopaxi|Cotopaxi|Op deze actieve vulkaan ligt het hele jaar sneeuw, ook al ligt hij bijna op de evenaar. Hij is 5.897 meter hoog.
+# peru|Peru|Incasteden hoog in de Andes|left=Verloren steden;right=Kust en kloof
+pe-cusco|Cusco|Cusco was de hoofdstad van het Incarijk. De Spanjaarden zetten hun kerken boven op de sterke Incamuren.
+pe-rainbow|Regenboogberg|Verschillende mineralen geven deze berg zijn strepen. Tot voor kort lag hij verborgen onder het ijs.
+pe-nazca|Nazcalijnen|Mensen tekenden deze reusachtige figuren zo’n 2.000 jaar geleden in de woestijn. Je ziet ze het best vanuit de lucht.
+pe-colca|Colcakloof|Deze kloof is ongeveer twee keer zo diep als de Grand Canyon. Reusachtige condors zweven erover op de ochtendwind.
+pe-machu|Machu Picchu|De Inca’s bouwden deze stad rond 1450 op een bergrug. De stenen passen zo goed dat er geen cement nodig was.
+# bolivia|Bolivia|Een spiegel van zout en een stad in de wolken
+bo-lapaz|Kabelbanen van La Paz|In La Paz nemen mensen de kabelbaan naar hun werk, zoals anderen de metro. De stad ligt op ongeveer 3.600 meter.
+bo-tiwanaku|Zonnepoort|Deze poort in Tiwanaku is uit één blok steen gehakt, lang voor de tijd van de Inca’s.
+bo-titicaca|Titicacameer|Dit is het hoogste meer waar grote schepen op varen. Mensen vlechten er boten van riet, en zelfs hele eilanden.
+bo-potosi|Potosí en de Cerro Rico|Uit deze rode berg kwam zoveel zilver dat Potosí ooit een van de grootste steden ter wereld was.
+bo-uyuni|Salar de Uyuni|Dit is de grootste zoutvlakte ter wereld. Na regen wordt het een spiegel en lijk je door de lucht te lopen.
+# brazil|Brazilië|Rio, regenwoud en carnaval|left=Amazone;right=Stad van de toekomst
+br-pelourinho|Pelourinho in Salvador|Trommelaars vullen deze steile oude straten met muziek. Salvador was de eerste hoofdstad van Brazilië.
+br-amazon|Amazoneregenwoud|Ongeveer één op de tien bekende dieren en planten leeft in de Amazone. In de rivieren zwemmen roze dolfijnen.
+br-brasilia|Kathedraal van Brasilia|Zestien witte zuilen reiken omhoog als handen. De stad Brasilia is helemaal bedacht op papier, in de vorm van een vliegtuig.
+br-iguazu|Watervallen van de Iguaçu|Dit is een hele muur van water, met ongeveer 275 watervallen naast elkaar. Brazilië en Argentinië delen hem.
+br-redeemer|Christus de Verlosser|Hij spreidt zijn armen 28 meter wijd boven Rio de Janeiro. Een paar keer per jaar slaat de bliksem in.
+# paraguay|Paraguay|Jezuïetensteden en de donderende Itaipú-dam
+py-lopez|Lópezpaleis in Asunción|De president van Paraguay werkt in dit paleis. ’s Avonds staat het in zacht licht boven de rivier.
+py-trinidad|Jezuïetenmissie Trinidad|Guaraní en priesters bouwden deze rode stenen stad in de 18e eeuw. In de muren zijn engelen met muziekinstrumenten uitgehakt.
+py-itaipu|Itaipú-dam|Deze dam in de rivier de Paraná maakt de meeste stroom van Paraguay, en ook licht voor miljoenen huizen in Brazilië.
+py-chaco|De Chaco|De Chaco is een hete vlakte vol doorns, waar weinig mensen wonen. Flessenbomen bewaren water in hun dikke stam.
+py-caacupe|Basiliek van Caacupé|Elk jaar in december lopen ongeveer een miljoen mensen naar deze kerk, sommigen dagenlang.
+# uruguay|Uruguay|Gaucho’s, stranden en een reuzenhand
+uy-salvo|Palacio Salvo in Montevideo|Bij de opening in 1928 was dit een van de hoogste gebouwen van Zuid-Amerika.
+uy-colonia|Colonia del Sacramento|Smokkelaars waren dol op dit oude Portugese stadje. De vuurtoren staat in de ruïne van een klooster.
+uy-gaucho|Gauchoboerderij|Uruguay heeft ongeveer drie koeien per inwoner. Gaucho’s te paard zorgen er nog altijd voor.
+uy-casapueblo|Casapueblo|Kunstenaar Carlos Páez Vilaró bouwde dit witte huis in 36 jaar met de hand, een beetje zoals een vogel zijn nest.
+uy-hand|De hand van Punta del Este|Een kunstenaar maakte deze reuzenhand in 1982 in maar zes dagen. Het lijkt of er iemand uit het zand komt.
+# argentina|Argentinië|Tango, gletsjers en wijde pampa’s|left=Buenos Aires;right=Patagonië
+ar-obelisco|Obelisk van Buenos Aires|De obelisk staat aan een van de breedste straten ter wereld. In 1936 is hij in maar één maand gebouwd.
+ar-boca|La Boca|Mensen schilderden deze huizen van golfplaat met restjes scheepsverf. Op straat dansen mensen de tango.
+ar-fitzroy|Fitz Roy|De mensen hier noemden hem de rokende berg, omdat er zo vaak een wolk om de top hangt.
+ar-manos|Cueva de las Manos|Mensen bliezen verf rond hun handen op deze rotswand. De oudste afdrukken zijn ongeveer 9.000 jaar oud.
+ar-perito|Perito Moreno-gletsjer|Deze muur van ijs is ongeveer zo hoog als een flat van twintig verdiepingen. Grote blokken breken af en storten in het meer.
+# chile|Chili|Stenen reuzen, de droogste woestijn en ijzige torens|left=Atacamawoestijn;right=Merengebied
+cl-valparaiso|Valparaíso|Al meer dan honderd jaar brengen kleine kabelliften mensen omhoog langs deze kleurige straten.
+cl-atacama|Vallei van de Maan|Op sommige plekken in de Atacamawoestijn regent het bijna nooit. Wetenschappers testen hier robots voor Mars.
+cl-osorno|Vulkaan Osorno|Osorno is een volmaakte kegel met een witte muts van sneeuw. Hij spiegelt zich in het meer eronder.
+cl-torres|Torres del Paine|Drie torens van graniet gaven dit park zijn naam. Eronder leven poema’s en wilde guanaco’s.
+cl-moai|Moai van Paaseiland|De Rapa Nui hakten bijna duizend van deze stenen reuzen. Onder de grond hebben er veel een heel lichaam.
+# china|China|De Chinese Muur, panda’s en de Verboden Stad|left=Bergen en rivieren;right=Oude hoofdstad
+cn-heaven|Tempel van de Hemel|Keizers baden hier om een goede oogst. De grote ronde zaal is zonder één spijker gebouwd.
+cn-guilin|Li-rivier en Guilin|Deze puntige heuvels langs de Li-rivier staan op de achterkant van het Chinese biljet van 20 yuan.
+cn-panda|Reuzenpanda’s van Chengdu|Een panda eet ongeveer twaalf uur per dag bamboe. Een pasgeboren panda is maar zo lang als een potlood.
+cn-forbidden|Verboden Stad|500 jaar lang mocht alleen het hof van de keizer naar binnen. Het paleis zou 9.999 kamers hebben, één minder dan de hemel.
+cn-wall|Chinese Muur|Alle delen van de muur samen zijn meer dan 21.000 kilometer lang. Dat is ongeveer de halve aarde rond.
+# japan|Japan|De berg Fuji, tempels en kersenbloesem|left=Kyoto;right=Hiroshima en Himeji
+jp-tokyo|Sensō-ji in Tokio|Dit is de oudste tempel van Tokio. De rode lantaarn in de poort weegt ongeveer 700 kilo.
+jp-kinkaku|Gouden Paviljoen in Kyoto|De bovenste twee verdiepingen zijn bedekt met echt goud. De vijver is gemaakt als spiegel.
+jp-itsukushima|Poort van Itsukushima|Bij vloed lijkt deze grote poort bij Hiroshima te drijven. Hij staat door zijn eigen gewicht, niet vast in de grond.
+jp-himeji|Kasteel van Himeji|Het heet het kasteel van de witte reiger, omdat het lijkt op een witte vogel die gaat vliegen.
+jp-fuji|Fuji|De hoogste berg van Japan is een slapende vulkaan van 3.776 meter. De laatste uitbarsting was in 1707.
+# south-korea|Zuid-Korea|Beschilderde paleizen en het drukke Seoul|left=Bergtempel;right=Vulkaaneiland
+kr-seoultower|N Seoul Tower|Verliefde stelletjes hangen hier duizenden hangsloten op, als teken dat hun liefde blijft.
+kr-bulguksa|Bulguksa-tempel|Twee stenen bruggen met 33 treden leiden naar deze tempel, alsof je van de aarde naar de hemel loopt.
+kr-seongsan|Seongsan Ilchulbong op Jeju|Deze oude vulkaan rees op uit zee. Mensen klimmen vroeg in de ochtend omhoog om de zon te zien opkomen.
+kr-hanok|Hanokdorp Bukchon|Deze oude huizen hebben warme vloeren. De hitte van het keukenvuur stroomt onder de kamers door.
+kr-gyeongbok|Gyeongbokgung-paleis|Bij dit paleis in Seoul wisselen wachters in kleurige oude uniformen elkaar nog steeds af. Het is in 1395 gebouwd.
+# thailand|Thailand|Gouden tempels en eilanden als torens|left=Oud Siam;right=Het gouden noorden
+th-arun|Wat Arun|Deze Tempel van de Dageraad in Bangkok is bedekt met scherven van Chinese borden.
+th-ayutthaya|Ayutthaya|In deze oude hoofdstad zijn boomwortels om het stenen hoofd van een Boeddha gegroeid.
+th-phangnga|Baai van Phang Nga|Deze baai staat vol rotsen als torens. Een ervan was te zien in een film van James Bond.
+th-suthep|Doi Suthep in Chiang Mai|Volgens het verhaal koos een witte olifant deze plek. Hij beklom de heuvel, trompetterde drie keer en ging liggen.
+th-grandpalace|Groot Paleis in Bangkok|Hier woont de Smaragden Boeddha. De koning geeft hem drie keer per jaar nieuwe gouden kleren, één keer voor elk seizoen.
+# vietnam|Vietnam|Rijstterrassen, lampionnen en een baai vol eilanden|left=Keizersweg;right=Rijstweg
+vn-pillar|Eenpilaarpagode in Hanoi|Dit tempeltje staat op één enkele pilaar, als een lotusbloem die uit het water groeit.
+vn-hue|Keizerlijke stad Huế|De keizers van Vietnam woonden tot 1945 achter deze muren. De middelste poort was alleen voor hen.
+vn-sapa|Rijstterrassen van Sa Pa|Families maakten deze treden met de hand in de bergen. In de vroege zomer spiegelt het water de lucht.
+vn-hoian|Hội An|Bij volle maan doet deze oude stad de lampen uit en steekt honderden zijden lampionnen aan.
+vn-halong|Hạ Longbaai|Volgens een legende maakte een draak deze eilanden door juwelen uit te spugen. Het zijn er bijna tweeduizend.
+# indonesia|Indonesië|Eilandtempels, draken en vulkanen|left=Bali;right=Java
+id-monas|Monas in Jakarta|De vlam op deze toren van 132 meter is bedekt met goud.
+id-tanahlot|Tanah Lot|Bij vloed wordt deze Balinese tempel een eiland. Zeeslangen zouden hem bewaken.
+id-prambanan|Prambanan|Volgens een legende moest een prins in één nacht duizend tempels bouwen om een prinses te winnen. Hij kwam er één tekort.
+id-bromo|Bromo|Je steekt een zee van zand over naar deze rokende vulkaan. Elk jaar gooien mensen geschenken in de krater.
+id-borobudur|Borobudur|Dit is de grootste boeddhistische tempel ter wereld. Rondje na rondje naar de top is ongeveer vijf kilometer lopen.
+# cambodia|Cambodja|Angkor, de verloren stad in de jungle|left=Jungletempels;right=Meerweg
+kh-palace|Koninklijk paleis in Phnom Penh|De vloer van de Zilveren Pagode is hier gemaakt van meer dan 5.000 zilveren tegels.
+kh-taprohm|Ta Prohm|Reusachtige bomen zijn over deze tempel heen gegroeid. Hun wortels houden de muren vast als enorme vingers.
+kh-tonlesap|Drijvende dorpen van Tonlé Sap|In de regentijd wordt dit meer vijf keer zo groot. Huizen, winkels en zelfs scholen drijven mee omhoog.
+kh-bayon|Bayon|Meer dan 200 reusachtige stenen gezichten glimlachen vanaf de torens van deze tempel.
+kh-angkor|Angkor Wat|Dit is de grootste tempel ter wereld. Hij is zo geliefd dat hij op de vlag van Cambodja staat.
+# nepal|Nepal|Op weg naar de Mount Everest|left=Meer en Lumbini;right=Oude koninkrijken
+np-swayam|Swayambhunath|Dit heet de apentempel, omdat er zoveel apen wonen. De geschilderde ogen kijken alle kanten op.
+np-pokhara|Pokhara en het Phewameer|De Vissenstaartberg spiegelt zich in dit meer. Niemand mag hem beklimmen, want hij is heilig.
+np-lumbini|Lumbini|Hier werd meer dan 2.500 jaar geleden de Boeddha geboren.
+np-bhaktapur|Bhaktapur|Deze tempel heeft vijf daken. Paren stenen worstelaars, olifanten en leeuwen bewaken de trap.
+np-everest|Mount Everest|De hoogste berg op aarde is 8.849 meter. Edmund Hillary en Tenzing Norgay stonden in 1953 als eersten op de top.
+# sri-lanka|Sri Lanka|Leeuwenrots, theeheuvels en olifanten|left=Theeland;right=Zuidkust
+lk-anuradhapura|Ruwanwelisaya in Anuradhapura|Deze witte koepel is meer dan 2.100 jaar oud. Er staat een lange rij stenen olifanten omheen.
+lk-ella|Negenbogenbrug in Ella|Bouwers gebruikten hier alleen steen, baksteen en cement, zonder staal. Er rijden nog altijd treinen over, door de theeheuvels.
+lk-galle|Fort van Galle|Portugese en Nederlandse bouwers maakten deze muren. In de buurt zitten vissers op palen boven de golven.
+lk-kandy|Tempel van de Tand in Kandy|Hier wordt een tand van de Boeddha bewaard. Elke zomer lopen versierde olifanten in een optocht met duizend lichtjes.
+lk-sigiriya|Sigiriya, de Leeuwenrots|Een koning bouwde zijn paleis boven op deze rots van 180 meter. Je klimt omhoog tussen de poten van een reuzenleeuw.
+# singapore|Singapore|Een tuinstad van de toekomst|left=Kleine straatjes;right=De tuinen
+sg-raffles|Raffles Hotel|Ooit werd hier onder de biljartzaal een tijger gevonden. Hij was uit een circus ontsnapt.
+sg-shophouses|Peranakan-huizen|Deze smalle huizen mengen Chinese, Maleise en Europese stijlen, met kleurige tegels op de muren.
+sg-flyer|Singapore Flyer|Een rondje in dit rad van 165 meter duurt een half uur. Bij helder weer zie je drie landen.
+sg-supertrees|Superbomen van Gardens by the Bay|Op deze stalen bomen groeien echte planten. Ze vangen zonlicht en geven elke avond een lichtshow.
+sg-marina|Marina Bay Sands en de Merlion|Boven op deze drie torens ligt een park met een lang zwembad. De Merlion is half leeuw, half vis.
+# morocco|Marokko|Kastelen van klei, blauwe straten en de woestijn|left=Atlas en woestijn;right=Koningssteden
+ma-hassan|Hassan II-moskee in Casablanca|Een deel van deze moskee staat boven de oceaan. De toren is ongeveer 200 meter hoog.
+ma-aitben|Aït Benhaddou|Dit dorp van klei was een halte voor kamelenkaravanen. Hier zijn veel films gemaakt, zoals Gladiator.
+ma-chefchaouen|Chefchaouen, de blauwe stad|Mensen schilderen hun huis elk voorjaar blauw. Dat zou muggen weghouden.
+ma-merzouga|Saharaduinen bij Merzouga|De duinen worden hier tot 150 meter hoog. De wind verplaatst ze, en soms zoemen ze.
+ma-marrakech|Koutoubia in Marrakesh|De toren van 77 meter waakt sinds ongeveer 1190 over de stad. Op het plein vlakbij zijn verhalenvertellers en trommelaars.
+# kenya|Kenia|Op safari in het land van de leeuwen|left=Riftvallei;right=Kustspoor
+ke-nairobi|Giraffen van Nairobi|Vlak naast Nairobi ligt een park met wilde giraffen en leeuwen. Achter ze zie je hoge gebouwen.
+ke-nakuru|Flamingo’s van de Riftvallei|Soms staan er meer dan een miljoen flamingo’s in deze meren. Door hun eten worden ze roze.
+ke-mountkenya|Mount Kenya|Kenia is naar deze berg genoemd. Hij ligt bijna op de evenaar, maar bij de top ligt ijs.
+ke-tsavo|Rode olifanten van Tsavo|Olifanten lijken hier rood, omdat ze een stofbad nemen in rode aarde. Een spoorlijn loopt hoog door het park.
+ke-mara|Masai Mara|Elk jaar steken meer dan een miljoen gnoes en zebra’s de rivier de Mara over, op zoek naar vers gras.
+# tanzania|Tanzania|Kilimanjaro, Zanzibar en de Serengeti|left=Grote vlakten;right=Specerijeneilanden
+tz-tarangire|Baobabs van Tarangire|Een baobab bewaart duizenden liters water in zijn dikke stam. Olifanten weten dat en kauwen op de bast.
+tz-serengeti|Serengeti|Serengeti betekent eindeloze vlakte in de taal van de Masai. Leeuwen rusten graag op de ronde rotsen.
+tz-ngorongoro|Ngorongoro-krater|Een enorme vulkaan stortte in en maakte deze kom, bijna 20 kilometer breed. Er leven ongeveer 25.000 dieren in.
+tz-zanzibar|Stone Town op Zanzibar|Dit eiland is beroemd om kruidnagels en andere specerijen. De oude huizen hebben grote deuren met houtsnijwerk.
+tz-kili|Kilimanjaro|Dit is de hoogste berg van Afrika, 5.895 meter. In ongeveer zes dagen loop je van regenwoud naar ijs.
+# south-africa|Zuid-Afrika|Tafelberg, pinguïns en safari|left=Kaapse kust;right=Bergen en safari
+za-union|Uniegebouw in Pretoria|Nelson Mandela werd hier in 1994 president. Zijn beeld van negen meter opent de armen voor iedereen.
+za-robben|Pinguïns van Boulders Beach|Op dit strand bij Kaapstad leven wilde pinguïns. Ze klinken als een ezel.
+za-capepoint|Kaap de Goede Hoop|Zeelui noemden dit vroeger de Stormkaap. Op de kliffen rond de vuurtoren leven bavianen.
+za-kruger|Krugerpark|Hier zoeken mensen de Big Five: leeuw, luipaard, olifant, neushoorn en buffel.
+za-table|Tafelberg in Kaapstad|Deze berg is zo plat als een tafel. Als er een wolk op ligt, heet die het tafelkleed.
+# ethiopia|Ethiopië|Kerken uit de rots en de Blauwe Nijl|left=Kastelen en watervallen;right=Oud koninkrijk
+et-addis|Drie-eenheidskathedraal in Addis Abeba|Ethiopië heeft een eigen kalender met dertien maanden. Koffie is in dit land ontdekt.
+et-bluenile|Watervallen van de Blauwe Nijl|De mensen hier noemen het rokend water. De Blauwe Nijl begint in Ethiopië en stroomt helemaal naar Egypte.
+et-gondar|Fasil Ghebbi, kastelen van Gondar|Keizer Fasilides bouwde hier bijna 400 jaar geleden zijn kasteel. In de tuin werden leeuwen gehouden.
+et-axum|Obelisken van Aksum|Deze stenen zijn zo’n 1.700 jaar oud en lijken op hoge huizen met deuren en ramen. Eén staat nog 23 meter hoog overeind.
+et-lalibela|Rotskerken van Lalibela|Elf kerken zijn 800 jaar geleden uit de harde rots gehakt. Deze heeft de vorm van een kruis.
+# madagascar|Madagaskar|Eiland van maki’s en reusachtige baobabs|left=Regenwoud;right=Westkust
+mg-rova|Rova van Antananarivo|Dit paleis van de koningin staat op de hoogste heuvel van de hoofdstad. Eerst was het van hout, later kwam er steen omheen.
+mg-andasibe|Maki’s van Andasibe|Wilde maki’s leven alleen op Madagaskar. De indri zingt zo hard dat je hem twee kilometer verder hoort.
+mg-tsingy|Tsingy de Bemaraha|Tsingy betekent plek waar je niet op blote voeten kunt lopen. Het is een bos van scherpe stenen naalden.
+mg-nosybe|Eiland Nosy Be|De helft van alle soorten kameleons ter wereld leeft op Madagaskar. In de nazomer zwemmen er bultruggen langs.
+mg-baobabs|Laan van de Baobabs|Deze bomen zijn 30 meter hoog en kunnen honderden jaren oud zijn. Ze heten ook wel omgekeerde bomen.
+# australia|Australië|Rode rots, rif en kangoeroes|left=De outback;right=Oceaanweg
+au-harbour|Sydney Harbour Bridge|Deze brug heet ook de kleerhanger. Je kunt over de boog heen klimmen, 134 meter boven het water.
+au-uluru|Uluru|Deze heilige rots van de Anangu verandert de hele dag van kleur. Bij zonsondergang gloeit hij felrood.
+au-reef|Groot Barrièrerif|Dit is het grootste rif ter wereld, meer dan 2.300 kilometer lang. Kleine diertjes, koralen, hebben het gebouwd.
+au-apostles|Twaalf Apostelen|Er staan nog maar acht van deze rotstorens. De golven knagen ze langzaam weg.
+au-opera|Operagebouw van Sydney|De witte schelpen zijn bedekt met meer dan een miljoen tegels. De bouw duurde veertien jaar.
+# new-zealand|Nieuw-Zeeland|Fjorden, geisers en hobbithuisjes|left=Noordereiland;right=Zuidereiland
+nz-auckland|Sky Tower in Auckland|Auckland heet de stad van de zeilen, omdat zoveel mensen een boot hebben. Je kunt aan een kabel van deze toren springen.
+nz-hobbiton|Hobbitstee|Dit dorpje is gebouwd voor de films van In de ban van de ring. De ronde deuren hebben allerlei kleuren.
+nz-rotorua|Geisers van Rotorua|Heet water spuit tot 30 meter hoog uit de grond. De Maori koken eten in de hete stoom.
+nz-tekapo|Kerkje aan Lake Tekapo|Fijn steenstof van gletsjers maakt dit meer felblauw. ’s Nachts zijn de sterren hier extra helder.
+nz-milford|Milford Sound|Het regent hier ongeveer 180 dagen per jaar. Dan stromen er honderden watervallen van de kliffen.

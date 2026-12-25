@@ -1,0 +1,26 @@
+{
+  "name": "tour-bus",
+  "version": "1.6.0",
+  "description": "A sightseeing bus ride",
+  "scripts": {
+    "build": "node build.mjs",
+    "postcards": "node tools/postcards.mjs && node build.mjs",
+    "test": "node tools/ride-test.mjs"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "flag-icons": "^7.10.0",
+    "puppeteer-core": "^26.3.0",
+    "topojson-client": "^3.1.0",
+    "topojson-simplify": "^3.0.3",
+    "world-atlas": "^2.0.2"
+  },
+  "private": true,
+  "type": "module"
+}
