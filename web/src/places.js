@@ -20,4 +20,9 @@ export const places = {
   'costa-rica': ['cr', -84, 9.9], panama: ['pa', -80.2, 8.6], jamaica: ['jm', -77.3, 18.1], haiti: ['ht', -72.7, 19], 'dominican-republic': ['do', -70.2, 18.9, 'Dominican Rep.'],
   venezuela: ['ve', -65.8, 7.4], ecuador: ['ec', -78.4, -1.4], bolivia: ['bo', -64.6, -16.8], paraguay: ['py', -58.2, -23.2], uruguay: ['uy', -56, -32.8],
   brazil: ['br', -52, -10], argentina: ['ar', -65.2, -35], chile: ['cl', -71.2, -29], colombia: ['co', -73.2, 4], australia: ['au', 134, -25], 'new-zealand': ['nz', 172.4, -42],
+  malaysia: ['my', 102.4, 4.2], philippines: ['ph', 122, 12.6], myanmar: ['mm', 96, 21.4], laos: ['la', 102.6, 19.4], taiwan: ['tw', 121, 23.7], mongolia: ['mn', 103.5, 46.8],
+  bangladesh: ['bd', 89.9, 24.2], bhutan: ['bt', 90.5, 27.5], maldives: ['mv', 73.3, 3.4],
+  pakistan: ['pk', 69, 30], afghanistan: ['af', 65.8, 33.9], iran: ['ir', 54.2, 32.5], iraq: ['iq', 43.4, 33], uzbekistan: ['uz', 63.4, 41.8], turkmenistan: ['tm', 58.8, 39.2],
+  kyrgyzstan: ['kg', 74.6, 41.5], tajikistan: ['tj', 71.2, 38.5],
+  'saudi-arabia': ['sa', 44.4, 24], oman: ['om', 56.6, 20.8], qatar: ['qa', 51.2, 25.4], yemen: ['ye', 47.4, 15.8], israel: ['il', 34.8, 30.7], palestine: ['ps', 35.3, 32.2], lebanon: ['lb', 35.8, 34], syria: ['sy', 38.6, 35],
 };

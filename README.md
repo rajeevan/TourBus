@@ -18,9 +18,9 @@ cd ../android && ./gradlew assembleRelease  # app/build/outputs/apk/release/app-
 
 ## Releases
 
-Create a release on GitHub with a new version as its tag, such as `v1.6`. Nothing is built on an ordinary push. Two things then happen:
+Create a release on GitHub with a new version as its tag, such as `v1.7`. Nothing is built on an ordinary push. Two things then happen:
 
-- `.github/workflows/release.yml` builds the Android app and adds `TourBus-1.6.apk` to the release.
+- `.github/workflows/release.yml` builds the Android app and adds `TourBus-1.7.apk` to the release.
 - `.github/workflows/pages.yml` puts the browser version of that release on GitHub Pages. It is skipped for a pre-release. You can also start it by hand under Actions.
 
 This needs two settings, once:

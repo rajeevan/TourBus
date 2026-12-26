@@ -11,4 +11,7 @@ import { central } from '../countries/central.js';
 import { south } from '../countries/south.js';
 import { asia } from '../countries/asia.js';
 import { africa, oceania } from '../countries/africa.js';
-export const locations = [egypt, india, ...one, ...two, ...three, ...four, ...near, ...north, ...central, ...south, ...asia, ...africa, ...oceania];
+import { farther } from '../countries/farther.js';
+import { silk } from '../countries/silk.js';
+import { gulf } from '../countries/gulf.js';
+export const locations = [egypt, india, ...one, ...two, ...three, ...four, ...near, ...north, ...central, ...south, ...asia, ...farther, ...silk, ...gulf, ...africa, ...oceania];

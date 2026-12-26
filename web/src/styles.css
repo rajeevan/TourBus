@@ -59,7 +59,7 @@ button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 .atlas h2, .atlas button { transition: opacity .2s; }
 .stop { position: absolute; right: 14px; bottom: var(--b); padding: 13px 20px 14px; border-radius: 18px; background: var(--cream); box-shadow: 0 5px 0 #cda766; min-height: 50px; }
 .stop.go { background: #63b52f; color: #fff; box-shadow: 0 5px 0 #34701a; }
-.hint { position: absolute; left: 0; right: 0; bottom: calc(var(--b) + 78px); width: max-content; margin: auto; padding: 9px 20px; border-radius: 16px; background: rgba(90, 52, 24, .82); color: #fff; opacity: 0; transition: opacity .4s; }
+.hint { position: absolute; left: 0; right: 0; bottom: calc(var(--b) + 78px); width: max-content; max-width: calc(100% - 24px); margin: auto; text-align: center; padding: 9px 20px; border-radius: 16px; background: rgba(90, 52, 24, .82); color: #fff; opacity: 0; transition: opacity .4s; }
 .hint.on, .looking .hint:not(.tap) { opacity: 1; }
 .hint.tap { bottom: calc(var(--b) + 78px); background: #ffd54a; color: var(--ink); z-index: 1; }
 .looking .tap { opacity: 0; }

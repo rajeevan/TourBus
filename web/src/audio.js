@@ -114,6 +114,11 @@ export class Sound {
     if (!this.ctx) return;
     [4, 7].forEach((d, i) => this.#pluck(this.#freq(d, 2), this.ctx.currentTime + i * 0.11, 0.09, 0.7, this.master, 'sine'));
   }
+  /** The ferry says hello. */
+  horn() {
+    if (!this.ctx) return;
+    for (const [f, at] of [[147, 0], [185, 0], [147, 0.34], [185, 0.34]]) this.#pluck(f, this.ctx.currentTime + at, 0.13, 1.1, this.master, 'triangle');
+  }
   chime() {
     if (!this.ctx) return;
     [0, 2, 4, 7].forEach((d, i) => this.#pluck(this.#freq(d, 1), this.ctx.currentTime + i * 0.09, 0.2, 0.9, this.master));

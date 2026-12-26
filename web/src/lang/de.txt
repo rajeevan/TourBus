@@ -594,3 +594,153 @@ nz-hobbiton|Hobbingen|Dieses kleine Dorf wurde für die Filme zu Der Herr der Ri
 nz-rotorua|Geysire von Rotorua|Heißes Wasser schießt bis zu 30 Meter hoch aus dem Boden. Die Māori kochen Essen im heißen Dampf.
 nz-tekapo|Kirche am Lake Tekapo|Feiner Steinstaub aus Gletschern macht diesen See leuchtend blau. Nachts sind die Sterne hier besonders klar.
 nz-milford|Milford Sound|Hier regnet es an etwa 180 Tagen im Jahr. Dann stürzen Hunderte Wasserfälle die Klippen hinunter.
+# malaysia|Malaysia|Zwillingstürme, Höhlentempel und Borneo|left=Penang-Straße;right=Borneo
+my-melaka|Roter Platz von Malakka|Niederländer bauten diese rote Kirche in Malakka. Sie wurde 1753 fertig.
+my-keklok|Kek-Lok-Si-Tempel in Penang|Die Pagode mischt drei Stile: unten chinesisch, in der Mitte thailändisch und oben birmanisch.
+my-kinabalu|Kinabalu|Dieser Berg auf Borneo ist 4.095 Meter hoch. Im Wald ringsum wächst die Rafflesie, die größte Blüte der Welt.
+my-batu|Batu-Höhlen|Eine fast 43 Meter hohe goldene Statue bewacht 272 bunte Stufen zu einem Tempel in einer Höhle.
+my-petronas|Petronas Towers|Diese Zwillingstürme in Kuala Lumpur sind 452 Meter hoch. Eine Brücke verbindet sie im 41. und 42. Stock.
+# philippines|Philippinen|Siebentausend Inseln und ein perfekter Vulkan|left=Reisberge;right=Inselstraße
+ph-santiago|Fort Santiago in Manila|José Rizal, der Nationalheld der Philippinen, verbrachte seine letzten Tage in dieser alten spanischen Festung.
+ph-banaue|Reisterrassen von Banaue|Die Ifugao schlugen diese Stufen von Hand in die Berge. Steinmauern halten sie fest.
+ph-chocolate|Schokoladenhügel|Auf der Insel Bohol gibt es mehr als 1.200 dieser runden Hügel. In der Trockenzeit wird ihr Gras so braun wie Schokolade.
+ph-paoay|Kirche von Paoay|Riesige Stützen an beiden Seiten schützen diese Kirche vor Erdbeben. Die Mauern sind aus Ziegeln und Korallenstein.
+ph-mayon|Vulkan Mayon|Der Mayon ist berühmt für seinen fast perfekten Kegel. Er ist auch der aktivste Vulkan der Philippinen.
+# myanmar|Myanmar|Goldene Pagoden und Tausende Tempel
+mm-rock|Goldener Fels|Dieser riesige goldene Fels balanciert am Rand einer Klippe. Der Sage nach hält ihn ein einziges Haar des Buddha fest.
+mm-inle|Inle-See|Fischer stehen hier auf einem Bein und rudern mit dem anderen. So haben sie beide Hände für das Netz frei.
+mm-ubein|U-Bein-Brücke|Diese Holzbrücke ist etwa 1,2 Kilometer lang und mehr als 160 Jahre alt. Über tausend Pfähle aus Teakholz tragen sie.
+mm-bagan|Tempel von Bagan|Könige bauten Tausende Tempel auf dieser Ebene. Mehr als 3.500 alte Bauwerke stehen noch.
+mm-shwedagon|Shwedagon-Pagode|Diese goldene Pagode in Yangon ist etwa 99 Meter hoch. An ihrer Spitze funkeln Tausende Diamanten.
+# laos|Laos|Blaue Wasserfälle, Steinkrüge und stille Tempel
+la-patuxay|Patuxay in Vientiane|Dieser Bogen wurde mit Zement gebaut, der für einen Flughafen gedacht war. Darum heißt er auch die senkrechte Landebahn.
+la-kuangsi|Kuang-Si-Wasserfälle|Das Wasser ist hier milchig blau, weil es Kalk aus den Felsen mitbringt. In den Becken darfst du schwimmen.
+la-jars|Ebene der Tonkrüge|Auf dieser Ebene liegen Tausende riesige Steinkrüge. Eine Legende sagt, dass Riesen darin Reiswein machten.
+la-xiengthong|Wat Xieng Thong|In diesem Tempel in Luang Prabang wurden die Könige von Laos gekrönt. Seine Dächer reichen fast bis zum Boden.
+la-thatluang|Pha That Luang|Dieser goldene Stupa in Vientiane ist das Wahrzeichen von Laos. Du findest ihn auf den Geldscheinen.
+# taiwan|Taiwan|Marmorschluchten, rote Laternen und ein Riesenturm
+tw-dragon|Drachen- und Tigerpagode|Du gehst durch das Maul des Drachen hinein und kommst aus dem Maul des Tigers heraus. Das soll Pech in Glück verwandeln.
+tw-taroko|Taroko-Schlucht|Ein Fluss schnitt diese Schlucht in festen Marmor. Manche Wände sind Hunderte Meter hoch.
+tw-sunmoon|Sonne-Mond-See|Eine Seite dieses Sees ist rund wie die Sonne. Die andere ist gebogen wie der Mond.
+tw-jiufen|Jiufen|Bei diesem Bergdorf wurde einst Gold gefunden. Heute säumen rote Laternen und Teehäuser die steilen Treppen.
+tw-101|Taipei 101|In diesem Turm hängt eine goldene Kugel von 660 Tonnen. Sie hält das Gebäude bei Sturm und Erdbeben ruhig.
+# mongolia|Mongolei|Endloses Gras, wilde Pferde und Dschingis Khan|left=Wüste Gobi;right=Nomadenpfad
+mn-gandan|Gandan-Kloster in Ulaanbaatar|In diesem Tempel steht eine goldene Statue, die mehr als 26 Meter hoch ist.
+mn-cliffs|Flammende Klippen|1923 fanden Forscher Nester mit Dinosauriereiern in diesen roten Klippen der Wüste Gobi.
+mn-ger|Nomaden der Steppe|Viele Familien ziehen hier noch mit ihren Tieren umher. Ihr rundes Zelt, die Jurte, ist in etwa einer Stunde abgebaut.
+mn-erdene|Kloster Erdene Dsuu|Dieses Kloster hat eine Mauer mit 108 Stupas. Gebaut wurde es mit Steinen aus Karakorum, der alten Hauptstadt der Mongolen.
+mn-genghis|Dschingis-Khan-Statue|Dieser Reiter aus Stahl ist 40 Meter hoch. Er ist das größte Reiterstandbild der Welt, und du kannst auf den Kopf des Pferdes steigen.
+# bangladesh|Bangladesch|Große Flüsse, Tiger und ein sehr langer Strand
+bd-paharpur|Kloster Paharpur|Vor etwa 1.200 Jahren kamen Mönche von weit her, um in diesem großen Kloster zu lernen.
+bd-sundarbans|Die Sundarbans|Das ist der größte Mangrovenwald der Welt. Bengalische Tiger schwimmen hier von Insel zu Insel.
+bd-coxs|Cox’s Bazar|Mit etwa 120 Kilometern ist das einer der längsten Sandstrände der Welt. Die Fischerboote sind gebogen wie ein Mond.
+bd-sixty|Moschee der sechzig Kuppeln|Diese Moschee aus dem 15. Jahrhundert heißt so, doch auf ihrem Dach stehen 77 kleine Kuppeln in Reihen.
+bd-parliament|Parlament in Dhaka|Der Architekt Louis Kahn gab diesem Parlament riesige Kreise und Dreiecke als Fenster. Ringsum liegt Wasser.
+# bhutan|Bhutan|Ein Tigernest über den Wolken
+bt-dochula|Dochula-Pass|Auf diesem 3.100 Meter hohen Pass stehen 108 kleine Stupas. An klaren Tagen siehst du den Himalaya.
+bt-punakha|Punakha-Dzong|Diese Festung steht dort, wo zwei Flüsse zusammenfließen. Die Menschen nennen sie Vaterfluss und Mutterfluss.
+bt-takin|Takine von Thimphu|Der Takin ist das Nationaltier Bhutans. Der Legende nach schuf ihn ein Heiliger aus den Knochen einer Kuh und einer Ziege.
+bt-buddha|Buddha Dordenma|Dieser goldene Buddha über Thimphu ist etwa 52 Meter hoch. In ihm sitzen mehr als 100.000 kleine Buddhas.
+bt-tiger|Tigernest|Dieses Kloster klebt an einer Klippe, 900 Meter über dem Tal. Der Legende nach flog ein Heiliger auf dem Rücken eines Tigers hierher.
+# maldives|Malediven|Tausend kleine Inseln in einem warmen blauen Meer
+mv-mosque|Alte Freitagsmoschee in Malé|Diese Moschee ist aus Korallenstein gebaut und mit feinen Mustern verziert. Sie wurde 1658 fertig.
+mv-manta|Mantarochen von Hanifaru|In dieser Bucht treffen sich Mantarochen, um winziges Plankton zu fressen. Manchmal sind es mehr als hundert.
+mv-dhoni|Dhoni-Boote|Dhonis bringen die Menschen von Insel zu Insel. Früher wurden sie aus dem Holz von Kokospalmen gebaut.
+mv-glow|Leuchtender Strand von Vaadhoo|In manchen Nächten lassen winzige Lebewesen die Wellen hier blau leuchten, als wären Sterne ins Meer gefallen.
+mv-houses|Häuser auf dem Wasser|Die Malediven sind das tiefste Land der Erde. Das meiste Land liegt nur etwa anderthalb Meter über dem Meer.
+# pakistan|Pakistan|Rote Moscheen und die höchsten Berge|left=Mogulstraße;right=Bergstraße
+pk-mohenjo|Mohenjo-Daro|Vor etwa 4.500 Jahren hatte diese Stadt schon gerade Straßen, Brunnen und Abwasserkanäle unter der Erde.
+pk-badshahi|Badshahi-Moschee in Lahore|Ein Mogulkaiser baute diese rote Moschee 1673. Hier können etwa 100.000 Menschen zusammen beten.
+pk-baltit|Festung Baltit in Hunza|Jahrhundertelang lebten die Herrscher des Hunza-Tals in dieser Festung. Jeden Frühling blühen darunter die Aprikosenbäume rosa.
+pk-k2|K2|Der K2 ist 8.611 Meter hoch. Nur der Mount Everest ist höher, doch der K2 ist viel schwerer zu besteigen.
+pk-faisal|Faisal-Moschee|Diese Moschee in Islamabad hat keine Kuppel. Sie sieht aus wie ein riesiges Wüstenzelt unter grünen Hügeln.
+# afghanistan|Afghanistan|Blaue Kacheln, blaue Seen und hohe Täler
+af-herat|Zitadelle von Herat|Man sagt, dass Alexander der Große hier vor mehr als 2.300 Jahren die erste Festung baute.
+af-jam|Minarett von Dschām|Dieser Turm steht seit mehr als 800 Jahren allein in einem tiefen Tal. Er ist 65 Meter hoch.
+af-bamiyan|Tal von Bamiyan|Zwei riesige Buddhas standen etwa 1.400 Jahre in diesen Klippen. 2001 wurden sie zerstört, doch die Nischen und die Höhlen der Mönche sind noch da.
+af-bandeamir|Seen von Band-e Amir|Hoch in den Bergen liegen hier sechs tiefblaue Seen. Natürliche Mauern aus weißem Stein halten das Wasser zurück.
+af-mazar|Blaue Moschee von Masar-e Scharif|Rund um diese blaue Moschee leben Tausende weiße Tauben. Der Legende nach wird eine graue Taube hier von selbst weiß.
+# iran|Iran|Persische Könige, blaue Kuppeln und Windtürme|left=Gartenstraße;right=Wüstenstraße
+ir-azadi|Azadi-Turm|Dieser Turm aus weißem Marmor in Teheran wurde 1971 fertig. Etwa 8.000 Steinblöcke verkleiden ihn.
+ir-persepolis|Persepolis|König Darius begann diese Stadt vor etwa 2.500 Jahren. Steinerne Stiere mit Menschenköpfen bewachen ihr Tor.
+ir-siosepol|33-Bogen-Brücke|Diese Brücke in Isfahan hat 33 Bögen und ist mehr als 400 Jahre alt. Abends kommen die Menschen zum Singen hierher.
+ir-yazd|Windtürme von Yazd|Hohe Türme fangen den Wind ein und kühlen die Häuser dieser Wüstenstadt. Sie funktionieren ohne Strom.
+ir-isfahan|Schah-Moschee in Isfahan|Hunderttausende Kacheln bedecken diese Moschee. Klatschst du unter der großen Kuppel, hörst du das Echo viele Male.
+# iraq|Irak|Die ersten Städte zwischen zwei Flüssen
+iq-erbil|Zitadelle von Erbil|Auf diesem Hügel leben seit etwa 6.000 Jahren Menschen. Damit ist er eine der ältesten Städte der Welt.
+iq-samarra|Spiralminarett von Samarra|Ein Weg windet sich außen fünfmal um den Turm. Er ist etwa 1.170 Jahre alt und 52 Meter hoch.
+iq-marshes|Sümpfe im Südirak|Die Menschen bauen hier ganze Häuser aus Schilf, ohne einen einzigen Nagel. Viele leben auf kleinen Inseln und reisen mit dem Boot.
+iq-babylon|Tor von Babylon|König Nebukadnezar baute dieses blaue Tor vor etwa 2.600 Jahren. Hier siehst du eine Kopie, denn die alten Ziegel sind in Berlin.
+iq-ur|Zikkurat von Ur|Dieser Tempelturm für den Mondgott ist etwa 4.000 Jahre alt. Priester stiegen hundert Stufen bis nach oben.
+# uzbekistan|Usbekistan|Türkise Kuppeln an der Seidenstraße|left=Seidenstraße;right=Wüstenstraße
+uz-guramir|Grab von Timur|Unter dieser Kuppel in Samarkand ruht der Eroberer Timur. Sie hat 63 Rippen, eine für jedes Lebensjahr des Propheten.
+uz-khiva|Chiwa|Der kurze, dicke Turm sollte der höchste der Welt werden, doch 1855 hörte die Arbeit auf. So blieb er 29 Meter hoch.
+uz-moynaq|Schiffe in der Wüste|Hier war einst der Aralsee. Die Flüsse gingen auf die Baumwollfelder, also trocknete der See aus und die Schiffe blieben im Sand liegen.
+uz-bukhara|Kalon-Minarett in Buchara|Reisende in der Wüste nutzten diesen Turm als Leuchtturm. Er steht seit 1127, und selbst Dschingis Khan verschonte ihn.
+uz-registan|Registan in Samarkand|Drei alte Schulen stehen um diesen Platz. Suche die Tiger mit der Sonne auf dem Rücken.
+# turkmenistan|Turkmenistan|Ein brennender Krater und eine Stadt aus weißem Marmor
+tm-ashgabat|Aschgabat, die weiße Stadt|Keine andere Stadt hat so viele Gebäude aus weißem Marmor. Oben auf dem hohen Bogen steht eine goldene Statue.
+tm-yangykala|Yangykala-Schlucht|Diese rosa, roten und weißen Klippen waren vor Millionen von Jahren der Boden eines Meeres.
+tm-merv|Altes Merw|Vor etwa 850 Jahren war Merw eine der größten Städte der Erde. Das Grab von Sultan Sandschar steht noch in der Wüste.
+tm-urgench|Kutlug-Timur-Minarett|Dieser Ziegelturm ist 60 Meter hoch und steht etwas schief. Er ist fast alles, was von einer reichen Stadt an der Seidenstraße blieb.
+tm-darvaza|Gaskrater von Derweze|In diesem Loch in der Wüste brennt seit mehr als fünfzig Jahren Gas. Das Feuer ist heute viel kleiner als früher.
+# kyrgyzstan|Kirgisistan|Jurten, Adler und ein See, der nie zufriert
+kg-alatoo|Ala-Too-Platz in Bischkek|Hier reitet der Held Manas auf seinem Pferd. Das Gedicht über ihn ist eines der längsten der Welt.
+kg-burana|Burana-Turm|Dieser alte Turm war einst fast doppelt so hoch, bis Erdbeben die Spitze abbrachen. Im Gras ringsum stehen steinerne Krieger.
+kg-songkul|Adlerjäger|Jäger trainieren hier Steinadler. Im Sturzflug ist ein Adler schneller als 200 Kilometer pro Stunde.
+kg-tashrabat|Tasch Rabat|Reisende der Seidenstraße schliefen in dieser Steinherberge auf 3.200 Metern Höhe, zusammen mit ihren Kamelen.
+kg-issykkul|Yssykköl-See|Yssykköl bedeutet warmer See. Er liegt auf 1.600 Metern zwischen verschneiten Bergen, friert aber nie zu.
+# tajikistan|Tadschikistan|Die Straße über das Dach der Welt
+tj-dushanbe|Nouruz-Palast in Duschanbe|Nouruz ist das Neujahrsfest am ersten Frühlingstag. Tausende Künstler halfen, diesen Palast zu schmücken.
+tj-hisor|Festung Hisor|Hinter diesen dicken Türmen hatte ein Herrscher einst seinen Palast und Garten. Das Tor ist auf einem tadschikischen Geldschein.
+tj-iskander|Iskanderkul-See|Dieser Bergsee ist nach Alexander dem Großen benannt. In einer Sage steigt sein Pferd Bukephalos bei Vollmond noch aus dem Wasser.
+tj-yamchun|Festung Yamchun|Diese Festung bewachte die Seidenstraße von einer Klippe auf 3.000 Metern Höhe. Auf der anderen Seite des Flusses liegt Afghanistan.
+tj-pamir|Pamir Highway|Das ist eine der höchsten Straßen der Welt. Sie steigt bis auf 4.655 Meter, und Yaks schauen von den Hängen auf dich herab.
+# saudi-arabia|Saudi-Arabien|Gräber in der Wüste und Türme im Himmel|left=AlUla-Straße;right=Straße am Roten Meer
+sa-kingdom|Kingdom Centre in Riad|Dieser Turm ist 302 Meter hoch. Eine Brücke für Besucher führt über das große Loch in der Spitze.
+sa-elephant|Elefantenfelsen|Wind und Wasser formten diesen Felsen bei AlUla. Er ist so hoch wie ein Haus mit 17 Stockwerken.
+sa-jeddah|Altstadt von Dschidda|Die Häuser hier sind aus Korallen des Roten Meeres gebaut. Holzbalkone halten die Zimmer kühl und schattig.
+sa-diriyah|Diriyya|Diese Stadt aus Lehmziegeln war die erste Hauptstadt der saudischen Könige. Kleine Dreiecke lassen Licht und Luft in die Häuser.
+sa-hegra|Hegra|Die Erbauer von Petra schlugen auch hier mehr als hundert Gräber in den Fels. Das Grab in diesem einsamen Felsen wurde nie fertig.
+# oman|Oman|Festungen, Segelschiffe und grüne Täler
+om-nizwa|Festung Nizwa|Der riesige runde Turm dieser Festung ist 34 Meter hoch. Verteidiger gossen heißen Dattelsirup auf Angreifer.
+om-shab|Wadi Shab|Hier schwimmst du durch grüne Becken zwischen hohen Felsen. Am Ende findest du eine Höhle mit einem Wasserfall.
+om-sur|Dhaus von Sur|Die Holzschiffe von Sur segelten bis nach Indien und Ostafrika. Sie werden hier noch immer von Hand gebaut.
+om-turtles|Schildkrötenstrand von Ras al-Dschinz|Jedes Jahr kommen Tausende grüne Meeresschildkröten an diese Küste, um ihre Eier in den Sand zu legen.
+om-mosque|Große Sultan-Qabus-Moschee|In dieser Moschee in Maskat liegt ein Teppich von mehr als 4.000 Quadratmetern. Etwa 600 Frauen arbeiteten vier Jahre daran.
+# qatar|Katar|Glastürme zwischen Wüste und Meer
+qa-souq|Souq Waqif in Doha|Auf diesem alten Markt gibt es Gewürze, Lampen und sogar Falken. Die Falken haben nebenan ihr eigenes Krankenhaus.
+qa-desertrose|Nationalmuseum von Katar|Dieses Museum sieht aus wie eine Wüstenrose, eine Blume aus Sandkristallen. Es besteht aus 539 großen Scheiben.
+qa-zubarah|Festung al-Zubara|Neben dieser Festung liegt eine alte Stadt unter dem Sand. Ihre Bewohner wurden einst mit Perlen reich.
+qa-mia|Museum für Islamische Kunst|Der Architekt I. M. Pei war 91, als dieses Museum öffnete. Es steht auf einer eigenen Insel, damit niemand davor bauen kann.
+qa-doha|Skyline von Doha|Vor fünfzig Jahren war hier nur Sand. Heute fahren hölzerne Segelboote an Glastürmen vorbei.
+# yemen|Jemen|Lebkuchentürme und Drachenbäume
+ye-marib|Tempel von Marib|Diese Pfeiler sind fast 3.000 Jahre alt. Der Legende nach herrschte hier die Königin von Saba.
+ye-sanaa|Altstadt von Sanaa|Hier leben seit mehr als 2.500 Jahren Menschen. Weiße Muster schmücken die hohen Häuser wie Zuckerguss auf Lebkuchen.
+ye-socotra|Drachenbäume von Sokotra|Diese Bäume sehen aus wie Regenschirme und wachsen nur auf der Insel Sokotra. Ihr roter Saft heißt Drachenblut.
+ye-hajar|Dar al-Hadschar|Der Name dieses Palasts bedeutet Steinhaus. Er steht oben auf einem Felsen, und sein Brunnen führt tief durch den Stein.
+ye-shibam|Schibam|Diese Stadt heißt das Manhattan der Wüste. Ihre Lehmtürme haben bis zu elf Stockwerke und sind etwa 500 Jahre alt.
+# israel|Israel|Hängende Gärten, alte Häfen und eine Wüstenfestung
+il-telaviv|Weiße Stadt von Tel Aviv|Tel Aviv hat etwa 4.000 weiße Häuser in einem modernen Stil der 1930er. Keine andere Stadt hat so viele.
+il-ramon|Machtesch Ramon|Dieses Tal in der Wüste ist 40 Kilometer lang. Es sieht aus wie ein Krater, doch Wasser hat es geformt, kein Meteorit.
+il-acre|Alter Hafen von Akko|Ritter bauten hier eine Stadt, die heute unter den Straßen liegt. Du kannst durch ihren geheimen Tunnel zum Hafen gehen.
+il-masada|Masada|König Herodes hatte einen Palast auf diesem hohen Felsen am Toten Meer. Du kommst mit der Seilbahn oder über den Schlangenpfad hinauf.
+il-haifa|Bahai-Gärten in Haifa|Neunzehn grüne Terrassen führen vom Berg Karmel zum Meer hinab. In der Mitte steht ein Schrein mit goldener Kuppel.
+# palestine|Palästina|Alte Kirchen, Olivenhügel und Steinterrassen
+ps-hisham|Hischam-Palast bei Jericho|Dieser Palast ist etwa 1.300 Jahre alt. Ein Mosaikboden zeigt einen Baum mit einem Löwen und Gazellen darunter.
+ps-sebastia|Sebastia|Heute wachsen Olivenbäume zwischen diesen römischen Säulen. Die Stadt auf diesem Hügel ist etwa 2.900 Jahre alt.
+ps-battir|Terrassen von Battir|Ein römischer Kanal bringt noch heute Quellwasser auf diese Felder. Acht Familien nutzen es abwechselnd.
+ps-nativity|Geburtskirche in Bethlehem|Christen glauben, dass Jesus hier geboren wurde. Die Tür ist nur 1,2 Meter hoch, also muss sich jeder bücken.
+ps-marsaba|Kloster Mar Saba|Seit mehr als 1.500 Jahren leben Mönche an dieser Klippe in der Wüste. Das Kloster hängt über einem tiefen Tal.
+# lebanon|Libanon|Zedern, riesige Tempel und ein blaues Meer
+lb-raouche|Taubenfelsen in Beirut|Kleine Boote fahren mitten durch den Bogen in diesem Felsen. Er steht im Meer vor Beirut.
+lb-jeita|Jeita-Grotte|Durch diese Höhle fließt ein Fluss. Du siehst ihre Säle vom Boot aus, und ein Stein an der Decke ist mehr als 8 Meter lang.
+lb-byblos|Byblos|In Byblos leben seit etwa 7.000 Jahren Menschen. Das Wort Bibel kommt vom Namen dieser Hafenstadt.
+lb-cedars|Zedern Gottes|Manche dieser Bäume sind mehr als tausend Jahre alt. Die Zeder ist auf der Flagge des Libanon.
+lb-baalbek|Baalbek|Diese römischen Tempel gehörten zu den größten, die je gebaut wurden. Die sechs Säulen des Jupiter sind etwa 20 Meter hoch.
+# syria|Syrien|Säulen in der Wüste, Wasserräder und eine mächtige Burg
+sy-umayyad|Umayyaden-Moschee in Damaskus|Diese Moschee in Damaskus ist etwa 1.300 Jahre alt. An den Wänden glänzen goldene Mosaike von Bäumen und Häusern.
+sy-aleppo|Zitadelle von Aleppo|Menschen nutzten diesen Hügel mehr als 4.000 Jahre lang. Hinein kam man nur über diese hohe Brücke und durch starke Tore.
+sy-hama|Wasserräder von Hama|Diese Holzräder heben Wasser aus dem Fluss für die Gärten. Das größte ist etwa 20 Meter hoch, und du hörst sie ächzen.
+sy-krak|Krak des Chevaliers|Das ist eine der besten Burgen aus der Zeit der Kreuzzüge. Sie hatte Platz für 2.000 Soldaten.
+sy-palmyra|Palmyra|Königin Zenobia herrschte vor etwa 1.750 Jahren über diese reiche Wüstenstadt. 2015 wurden Teile gesprengt, und man will sie wieder aufbauen.

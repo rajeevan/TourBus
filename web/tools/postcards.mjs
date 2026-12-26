@@ -52,6 +52,10 @@ for (const place of only.length ? only : ids) {
         const d = need / 2 / Math.tan((fov * Math.PI) / 360) + Math.min(size.x, size.z) * 0.35;
         c.position.set(mid.x + Math.sin(a) * d, 0, mid.z + Math.cos(a) * d);
         c.position.y = Math.max(box.min.y + size.y * 0.42, T.at(c.position.x, c.position.z) + 3);
+        // Rise until no hill hides the foot of the sight.
+        const reach = 1 - Math.min(size.x, size.z) / 2 / d, foot = Math.max(box.min.y, T.at(mid.x, mid.z)) + size.y * 0.08;
+        const hill = () => { for (let t = 0.1; t < reach; t += 0.04) if (T.at(c.position.x + (mid.x - c.position.x) * t, c.position.z + (mid.z - c.position.z) * t) > c.position.y + (foot - c.position.y) * t) return true; return false; };
+        for (let k = 0; k < 40 && hill(); k++) c.position.y += 1.5;
         c.lookAt(mid.x, box.min.y + size.y * 0.5, mid.z);
         focus.copy(mid); focus.z += 30; bare = true;
       }

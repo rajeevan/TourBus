@@ -1,7 +1,7 @@
 plugins { id("com.android.application") }
 
 // The release builder passes the version of the release: -PappVersion=1.6
-val appVersion = providers.gradleProperty("appVersion").getOrElse("1.6")
+val appVersion = providers.gradleProperty("appVersion").getOrElse("1.7")
 val signingKey = rootProject.file("sideload.keystore")
 
 android {

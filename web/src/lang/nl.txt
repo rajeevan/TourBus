@@ -594,3 +594,153 @@ nz-hobbiton|Hobbitstee|Dit dorpje is gebouwd voor de films van In de ban van de 
 nz-rotorua|Geisers van Rotorua|Heet water spuit tot 30 meter hoog uit de grond. De Maori koken eten in de hete stoom.
 nz-tekapo|Kerkje aan Lake Tekapo|Fijn steenstof van gletsjers maakt dit meer felblauw. ’s Nachts zijn de sterren hier extra helder.
 nz-milford|Milford Sound|Het regent hier ongeveer 180 dagen per jaar. Dan stromen er honderden watervallen van de kliffen.
+# malaysia|Maleisië|Tweelingtorens, grottempels en Borneo|left=Penang-route;right=Borneo
+my-melaka|Rode Plein van Melaka|Nederlanders bouwden deze rode kerk in Melaka. Hij was klaar in 1753.
+my-keklok|Kek Lok Si-tempel in Penang|De pagode mengt drie stijlen: Chinees onderaan, Thais in het midden en Birmaans bovenaan.
+my-kinabalu|Kinabalu|Deze berg op Borneo is 4.095 meter hoog. In het bos eromheen groeit de rafflesia, de grootste bloem ter wereld.
+my-batu|Batu-grotten|Een gouden beeld van bijna 43 meter bewaakt 272 kleurige treden naar een tempel in een grot.
+my-petronas|Petronas Towers|Deze tweelingtorens in Kuala Lumpur zijn 452 meter hoog. Een brug verbindt ze op verdieping 41 en 42.
+# philippines|Filipijnen|Zevenduizend eilanden en een perfecte vulkaan|left=Rijstbergen;right=Eilandroute
+ph-santiago|Fort Santiago in Manilla|José Rizal, de nationale held van de Filipijnen, bracht zijn laatste dagen door in dit oude Spaanse fort.
+ph-banaue|Rijstterrassen van Banaue|De Ifugao hakten deze treden met de hand in de bergen. Stenen muren houden ze op hun plek.
+ph-chocolate|Chocoladeheuvels|Op het eiland Bohol liggen meer dan 1.200 van deze ronde heuvels. In de droge tijd wordt hun gras zo bruin als chocolade.
+ph-paoay|Kerk van Paoay|Enorme steunen aan beide kanten beschermen deze kerk tegen aardbevingen. De muren zijn van baksteen en koraalsteen.
+ph-mayon|Mayon-vulkaan|De Mayon is beroemd om zijn bijna perfecte kegel. Het is ook de actiefste vulkaan van de Filipijnen.
+# myanmar|Myanmar|Gouden pagodes en duizenden tempels
+mm-rock|Gouden Rots|Deze enorme gouden rots balanceert op de rand van een klif. Volgens het verhaal houdt één haar van de Boeddha hem op zijn plek.
+mm-inle|Inlemeer|Vissers staan hier op één been en roeien met het andere. Zo hebben ze beide handen vrij voor het net.
+mm-ubein|U Bein-brug|Deze houten brug is zo’n 1,2 kilometer lang en meer dan 160 jaar oud. Hij rust op ruim duizend palen van teakhout.
+mm-bagan|Tempels van Bagan|Koningen bouwden duizenden tempels op deze vlakte. Er staan nog meer dan 3.500 oude bouwwerken.
+mm-shwedagon|Shwedagonpagode|Deze gouden pagode in Yangon is ongeveer 99 meter hoog. In de top schitteren duizenden diamanten.
+# laos|Laos|Blauwe watervallen, stenen kruiken en stille tempels
+la-patuxay|Patuxay in Vientiane|Deze boog is gebouwd met cement dat voor een vliegveld bedoeld was. Daarom heet hij ook wel de verticale landingsbaan.
+la-kuangsi|Kuang Si-watervallen|Het water is hier melkachtig blauw door kalk uit de rotsen. In de poelen mag je zwemmen.
+la-jars|Vlakte der Kruiken|Op deze vlakte liggen duizenden reusachtige stenen kruiken. Volgens een legende maakten reuzen er rijstwijn in.
+la-xiengthong|Wat Xieng Thong|In deze tempel in Luang Prabang werden de koningen van Laos gekroond. De daken komen bijna tot aan de grond.
+la-thatluang|Pha That Luang|Deze gouden stoepa in Vientiane is het symbool van Laos. Je vindt hem op de bankbiljetten.
+# taiwan|Taiwan|Marmeren kloven, rode lantaarns en een reuzentoren
+tw-dragon|Draken- en Tijgerpagode|Je gaat naar binnen door de bek van de draak en komt uit de bek van de tijger. Dat maakt van pech geluk, zeggen ze.
+tw-taroko|Tarokokloof|Een rivier sneed deze kloof uit in massief marmer. Sommige wanden zijn honderden meters hoog.
+tw-sunmoon|Zon-Maanmeer|De ene kant van dit meer is rond als de zon. De andere kant is gebogen als de maan.
+tw-jiufen|Jiufen|Bij dit bergdorp werd ooit goud gevonden. Nu hangen er rode lantaarns en staan er theehuizen langs de steile trappen.
+tw-101|Taipei 101|In deze toren hangt een gouden bal van 660 ton. Die houdt het gebouw rustig bij storm en aardbevingen.
+# mongolia|Mongolië|Eindeloos gras, wilde paarden en Dzjengis Khan|left=Gobiwoestijn;right=Nomadenpad
+mn-gandan|Gandanklooster in Ulaanbaatar|In deze tempel staat een gouden beeld van meer dan 26 meter hoog.
+mn-cliffs|Vlammende Kliffen|In 1923 vonden onderzoekers nesten met dinosauruseieren in deze rode kliffen van de Gobiwoestijn.
+mn-ger|Nomaden van de steppe|Veel gezinnen trekken hier nog rond met hun dieren. Hun ronde tent, een ger, breek je in ongeveer een uur af.
+mn-erdene|Erdene Zuu-klooster|Dit klooster heeft een muur met 108 stoepa’s. Het is gebouwd met stenen van Karakorum, de oude Mongoolse hoofdstad.
+mn-genghis|Standbeeld van Dzjengis Khan|Deze stalen ruiter is 40 meter hoog. Het is het grootste ruiterbeeld ter wereld, en je kunt op het hoofd van het paard staan.
+# bangladesh|Bangladesh|Grote rivieren, tijgers en een heel lang strand
+bd-paharpur|Klooster van Paharpur|Zo’n 1.200 jaar geleden kwamen monniken van ver om in dit grote klooster te studeren.
+bd-sundarbans|De Sundarbans|Dit is het grootste mangrovebos ter wereld. Bengaalse tijgers zwemmen er van eiland naar eiland.
+bd-coxs|Cox’s Bazar|Dit is met ongeveer 120 kilometer een van de langste zandstranden ter wereld. De vissersboten zijn krom als een maan.
+bd-sixty|Moskee van de Zestig Koepels|Deze moskee uit de 15e eeuw heet zo, maar er staan 77 kleine koepels in rijen op het dak.
+bd-parliament|Parlement in Dhaka|Architect Louis Kahn gaf dit parlement reusachtige cirkels en driehoeken als ramen. Eromheen ligt water.
+# bhutan|Bhutan|Een tijgernest boven de wolken
+bt-dochula|Dochula-pas|Op deze bergpas van 3.100 meter staan 108 kleine stoepa’s. Bij helder weer zie je de Himalaya.
+bt-punakha|Punakha Dzong|Dit fort staat waar twee rivieren samenkomen. De mensen noemen ze Vaderrivier en Moederrivier.
+bt-takin|Takins van Thimphu|De takin is het nationale dier van Bhutan. Volgens een legende maakte een heilige hem uit de botten van een koe en een geit.
+bt-buddha|Buddha Dordenma|Deze gouden Boeddha boven Thimphu is ongeveer 52 meter hoog. Binnenin zitten meer dan 100.000 kleine Boeddha’s.
+bt-tiger|Tijgernest|Dit klooster hangt aan een klif, 900 meter boven het dal. Volgens een legende vloog een heilige hierheen op de rug van een tijger.
+# maldives|Maldiven|Duizend eilandjes in een warme blauwe zee
+mv-mosque|Oude Vrijdagmoskee in Malé|Deze moskee is gebouwd van koraalsteen met fijne patronen erin. Hij was klaar in 1658.
+mv-manta|Mantaroggen van Hanifaru|In deze baai komen mantaroggen samen om piepklein plankton te eten. Soms zijn het er meer dan honderd.
+mv-dhoni|Dhoni-boten|Dhoni’s brengen mensen van eiland naar eiland. Vroeger werden ze gemaakt van het hout van kokospalmen.
+mv-glow|Lichtgevend strand van Vaadhoo|In sommige nachten laten piepkleine wezentjes de golven hier blauw oplichten, alsof er sterren in zee zijn gevallen.
+mv-houses|Huizen op het water|De Maldiven zijn het laagste land op aarde. Het meeste land ligt maar zo’n anderhalve meter boven de zee.
+# pakistan|Pakistan|Rode moskeeën en de hoogste bergen|left=Mogolroute;right=Bergroute
+pk-mohenjo|Mohenjo-daro|Zo’n 4.500 jaar geleden had deze stad al rechte straten, waterputten en riolen onder de grond.
+pk-badshahi|Badshahi-moskee in Lahore|Een Mogolkeizer bouwde deze rode moskee in 1673. Er kunnen ongeveer 100.000 mensen samen bidden.
+pk-baltit|Baltitfort in Hunza|Honderden jaren woonden de heersers van het Hunzadal in dit fort. Elke lente bloeien de abrikozenbomen eronder roze.
+pk-k2|K2|De K2 is 8.611 meter hoog. Alleen de Mount Everest is hoger, maar de K2 is veel moeilijker te beklimmen.
+pk-faisal|Faisalmoskee|Deze moskee in Islamabad heeft geen koepel. Hij lijkt op een reuzentent uit de woestijn, onder groene heuvels.
+# afghanistan|Afghanistan|Blauwe tegels, blauwe meren en hoge dalen
+af-herat|Citadel van Herat|Men zegt dat Alexander de Grote hier het eerste fort bouwde, meer dan 2.300 jaar geleden.
+af-jam|Minaret van Jam|Deze toren staat al meer dan 800 jaar alleen in een diep dal. Hij is 65 meter hoog.
+af-bamiyan|Bamiyanvallei|Twee reuzenboeddha’s stonden zo’n 1.400 jaar in deze kliffen. In 2001 werden ze verwoest, maar de nissen en de grotten van de monniken zijn er nog.
+af-bandeamir|Meren van Band-e Amir|Hoog in de bergen liggen hier zes diepblauwe meren. Natuurlijke muren van witte steen houden het water tegen.
+af-mazar|Blauwe Moskee van Mazar-i-Sharif|Rond deze blauwe moskee wonen duizenden witte duiven. Volgens een legende wordt een grijze duif die hier komt vanzelf wit.
+# iran|Iran|Perzische koningen, blauwe koepels en windtorens|left=Tuinroute;right=Woestijnroute
+ir-azadi|Azaditoren|Deze witmarmeren toren in Teheran was klaar in 1971. Hij is bekleed met ongeveer 8.000 blokken steen.
+ir-persepolis|Persepolis|Koning Darius begon ongeveer 2.500 jaar geleden aan deze stad. Stenen stieren met mensenhoofden bewaken de poort.
+ir-siosepol|Brug met 33 bogen|Deze brug in Isfahan heeft 33 bogen en is meer dan 400 jaar oud. ’s Avonds komen mensen hier zingen.
+ir-yazd|Windtorens van Yazd|Hoge torens vangen de wind en koelen de huizen in deze woestijnstad. Ze werken zonder stroom.
+ir-isfahan|Sjahmoskee in Isfahan|Honderdduizenden tegels bedekken deze moskee. Klap je onder de grote koepel in je handen, dan hoor je de echo vele malen.
+# iraq|Irak|De eerste steden, tussen twee rivieren
+iq-erbil|Citadel van Erbil|Op deze heuvel wonen al zo’n 6.000 jaar mensen. Daarmee is het een van de oudste steden ter wereld.
+iq-samarra|Spiraalminaret van Samarra|Een pad draait vijf keer rond de buitenkant omhoog. De toren is ongeveer 1.170 jaar oud en 52 meter hoog.
+iq-marshes|Moerassen van Zuid-Irak|Mensen bouwen hier hele huizen van riet, zonder één spijker. Velen wonen op kleine eilandjes en reizen per boot.
+iq-babylon|Poort van Babylon|Koning Nebukadnezar bouwde deze blauwe poort zo’n 2.600 jaar geleden. Je ziet hier een kopie, want de oude stenen zijn in Berlijn.
+iq-ur|Ziggoerat van Ur|Deze tempeltoren voor de maangod is ongeveer 4.000 jaar oud. Priesters klommen honderd treden naar de top.
+# uzbekistan|Oezbekistan|Turquoise koepels aan de Zijderoute|left=Zijderoute;right=Woestijnroute
+uz-guramir|Graf van Timoer|Onder deze koepel in Samarkand rust de veroveraar Timoer. De koepel heeft 63 ribben, één voor elk levensjaar van de Profeet.
+uz-khiva|Chiva|De korte, dikke toren moest de hoogste ter wereld worden, maar in 1855 stopte het werk. Zo bleef hij 29 meter.
+uz-moynaq|Schepen in de woestijn|Hier lag ooit het Aralmeer. De rivieren gingen naar de katoenvelden, dus droogde het meer op en bleven de schepen op het zand liggen.
+uz-bukhara|Kalyanminaret in Buchara|Reizigers in de woestijn gebruikten deze toren als vuurtoren. Hij staat er sinds 1127, en zelfs Dzjengis Khan spaarde hem.
+uz-registan|Registan in Samarkand|Rond dit plein staan drie oude scholen. Zoek de tijgers met een zon op hun rug.
+# turkmenistan|Turkmenistan|Een brandende krater en een stad van wit marmer
+tm-ashgabat|Asjchabad, de witte stad|Geen andere stad heeft zoveel gebouwen van wit marmer. Boven op de hoge boog staat een gouden beeld.
+tm-yangykala|Yangykala-kloof|Deze roze, rode en witte kliffen waren miljoenen jaren geleden de bodem van een zee.
+tm-merv|Oud Merv|Zo’n 850 jaar geleden was Merv een van de grootste steden op aarde. Dit graf van sultan Sanjar staat nog in de woestijn.
+tm-urgench|Kutlug Timur-minaret|Deze bakstenen toren is 60 meter hoog en staat een beetje scheef. Het is bijna alles wat over is van een rijke stad aan de Zijderoute.
+tm-darvaza|Gaskrater van Darvaza|In dit gat in de woestijn brandt al meer dan vijftig jaar gas. Het vuur is nu veel kleiner dan vroeger.
+# kyrgyzstan|Kirgizië|Joerten, adelaars en een meer dat nooit bevriest
+kg-alatoo|Ala-Tooplein in Bisjkek|Hier rijdt de held Manas op zijn paard. Het gedicht over hem is een van de langste ter wereld.
+kg-burana|Buranatoren|Deze oude toren was ooit bijna twee keer zo hoog, tot aardbevingen de top braken. In het gras staan stenen krijgers.
+kg-songkul|Adelaarsjagers|Jagers trainen hier steenarenden. Als zo’n arend duikt, gaat hij harder dan 200 kilometer per uur.
+kg-tashrabat|Tash Rabat|Reizigers van de Zijderoute sliepen in deze stenen herberg op 3.200 meter hoogte, samen met hun kamelen.
+kg-issykkul|Issyk-Koelmeer|Issyk-Koel betekent warm meer. Het ligt op 1.600 meter tussen besneeuwde bergen, maar bevriest nooit.
+# tajikistan|Tadzjikistan|De weg over het dak van de wereld
+tj-dushanbe|Nowruzpaleis in Doesjanbe|Nowruz is het nieuwjaarsfeest op de eerste dag van de lente. Duizenden kunstenaars hielpen dit paleis te versieren.
+tj-hisor|Fort van Hisor|Achter deze dikke torens had een heerser ooit zijn paleis en tuin. De poort staat op een Tadzjieks bankbiljet.
+tj-iskander|Iskanderkoelmeer|Dit bergmeer is genoemd naar Alexander de Grote. In een verhaal komt zijn paard Bucephalus bij volle maan nog uit het water.
+tj-yamchun|Fort van Yamchun|Dit fort bewaakte de Zijderoute vanaf een klif op 3.000 meter hoogte. Aan de overkant van de rivier ligt Afghanistan.
+tj-pamir|Pamir Highway|Dit is een van de hoogste wegen ter wereld. Hij klimt tot 4.655 meter, en jaks kijken vanaf de hellingen op je neer.
+# saudi-arabia|Saoedi-Arabië|Graven in de woestijn en torens in de lucht|left=AlUla-route;right=Rode Zee-route
+sa-kingdom|Kingdom Centre in Riyad|Deze toren is 302 meter hoog. Een brug voor bezoekers loopt over het grote gat bovenin.
+sa-elephant|Olifantsrots|Wind en water gaven deze rots bij AlUla zijn vorm. Hij is zo hoog als een gebouw van 17 verdiepingen.
+sa-jeddah|Oud Djedda|De huizen zijn hier gebouwd met koraal uit de Rode Zee. Houten balkons houden de kamers koel en schaduwrijk.
+sa-diriyah|Diriyah|Deze stad van leemstenen was de eerste hoofdstad van de Saoedische koningen. Kleine driehoeken laten licht en lucht binnen.
+sa-hegra|Hegra|De bouwers van Petra hakten hier ook meer dan honderd graven uit. Het graf in deze eenzame rots kwam nooit af.
+# oman|Oman|Forten, zeilschepen en groene dalen
+om-nizwa|Fort van Nizwa|De enorme ronde toren van dit fort is 34 meter hoog. Verdedigers goten hete dadelstroop op aanvallers.
+om-shab|Wadi Shab|Hier zwem je door groene poelen tussen hoge rotsen. Aan het eind vind je een grot met een waterval erin.
+om-sur|Dhows van Sur|De houten schepen van Sur voeren helemaal naar India en Oost-Afrika. Ze worden hier nog steeds met de hand gebouwd.
+om-turtles|Schildpaddenstrand van Ras al Jinz|Elk jaar komen duizenden groene zeeschildpadden naar deze kust om hun eieren in het zand te leggen.
+om-mosque|Grote Sultan Qaboosmoskee|In deze moskee in Masqat ligt een tapijt van meer dan 4.000 vierkante meter. Zo’n 600 vrouwen werkten er vier jaar aan.
+# qatar|Qatar|Glazen torens tussen woestijn en zee
+qa-souq|Souq Waqif in Doha|Op deze oude markt koop je kruiden, lampen en zelfs valken. De valken hebben ernaast hun eigen ziekenhuis.
+qa-desertrose|Nationaal Museum van Qatar|Dit museum lijkt op een woestijnroos, een bloem van zandkristallen. Het bestaat uit 539 grote schijven.
+qa-zubarah|Fort Al Zubarah|Naast dit fort ligt een oude stad onder het zand. De mensen werden er vroeger rijk van parels.
+qa-mia|Museum voor Islamitische Kunst|Architect I.M. Pei was 91 toen dit museum openging. Het staat op een eigen eiland, zodat niemand ervoor kan bouwen.
+qa-doha|Skyline van Doha|Vijftig jaar geleden was hier alleen zand. Nu varen houten zeilboten langs glazen torens.
+# yemen|Jemen|Peperkoektorens en drakenbomen
+ye-marib|Tempel van Marib|Deze pilaren zijn bijna 3.000 jaar oud. Volgens een legende heerste hier de koningin van Sheba.
+ye-sanaa|Oude stad van Sanaa|Hier wonen al meer dan 2.500 jaar mensen. Witte patronen versieren de hoge huizen als suiker op peperkoek.
+ye-socotra|Drakenbomen van Socotra|Deze bomen lijken op paraplu’s en groeien alleen op het eiland Socotra. Hun rode sap heet drakenbloed.
+ye-hajar|Dar al-Hajar|De naam van dit paleis betekent stenen huis. Het staat boven op een rots en de put gaat dwars door de steen omlaag.
+ye-shibam|Shibam|Deze stad heet het Manhattan van de woestijn. De lemen torens hebben tot elf verdiepingen en zijn zo’n 500 jaar oud.
+# israel|Israël|Hangende tuinen, oude havens en een fort in de woestijn
+il-telaviv|Witte Stad van Tel Aviv|Tel Aviv heeft ongeveer 4.000 witte huizen in één moderne stijl uit de jaren 30. Geen andere stad heeft er zoveel.
+il-ramon|Makhtesh Ramon|Dit dal in de woestijn is 40 kilometer lang. Het lijkt een krater, maar is gemaakt door water en niet door een meteoriet.
+il-acre|Oude haven van Akko|Ridders bouwden hier een stad, die nu onder de straten ligt. Je kunt door hun geheime tunnel naar de haven lopen.
+il-masada|Masada|Koning Herodes had een paleis op deze hoge rots bij de Dode Zee. Je komt er met de kabelbaan of over het Slangenpad.
+il-haifa|Bahá’í-tuinen in Haifa|Negentien groene terrassen lopen van de berg Karmel omlaag naar zee. In het midden staat een heiligdom met een gouden koepel.
+# palestine|Palestina|Oude kerken, olijfheuvels en stenen terrassen
+ps-hisham|Paleis van Hisham bij Jericho|Dit paleis is ongeveer 1.300 jaar oud. Op een mozaïekvloer zie je een boom met een leeuw en gazellen eronder.
+ps-sebastia|Sebastia|Nu groeien er olijfbomen tussen deze Romeinse zuilen. De stad op deze heuvel is ongeveer 2.900 jaar oud.
+ps-battir|Terrassen van Battir|Een Romeins kanaal brengt nog steeds bronwater naar deze akkers. Acht families gebruiken het om de beurt.
+ps-nativity|Geboortekerk in Bethlehem|Christenen geloven dat Jezus hier is geboren. De deur is maar 1,2 meter hoog, dus iedereen moet bukken.
+ps-marsaba|Klooster Mar Saba|Al meer dan 1.500 jaar wonen er monniken op deze klif in de woestijn. Het klooster hangt boven een diep dal.
+# lebanon|Libanon|Ceders, reuzentempels en een blauwe zee
+lb-raouche|Duivenrotsen in Beiroet|Bootjes varen dwars door de boog in deze rots. Hij staat in zee, vlak voor Beiroet.
+lb-jeita|Grot van Jeita|Door deze grot stroomt een rivier. Je bekijkt de zalen per boot, en één steen aan het plafond is meer dan 8 meter lang.
+lb-byblos|Byblos|In Byblos wonen al zo’n 7.000 jaar mensen. Het woord Bijbel komt van de naam van deze havenstad.
+lb-cedars|Ceders van God|Sommige van deze bomen zijn meer dan duizend jaar oud. De ceder staat op de vlag van Libanon.
+lb-baalbek|Baalbek|Deze Romeinse tempels behoorden tot de grootste die ooit zijn gebouwd. De zes zuilen van Jupiter zijn ongeveer 20 meter hoog.
+# syria|Syrië|Zuilen in de woestijn, waterraderen en een machtig kasteel
+sy-umayyad|Omajjadenmoskee in Damascus|Deze moskee in Damascus is ongeveer 1.300 jaar oud. Op de muren glanzen gouden mozaïeken van bomen en huizen.
+sy-aleppo|Citadel van Aleppo|Mensen gebruikten deze heuvel al meer dan 4.000 jaar. Je kon alleen naar binnen over deze hoge brug en door sterke poorten.
+sy-hama|Waterraderen van Hama|Deze houten raderen halen water uit de rivier voor de tuinen. Het grootste is ongeveer 20 meter hoog, en je hoort ze kreunen.
+sy-krak|Krak des Chevaliers|Dit is een van de beste kastelen uit de tijd van de kruistochten. Er was plaats voor 2.000 soldaten.
+sy-palmyra|Palmyra|Koningin Zenobia heerste zo’n 1.750 jaar geleden over deze rijke woestijnstad. In 2015 werden delen opgeblazen, en die wil men weer opbouwen.

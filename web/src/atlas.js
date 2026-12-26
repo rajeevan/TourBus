@@ -32,6 +32,15 @@ const decode = () => {
   });
 };
 
+const N = 160;
+/** The parts of a trip that go over water, as [start, end] from 0 to 1. Takes a list of wet or dry points along the way. */
+const crossings = (wet, far) => {
+  const runs = [];
+  wet.forEach((w, i) => { if (!w) return; const r = runs.at(-1); if (r && (i - r[1]) * far < 1.6 * N) r[1] = i; else runs.push([i, i]); });
+  // The bus stays aboard past a small island, and drives over a strait that is too narrow to see.
+  return runs.filter(([a, b]) => (b - a) * far > 0.5 * N).map(([a, b]) => [a / N, b / N]);
+};
+
 export class Atlas {
   /** `arrive(id)` is called when the bus reaches a flag, `sound` plays the effects. */
   constructor(root, { locations, arrive, sound, progress }) {
@@ -61,7 +70,7 @@ export class Atlas {
     this.root.hidden = false; this.root.classList.remove('driving'); this.resize();
     const z = clamp((this.h - 60) / (SOUTH - NORTH), this.least, 9);
     Object.assign(this.view, { x: this.home.X, y: this.home.Y, z: z * 0.8 });
-    this.bus = { x: this.home.X, y: this.home.Y, dir: 1, tilt: 0, sea: 0 };
+    this.bus = { x: this.home.X, y: this.home.Y, dir: 1, tilt: 0, sea: 0, sail: null };
     this.glide = { x: this.home.X, y: this.home.Y, z };
     for (const f of this.flags) f.grow = 0;
     this.frame(0);
@@ -116,9 +125,10 @@ export class Atlas {
     const mx = (a.X + f.X) / 2 - (dy / (far || 1)) * bend, my = (a.Y + f.Y) / 2 + (dx / (far || 1)) * bend;
     const at = (t) => [(1 - t) ** 2 * a.X + 2 * t * (1 - t) * mx + t * t * f.X, (1 - t) ** 2 * a.Y + 2 * t * (1 - t) * my + t * t * f.Y];
     this.x.setTransform(1, 0, 0, 1, 0, 0);
-    const wet = Array.from({ length: 81 }, (_, i) => { const [X, Y] = at(i / 80); return this.countries.some((c) => X >= c.box[0] && X <= c.box[2] && Y >= c.box[1] && Y <= c.box[3] && this.x.isPointInPath(c.path, X, Y, 'evenodd')) ? 0 : 1; });
+    const land = (X, Y) => this.countries.some((c) => X >= c.box[0] && X <= c.box[2] && Y >= c.box[1] && Y <= c.box[3] && this.x.isPointInPath(c.path, X, Y, 'evenodd'));
+    const sails = crossings(Array.from({ length: N + 1 }, (_, i) => !land(...at(i / N))), far);
     const z1 = clamp(this.view.z, 9, 24), wide = clamp(Math.min((this.w * 0.62) / Math.max(4, Math.abs(dx)), (this.h * 0.42) / Math.max(4, Math.abs(dy))), this.least, 24);
-    this.trip = { to: f, at, wet, t: 0, time: clamp(1.9 + far / 45, 2, 5), wide: Math.min(wide, 22), z1, from: { ...this.view }, mid: [(a.X + f.X) / 2, (a.Y + f.Y) / 2] };
+    this.trip = { to: f, at, sails, t: 0, time: clamp(1.9 + far / 45, 2, 5), wide: Math.min(wide, 22), z1, from: { ...this.view }, mid: [(a.X + f.X) / 2, (a.Y + f.Y) / 2] };
     this.glide = null; this.root.classList.add('driving');
   }
   #touch() {
@@ -164,7 +174,9 @@ export class Atlas {
     const dx = x2 - x1, dy = y2 - y1;
     if (Math.abs(dx) > 1e-6) b.dir = dx > 0 ? 1 : -1;
     b.tilt = damp(b.tilt, clamp(Math.atan2(dy, Math.abs(dx) + 1e-6), -0.42, 0.42), 8, dt);
-    b.sea = damp(b.sea, T.wet[Math.round(k * 80)], 12, dt);
+    const sail = T.sails.find(([s, e]) => k >= s && k <= e);
+    if (sail && b.sail !== sail && k < 0.97) this.sound.horn?.();
+    b.sail = sail; b.sea = damp(b.sea, sail ? 1 : 0, 12, dt);
     // Lean back to see the whole trip, follow the bus, then come closer on arrival.
     const out = smooth(0, 0.3, T.t / T.time), inn = smooth(0.62, 1, T.t / T.time);
     v.z = Math.exp(lerp(lerp(Math.log(T.from.z), Math.log(T.wide), out), Math.log(T.z1), inn));
@@ -186,6 +198,7 @@ export class Atlas {
       line(0, 1, [], 'rgba(255,255,255,.4)', 9); line(0, T.k ?? 0, [], '#fff', 9); line(0, T.k ?? 0, [1, 11], '#f0602a', 5);
     }
     this.#flags(dt);
+    this.#docked();
     this.#bus();
   }
   /** The land is kept as a picture, and only painted again when the view has moved far enough. */
@@ -257,6 +270,37 @@ export class Atlas {
       c.restore();
     }
   }
+  /** A ferry waits where the road meets the water, and stays behind on the other side. */
+  #docked() {
+    const T = this.trip; if (!T || T.still || this.bus.sail) return;
+    const c = this.x, k = T.k ?? 0;
+    const dock = (sail) => (k < sail[0] ? sail[0] : sail[1]), away = (sail) => { const [x, y] = T.at(dock(sail)); return Math.hypot(this.toX(x) - this.toX(this.bus.x), this.toY(y) - this.toY(this.bus.y)); };
+    for (const sail of [...T.sails].sort((a, b) => away(a) - away(b)).slice(0, 1)) {
+      const here = dock(sail), [x, y] = T.at(here), [x2] = T.at(Math.min(1, here + 0.01)), [x1] = T.at(Math.max(0, here - 0.01)), px = this.toX(x), py = this.toY(y);
+      c.save(); c.globalAlpha = 1 - smooth(110, 190, away(sail));
+      if (c.globalAlpha > 0.01) { c.translate(px, py); c.scale(x2 > x1 ? 0.8 : -0.8, 0.8); c.rotate(Math.sin(this.t * 2.2) * 0.03); this.#ferryBack(); this.#ferryFront(); }
+      c.restore();
+    }
+  }
+  // The ferry sails to the right. The bus stands on the deck, between the back and the front.
+  #ferryBack() {
+    const c = this.x, box = (x, y, w, h, r, col) => { c.fillStyle = col; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); };
+    c.strokeStyle = '#8a9aa6'; c.lineWidth = 1.6; c.beginPath(); c.moveTo(-31, -9); c.lineTo(44, -9); for (let x = -28; x < 46; x += 9) { c.moveTo(x, -9); c.lineTo(x, 4); } c.stroke();
+    box(-56, -28, 21, 33, [5, 5, 0, 0], '#ffffff'); box(-58, -31, 25, 4, 2, '#1f93b2');
+    for (let i = 0; i < 2; i++) box(-53 + i * 8.6, -24, 6.4, 7, 2, '#7cc7e2');
+    for (let i = 0; i < 3; i++) { c.fillStyle = '#7cc7e2'; c.beginPath(); c.arc(-51 + i * 5.8, -9, 1.9, 0, 7); c.fill(); }
+    box(-51, -44, 10, 14, [2, 2, 0, 0], '#e8433c'); box(-51, -40, 10, 3.6, 0, '#ffffff');
+    for (let i = 0; i < 3; i++) { const f = (this.t * 0.7 + i / 3) % 1; c.fillStyle = `rgba(255,255,255,${0.75 * (1 - f)})`; c.beginPath(); c.arc(-46 - f * 15, -48 - f * 13, 2.4 + f * 4.6, 0, 7); c.fill(); }
+  }
+  #ferryFront() {
+    const c = this.x, hull = (top, bottom, col) => { const at = (y) => (y - 1) / 17; c.fillStyle = col; c.beginPath(); c.moveTo(-60 + at(top) * 7, top); c.lineTo(58 - at(top) * 16, top); c.lineTo(58 - at(bottom) * 16, bottom); c.lineTo(-60 + at(bottom) * 7, bottom); c.closePath(); c.fill(); };
+    hull(1, 18, '#fffaf0'); hull(8, 11, '#1f93b2'); hull(12, 18, '#e8433c');
+    c.strokeStyle = '#6b7f8c'; c.lineWidth = 2.6; c.lineCap = 'round'; c.beginPath(); c.moveTo(-60, 1); c.lineTo(58, 1); c.stroke();
+    c.beginPath(); c.moveTo(56, 1); c.lineTo(56, -15); c.lineWidth = 1.8; c.stroke();
+    c.fillStyle = '#ffd23f'; c.beginPath(); c.moveTo(56, -15); c.lineTo(45, -11.5 + Math.sin(this.t * 6)); c.lineTo(56, -8); c.fill();
+    c.strokeStyle = '#e8fbff'; c.lineWidth = 3.4; c.beginPath();
+    for (let i = 0; i < 8; i++) { const x = -62 + i * 15; c.moveTo(x, 18); c.quadraticCurveTo(x + 7, 13 + Math.sin(this.t * 6 + i) * 2, x + 14, 18); } c.stroke();
+  }
   #bus() {
     const c = this.x, b = this.bus, T = this.trip, going = T && !T.still && T.t < T.time;
     const x = this.toX(b.x), y = this.toY(b.y), hop = going ? Math.abs(Math.sin(this.t * 13)) * 2.2 * (1 - b.sea) + Math.sin(this.t * 4) * 2 * b.sea : 0;
@@ -264,7 +308,10 @@ export class Atlas {
     // The bus parks just below the flag, where it hides neither the flag nor the name.
     const parked = !T || T.still ? 1 : 1 - smooth(0, 0.35, T.t) + smooth(T.time - 0.3, T.time, T.t);
     c.translate(x, y + parked * (this.view.z > 6.5 ? 56 : 42));
-    c.scale(b.dir * 1.12, 1.12); c.rotate(b.tilt + (going ? Math.sin(this.t * 3.1) * 0.05 * b.sea : 0));
+    const size = 1.12 - 0.32 * b.sea; c.scale(b.dir * size, size); c.rotate(b.tilt * (1 - b.sea * 0.75) + (going ? Math.sin(this.t * 2.6) * 0.035 * b.sea : 0));
+    const aboard = b.sail && going ? 1 - smooth(T.time - 0.25, T.time, T.t) : 0;
+    if (aboard) { c.globalAlpha = aboard; this.#ferryBack(); c.globalAlpha = 1; }
+    c.save();
     c.fillStyle = `rgba(50,30,15,${0.28 * (1 - b.sea)})`; c.beginPath(); c.ellipse(0, 1, 27, 5, 0, 0, 7); c.fill();
     c.translate(0, -hop);
     const box = (X, Y, W, H, R, col) => { c.fillStyle = col; c.beginPath(); c.roundRect(X, Y, W, H, R); c.fill(); };
@@ -274,12 +321,8 @@ export class Atlas {
     for (let i = 0; i < 4; i++) box(-22 + i * 9.6, -25, 7.6, 9, 2, '#a9e0f2'); box(17, -25, 7.4, 10, [2, 6, 2, 2], '#c9effa');
     c.fillStyle = '#f2385a'; c.beginPath(); c.moveTo(-1, -3.4); c.bezierCurveTo(-9, -9, -5, -13.5, -1, -10); c.bezierCurveTo(3, -13.5, 7, -9, -1, -3.4); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 1.2; c.stroke();
     for (const wx of [-15, 14]) { c.fillStyle = '#38302e'; c.beginPath(); c.arc(wx, -2, 6, 0, 7); c.fill(); c.fillStyle = '#fff1d2'; c.beginPath(); c.arc(wx, -2, 2.8, 0, 7); c.fill(); }
-    if (b.sea > 0.05) {
-      // On open water the bus rides on a swimming ring.
-      c.globalAlpha = Math.min(1, b.sea * 1.4);
-      for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? '#fff' : '#ffd23f'; c.beginPath(); c.roundRect(-32 + i * 8, -7, 8.2, 11, i === 0 ? [6, 0, 0, 6] : i === 7 ? [0, 6, 6, 0] : 0); c.fill(); }
-      c.strokeStyle = '#e8fbff'; c.lineWidth = 3; c.lineCap = 'round'; c.beginPath(); for (let i = 0; i < 5; i++) { const X = -38 + i * 15; c.moveTo(X, 6); c.quadraticCurveTo(X + 7, 1 + Math.sin(this.t * 6 + i) * 2, X + 14, 6); } c.stroke();
-    }
+    c.restore();
+    if (aboard) { c.globalAlpha = aboard; this.#ferryFront(); }
     c.restore();
   }
 }
