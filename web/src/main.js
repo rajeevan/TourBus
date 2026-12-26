@@ -7,12 +7,14 @@ import { Hearts } from './hearts.js';
 import { Highlight } from './highlight.js';
 import { Sound } from './audio.js';
 import { Hud } from './hud.js';
+import { Voice } from './voice.js';
 import { language, phoneLanguage, setLanguage, t } from './i18n.js';
 import { clamp, damp, lerp, smooth } from './util.js';
 
 const CRUISE = 15;     // metres per second: a relaxed sightseeing pace
 const SIDE_SPEED = 11; // how fast the bus can move across the road
 const GOLD_WORTH = 5;
+const BEFORE_FORK = 120; // where a ride from a fork begins, in metres before it
 
 const store = {
   // The key keeps the game's first name, so stamps survive the rename.
@@ -33,6 +35,7 @@ class Game {
     this.bus = makeBus();
     this.bus.group.scale.setScalar(0.9);
     this.location = locations.find((l) => l.id === save.place) ?? locations[0];
+    this.voice = new Voice((talking, ok) => { this.sound.hush(talking); this.hud.setTalking(talking, ok); });
     this.hud = new Hud(this, locations, save);
     this.#load();
     this.time = 0; this.keys = new Set(); this.look = { yaw: 0, pitch: 0 };
@@ -79,15 +82,25 @@ class Game {
     this.hearts.points.material.uniforms.px.value = (h * this.ratio) / (2 * Math.tan((this.camera.fov * Math.PI) / 360));
   }
   reset() {
-    Object.assign(this, { seg: this.world.network.start, s: 12, lat: 0, target: 0, speed: 0, side: 0, count: 0, streak: 0, lastHeart: 0, stopped: false, sight: null, visiting: null, yaw: 0, finishTime: 0 });
+    Object.assign(this, { seg: this.world.network.start, s: 12, lat: 0, target: 0, speed: 0, side: 0, count: 0, streak: 0, lastHeart: 0, stopped: false, sight: null, visiting: null, yaw: 0, finishTime: 0, slope: 0 });
     this.driven = [this.seg.id]; this.travelled = 0; this.seen = [];
     this.look.yaw = this.look.pitch = 0; this.camHeading = null;
     this.hearts.reset(); this.glow.clear();
     this.hud.closeCard(); this.hud.setHearts(0); this.hud.setStopped(false); this.hud.fork(null);
   }
-  start() { this.sound.start(); this.reset(); this.state = 'ride'; this.hud.show('ride'); }
+  /** Starts a ride at the beginning, or just before the fork that leads to the road `to`. */
+  start(to) {
+    this.sound.start(); this.reset();
+    const net = this.world.network, seg = net.segments.find((q) => q.next.some((n) => n.id === to));
+    if (seg) {
+      this.seg = seg; this.s = seg.length - BEFORE_FORK; this.driven = [seg.id];
+      this.travelled = net.start.length + net.start.remaining - BEFORE_FORK - seg.remaining;
+    }
+    this.state = 'ride'; this.hud.show('ride');
+    if (seg) this.steerTo(seg.next[0].id === to ? -1 : 1);
+  }
   title() { this.reset(); this.state = 'title'; this.hud.show('title'); }
-  pause() { if (this.state === 'ride') { this.state = 'paused'; this.hud.show('paused'); } }
+  pause() { if (this.state === 'ride') { this.state = 'paused'; this.voice.stop(); this.hud.show('paused'); } }
   resume() { if (this.state === 'paused') { this.state = 'ride'; this.hud.show('ride'); } }
   toggleStop() {
     this.stopped = !this.stopped;
@@ -100,7 +113,7 @@ class Game {
   toggleMute() { save.muted = !save.muted; store.write(save); this.sound.start(); this.sound.setMuted(save.muted); this.hud.setMuted(save.muted); }
   /** Android back button. Returns false when the app may close. */
   back() {
-    if (this.hud.closePassport() || this.hud.closeAtlas()) return true;
+    if (this.hud.closePassport() || this.hud.closeForks() || this.hud.closeAtlas()) return true;
     if (this.visiting) { if (!this.hud.closeCard()) this.toggleStop(); return true; }
     if (this.state === 'ride') { this.pause(); return true; }
     if (this.state === 'paused' || this.state === 'finish') { this.title(); return true; }
@@ -120,6 +133,11 @@ class Game {
   }
   /** Brings the information back after it was closed to look around. */
   showInfo() { if (this.visiting) this.hud.postcard(this.visiting, false); }
+  /** Reads the information aloud. A second tap ends it. */
+  listen() {
+    const s = this.visiting;
+    if (this.voice.talking) this.voice.stop(); else if (s) this.voice.say(`${s.name}. ${s.fact}`);
+  }
   steerTo(side) { if (this.forkAhead()) this.target = side * 5; }
   forkAhead() { return this.state === 'ride' && this.seg.next.length > 1 && this.seg.length - this.s < 130; }
 
@@ -165,8 +183,8 @@ class Game {
     if (ending) this.target = damp(this.target, 0, 2, dt);
     const limit = this.seg.halfWidth(this.s) - 1.9;
     this.target = clamp(this.target, -limit, limit);
-    const wish = this.state !== 'ride' ? 0 : this.stopped ? 0 : ending ? Math.max(0, (this.seg.length - 6 - this.s) * 0.7) : CRUISE;
-    this.speed = damp(this.speed, Math.min(CRUISE, wish), wish > this.speed ? 1.1 : 2.6, dt);
+    const wish = this.state !== 'ride' ? 0 : this.stopped ? 0 : ending ? Math.max(0, (this.seg.length - 6 - this.s) * 0.7) : CRUISE * (1 - clamp(this.slope, -0.25, 0.25) * 0.9);
+    this.speed = damp(this.speed, wish, wish > this.speed ? 1.1 : 2.6, dt);
     const roll = clamp(this.speed / 7, 0, 1);
     const want = clamp((this.target - this.lat) * 4.5, -SIDE_SPEED, SIDE_SPEED) * roll;
     this.side = damp(this.side, want, 9, dt);
@@ -225,7 +243,8 @@ class Game {
     const turn = Math.atan2(this.side, Math.max(this.speed, 5)) * 0.85;
     const heading = Math.atan2(-p.dx, -p.dz) - turn;
     const fx = -Math.sin(heading), fz = -Math.cos(heading), g = this.bus.group;
-    const y = T.base(p.x, p.z) + 0.16;
+    const y = T.base(p.x, p.z) + 0.16, far = this.seg.at(this.s + 24);
+    this.slope = damp(this.slope, (T.base(far.x, far.z) + 0.16 - y) / 24, 2.5, dt); // what the road ahead does
     const pitch = Math.atan((T.base(p.x + fx * 2.4, p.z + fz * 2.4) - T.base(p.x - fx * 2.4, p.z - fz * 2.4)) / 4.8);
     const roll = Math.atan((T.base(p.x - fz * 1.4, p.z + fx * 1.4) - T.base(p.x + fz * 1.4, p.z - fx * 1.4)) / 2.8);
     g.rotation.order = 'YXZ'; g.position.set(p.x, y, p.z); g.rotation.y = heading;
@@ -269,8 +288,11 @@ class Game {
     const dist = lerp(wide ? 16 : 22, 17, this.zoom), high = lerp(wide ? 6.8 : 9.6, 7, this.zoom) + this.look.pitch * 14;
     const dx = -Math.sin(h), dz = -Math.cos(h), c = this.camera.position;
     c.set(p.x - dx * dist, this.camY + high, p.z - dz * dist);
+    // Look up a climb and down from a hilltop, but not while looking around.
+    const lean = this.slope * (1 - this.zoom);
+    c.y -= lean * 12;
     c.y = Math.max(c.y, this.world.terrain.at(c.x, c.z) + 2.5);
-    this.camera.lookAt(p.x + dx * 26, this.camY + (this.state === 'title' ? 1.5 : 5.2) - this.look.pitch * 10, p.z + dz * 26);
+    this.camera.lookAt(p.x + dx * 26, this.camY + (this.state === 'title' ? 1.5 : 5.2) - this.look.pitch * 10 + lean * 17, p.z + dz * 26);
   }
   render() { this.renderer.render(this.world.scene, this.camera); this.glow.render(this.camera, this.time); }
 

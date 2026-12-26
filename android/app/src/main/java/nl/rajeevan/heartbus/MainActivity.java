@@ -19,6 +19,7 @@ import android.window.OnBackInvokedDispatcher;
 /** Shows the game, which is one page bundled in the app. It never goes online. */
 public class MainActivity extends Activity {
     private WebView web;
+    private Voice voice;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -32,6 +33,7 @@ public class MainActivity extends Activity {
             getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
                     OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::goBack);
         }
+        voice = new Voice(this, (turn, ok) -> web.evaluateJavascript("window.onAndroidVoice && onAndroidVoice(" + turn + "," + ok + ")", null));
         createWebView();
     }
 
@@ -60,6 +62,7 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
+        web.addJavascriptInterface(voice, "AndroidVoice");
         setContentView(web);
         web.loadUrl("file:///android_asset/index.html");
     }
@@ -79,6 +82,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onPause() {
+        voice.stop();
         web.evaluateJavascript("window.onAndroidHidden && onAndroidHidden(true)", null);
         web.onPause();
         super.onPause();
@@ -93,6 +97,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        voice.close();
         web.destroy();
         super.onDestroy();
     }

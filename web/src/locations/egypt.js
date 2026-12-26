@@ -41,6 +41,9 @@ export const egypt = {
     return Math.max(nile, siwa, 0.35 * smooth(60, 15, 2672 - y));
   },
 
+  // Ups and downs of the road: [y, height]. Sights are first seen from a hilltop, and forks lie low.
+  climbs: [[95, 0], [165, 7], [245, 0], [340, 13], [455, 1], [580, 17], [690, 1], [770, 9], [860, 0], [1000, 2], [1120, 17], [1235, 1], [1300, 10], [1420, 0], [1530, 15], [1640, 1], [1735, 15], [1850, 1], [1950, 11], [2070, 1], [2160, 6], [2230, 1], [2320, 15], [2410, 2], [2475, 10], [2570, 1]],
+
   // Roads. `next` lists the roads that follow, left to right. Two entries make a fork.
   segments: [
     { id: 'giza', name: 'Giza', points: [[0, 0], [0, 120], [-22, 250], [8, 360], [0, 460]], next: ['nile', 'desert'] },

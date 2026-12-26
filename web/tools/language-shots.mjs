@@ -16,7 +16,8 @@ await p.evaluate(() => game.hud.closeCard()); await shot('5looking');
 await p.evaluate(() => { game.toggleStop(); game.pause(); }); await shot('6pause');
 await p.evaluate(() => { game.resume(); for (let i = 0; i < 9000 && game.state === 'ride'; i++) game.step(1 / 30); }); await shot('7finish');
 await p.evaluate(() => game.hud.openPassport()); await shot('8passport');
-await p.evaluate(() => { game.hud.closePassport(); game.title(); game.hud.openAtlas(); for (let i = 0; i < 60; i++) game.hud.atlas.frame(1 / 30); }); await shot('9map');
+await p.evaluate(() => { game.hud.closePassport(); game.title(); game.hud.openForks(); }); await shot('10forks');
+await p.evaluate(() => { game.hud.closeForks(); game.hud.openAtlas(); for (let i = 0; i < 60; i++) game.hud.atlas.frame(1 / 30); }); await shot('9map');
 await p.evaluate(() => game.hud.closeAtlas());
 // Measure every name and fact in its own box.
 console.log(JSON.stringify(await p.evaluate(() => {
@@ -30,6 +31,7 @@ console.log(JSON.stringify(await p.evaluate(() => {
     h.show('ride');
     for (const s of l.sights) { h.postcard(s, true); const r = $('.postcard').getBoundingClientRect(); card = Math.max(card, r.bottom); if (spill($('.postcard')) || spill($('.postcard h2')) || r.bottom > innerHeight * 0.56) bad.push(`information ${s.id} ${r.bottom | 0}`); }
     for (const s of l.segments.filter((q) => q.next.length > 1)) { h.fork(s.next.map((id) => l.segments.find((q) => q.id === id)), 0); for (const f of document.querySelectorAll('.fork button')) if (spill(f) || f.clientHeight > 130) bad.push(`fork ${l.id} ${f.textContent}`); h.fork(null); }
+    h.openForks(); for (const f of document.querySelectorAll('.roads button')) if (spill(f)) bad.push(`road ${l.id} ${f.textContent}`); h.closeForks();
   }
   for (const q of ['.stop', '.info', '.hint.tap']) { const r = $(q).getBoundingClientRect(); if (r.left < 0 || r.right > innerWidth) bad.push(`${q} is too wide`); }
   if ($('.info').getBoundingClientRect().right > $('.stop').getBoundingClientRect().left) bad.push('the two bottom buttons touch');

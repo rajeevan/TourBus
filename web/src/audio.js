@@ -58,6 +58,8 @@ export class Sound {
     this.muted = m;
     if (this.master) this.master.gain.setTargetAtTime(m ? 0 : 0.8, this.ctx.currentTime, 0.05);
   }
+  /** Softer music while somebody is talking. */
+  hush(on) { if (this.music) this.music.gain.setTargetAtTime(on ? 0.1 : 0.5, this.ctx.currentTime, 0.15); }
   setHidden(h) {
     this.hidden = h;
     if (this.ctx) h ? this.ctx.suspend() : this.ctx.resume();

@@ -109,6 +109,27 @@ await new Promise((q) => setTimeout(q, 500)); if (shots) { await p.evaluate(() =
 await p.tap('.info'); assert.deepEqual(await info(), [true, false, true, true], 'the button shows it again');
 assert.deepEqual([await p.evaluate(() => game.back()), ...await info()], [true, false, true, true, true], 'back closes the information first');
 assert.deepEqual([await p.evaluate(() => game.back()), ...await info()], [true, false, false, false, false], 'and then drives on');
+// Reading aloud: the card and its button both start it, a second tap ends it, and closing the card or driving on does too.
+await p.evaluate(() => { window.said = []; window.AndroidVoice = { say: (...a) => said.push(a), stop: () => said.push('stop') }; game.start(); for (let i = 0; i < 4000 && !game.sight; i++) game.step(1 / 30); game.visit(); });
+await new Promise((q) => setTimeout(q, 700)); await p.tap('.listen');
+assert.deepEqual(await p.evaluate(() => [said.length, said[0][0].startsWith(game.visiting.name), said[0][1], game.voice.talking]), [1, true, 'en', true], 'the button reads the information aloud');
+await p.evaluate(() => onAndroidVoice(said[0][2], true)); assert.equal(await p.evaluate(() => game.voice.talking), false);
+await p.tap('.postcard p'); assert.deepEqual(await p.evaluate(() => [said.length, game.voice.talking]), [2, true], 'so does tapping the card');
+await p.tap('.listen'); assert.deepEqual(await p.evaluate(() => [said[2], game.voice.talking]), ['stop', false], 'a second tap ends it');
+await p.tap('.listen'); await p.tap('.x'); assert.deepEqual(await p.evaluate(() => [said[4], game.voice.talking]), ['stop', false], 'closing the card ends it');
+await p.tap('.info'); await p.tap('.listen'); await p.evaluate(() => onAndroidVoice(said.at(-1)[2], false));
+assert.equal(await p.evaluate(() => document.querySelector('.listen').textContent), 'This phone has no English voice');
+// Starting at a fork: every road that leaves one can be chosen, and the bus takes it.
+await p.evaluate(() => game.title()); await new Promise((q) => setTimeout(q, 400));
+const branches = await p.evaluate(() => game.location.segments.flatMap((q) => (q.next.length > 1 ? q.next : [])));
+for (const road of branches) {
+  await p.tap('[data-do=forks]'); await new Promise((q) => setTimeout(q, 300)); if (shots) await p.screenshot({ path: `${shots}/forks.jpg`, type: 'jpeg' });
+  await p.evaluate((r) => document.querySelector(`[data-road=${r}]`).scrollIntoView(), road); await p.tap(`[data-road=${road}]`);
+  const r = await p.evaluate(() => { const a = [game.state, !!game.forkAhead()], from = game.travelled; for (let i = 0; i < 30 * 12; i++) game.step(1 / 30); return [...a, game.seg.id, from > 200, game.seen.length]; });
+  assert.deepEqual(r, ['ride', true, road, true, 0]);
+  await p.evaluate(() => game.title()); await new Promise((q) => setTimeout(q, 400));
+}
+await p.tap('[data-do=forks]'); assert.deepEqual(await p.evaluate(() => [game.back(), document.querySelector('.forks').hidden, game.state]), [true, true, 'title'], 'back closes the choice of roads');
 // The language buttons change every text, and the choice is kept.
 const said = () => p.evaluate(() => [document.documentElement.lang, document.querySelector('[data-do=stop]').textContent, game.location.name, game.location.segments[0].name, game.location.sights.find((q) => q.id === 'gateway').name]);
 await p.evaluate(() => game.title()); await new Promise((q) => setTimeout(q, 400));

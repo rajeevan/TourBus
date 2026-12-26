@@ -31,10 +31,20 @@ export class Terrain {
     this.#water();
   }
 
-  /** Gentle rolling height that roads follow exactly. Flattens out at the water. */
+  /** Rolling height that roads follow exactly: gentle waves plus the climbs of the map. Flattens out at the water. */
   base(x, z) {
-    const hills = 5 + 4.5 * Math.sin(x * 0.011 + 1) * Math.cos(z * 0.0085) + 2.6 * Math.sin(z * 0.02 + x * 0.006);
-    return hills * smooth(25, 170, this.loc.shore(x, -z)) + 0.4;
+    const waves = 5 + 4.5 * Math.sin(x * 0.011 + 1) * Math.cos(z * 0.0085) + 2.6 * Math.sin(z * 0.02 + x * 0.006);
+    const shore = this.loc.shore(x, -z);
+    return waves * smooth(25, 170, shore) + this.#climb(x, -z) * smooth(14, 130, shore) + 0.4;
+  }
+  /** Height of the hills the road crosses, from the map's `climbs`: [y, height] pairs joined by smooth slopes. */
+  #climb(x, y) {
+    const c = this.loc.climbs;
+    // Ridges run a little askew, so side roads do not mirror each other.
+    const at = y + 22 * Math.sin(x * 0.006);
+    const i = c.findIndex(([end]) => end > at);
+    if (i <= 0) return c.at(i)[1];
+    return lerp(c[i - 1][1], c[i][1], smooth(c[i - 1][0], c[i][0], at));
   }
   #shape(x, z, d) {
     const shore = this.loc.shore(x, -z);

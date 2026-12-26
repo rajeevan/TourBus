@@ -47,6 +47,9 @@ export const india = {
     return Math.max(rajasthan, 0.75 * smooth(150, 80, Math.hypot(x - 190, y - 1930)));
   },
 
+  // Ups and downs of the road: [y, height]. Sights are first seen from a hilltop, and forks lie low.
+  climbs: [[90, 0], [225, 10], [340, 1], [480, 1], [600, 17], [710, 1], [860, 1], [935, 9], [1020, 1], [1135, 17], [1230, 5], [1300, 5], [1410, 1], [1590, 15], [1700, 1], [1800, 15], [1910, 1], [2020, 12], [2140, 1], [2230, 2], [2350, 17], [2465, 2], [2540, 10], [2640, 1]],
+
   segments: [
     { id: 'delhi', name: 'Delhi', points: [[0, 0], [0, 120], [0, 250], [-14, 360], [0, 470]], next: ['rajasthan', 'ganges'] },
     { id: 'rajasthan', name: 'Rajasthan', points: [[0, 470], [-110, 610], [-230, 740], [-262, 900], [-150, 1080], [0, 1230]], next: ['agra'] },

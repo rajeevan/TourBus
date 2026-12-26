@@ -83,6 +83,7 @@ export function country(d) {
   ].map((q) => ({ ...q, at: [q.at[0] * f, q.at[1]], out: [q.out[0] * f, q.out[1]], face: [q.face[0] * f, q.face[1]] }));
   // Local position beside a landmark: `t` along the road, `n` away from it.
   const local = (q, t, n) => (q.out[1] ? [q.at[0] + t, q.at[1] + n] : [q.at[0] + q.out[0] * n, q.at[1] + t]);
+  const FAR = 190; // water further away than this no longer shapes the land
   const streams = [], lakes = [];
   for (const q of slots) {
     const { has } = q.p, r = q.s.r + (q.p.up ? q.p.up * 0.6 : 0);
@@ -91,12 +92,12 @@ export function country(d) {
       const bay = has.has('bay'), w = bay ? 22 : 11.5, c = -(r + 6 + w), tip = w + 1 - q.s.r;
       const path = new THREE.CatmullRomCurve3((bay ? [[c - 14, 640], [c - 8, 160], [c, 40], [c, tip]] : [[c - 6, 640], [c - 4, 150], [c, 40], [c, tip + 16], [c - 19, tip], [c - 40, tip + 18], [c - 48, 70], [c - 66, 170], [c - 70, 640]]).map(([t, n]) => new THREE.Vector3(...local(q, t, n), 0)), false, 'centripetal');
       const pts = path.getSpacedPoints(120).map((v) => [v.x, v.y]);
-      streams.push({ q, w, pts, c, box: [Math.min(...pts.map((v) => v[1])) - 90, Math.max(...pts.map((v) => v[1])) + 90] });
+      streams.push({ q, w, pts, c, box: [Math.min(...pts.map((v) => v[1])) - FAR, Math.max(...pts.map((v) => v[1])) + FAR] });
     } else if (has.has('river') || has.has('bay')) {
       const w = has.has('bay') ? 24 : 11.5, c = -(r + 6 + w), [lo, hi] = q.hold.map((h) => r + h), m = has.has('bay') ? 0 : 5;
       const path = new THREE.CatmullRomCurve3([[-lo - 110, 640], [-lo - 92, 160], [-lo - 26, c + 26], [-lo * 0.55, c - m * 0.3], [0, c + m * 0.4], [hi * 0.55, c - m * 0.3], [hi + 26, c + 26], [hi + 92, 160], [hi + 110, 640]].map(([t, n]) => new THREE.Vector3(...local(q, t, n), 0)), false, 'centripetal');
       const pts = path.getSpacedPoints(110).map((v) => [v.x, v.y]);
-      streams.push({ q, w, pts, c, box: [Math.min(...pts.map((v) => v[1])) - 90, Math.max(...pts.map((v) => v[1])) + 90] });
+      streams.push({ q, w, pts, c, box: [Math.min(...pts.map((v) => v[1])) - FAR, Math.max(...pts.map((v) => v[1])) + FAR] });
     } else if (has.has('lake')) lakes.push(q.p.ahead ? { q, c: -(r + 25), a: r * 0.7 + 12, b: 18, n0: 6 } : { q, c: -(r + 27), a: r * 0.9 + 16, b: 20 });
   }
 
@@ -124,6 +125,10 @@ export function country(d) {
     for (const q of slots) v *= smooth(q.s.r * 1.2, q.s.r * 1.2 + 70, Math.hypot(x - q.at[0], y - q.at[1]));
     return hills * Math.min(1, v) * smooth(20, 90, shore(x, y));
   };
+
+  // Ups and downs of the road. Each sight comes into view from a hilltop and the bus rolls down towards it. Forks lie low.
+  const steep = d.peaks ? 1.15 : d.hills ? 1.05 : 0.92, top = (h) => (h + wob(4)) * steep;
+  const climbs = [[70, 0], [165, top(11)], [262, 1], [374, 1], [476, top(15)], [600, 1], [700, 2], [805, top(16)], [915, 0], [1035, top(13)], [1150, 1], [1235, 2], [1335, top(16)], [1435, 1], [1495, top(9)], [1580, 1]];
 
   const landmarks = slots.map((q) => {
     const island = q.s.at === 'water';
@@ -180,7 +185,7 @@ export function country(d) {
     id: d.id, name: d.name, continent: d.continent ?? 'Europe', cover: (d.sights.find((q) => q.cover) ?? E).id, tagline: d.tagline, music: d.music ?? 'west',
     seed: Math.floor(rng() * 1e6), bounds: [-600, -330, 600, 2160],
     sky: SKIES[d.sky ?? 'day'], sun: { color: '#fff3da', from: [-0.62, 0.72, 0.5] },
-    ground: { water: '#3aa3cc', ...land }, shore, relief, groves,
+    ground: { water: '#3aa3cc', ...land }, shore, relief, climbs, groves,
     green: (x, y) => smooth(60, 14, shore(x, y)) * 0.8,
     segments: [
       { id: 'start', name: d.name, points: X([[0, 0], [0, 120], [-18, 250], [0, 380]]), next: order },

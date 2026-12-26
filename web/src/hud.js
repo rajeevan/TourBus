@@ -17,6 +17,8 @@ const icon = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" str
 const ICONS = {
   pause: icon('<path d="M8 5v14M16 5v14"/>'),
   sound: icon('<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM16 9a4.500 4.500 0 0 1 0 6M18.500 6a8.500 8.500 0 0 1 0 12"/>'),
+  fork: icon('<path d="M12 21v-7M12 14C12 9 6 10 5 4M12 14c0-5 6-4 7-10M2.500 6.500L5 3.500l3 2.500M16 6l3-2.500 2.500 3"/>'),
+  still: icon('<path d="M7 7h10v10H7z"/>'),
   close: icon('<path d="M6 6l12 12M18 6L6 18"/>'),
   info: icon('<path d="M12 11v7M12 6v.01"/>'),
   muted: icon('<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM16.500 9.500l5 5M21.500 9.500l-5 5"/>'),
@@ -35,6 +37,7 @@ export class Hud {
           <button class="passport-btn" data-do="passport"></button>
           <button class="place" data-do="atlas"></button>
           <button class="main go" data-do="start"></button>
+          <button class="branch" data-do="forks">${ICONS.fork}<span data-t="fromFork"></span></button>
           <div class="languages" role="group" data-label="chooseLanguage">${languages.map((l) => `<button data-do="speak" data-lang="${l}" lang="${l}">${ui[l].language}</button>`).join('')}</div>
         </div>
       </section>
@@ -43,7 +46,7 @@ export class Hud {
           <div class="track" aria-hidden="true"><i></i></div></div>
         <button class="round pause" data-do="pause" data-label="pause">${ICONS.pause}</button>
         <div class="fork"><button data-do="left"></button><button data-do="right"></button></div>
-        <article class="postcard"><span class="pic"></span><div><span class="tag"></span><h2></h2><p></p></div><button class="x" data-do="hide" data-label="closeInfo">${ICONS.close}</button></article>
+        <article class="postcard" data-do="listen"><span class="pic"></span><div><span class="tag"></span><h2></h2><p></p><button class="listen" data-do="listen"></button></div><button class="x" data-do="hide" data-label="closeInfo">${ICONS.close}</button></article>
         <div class="road"></div>
         <div class="hint"></div>
         <div class="hint tap" data-t="tap"></div>
@@ -58,12 +61,14 @@ export class Hud {
       </section>
       <section class="screen sheet" data-screen="finish"><div class="card end"></div></section>
       <section class="passport stamps" hidden><div class="card"><h2 data-t="travelPassport"></h2><p></p><ul></ul><button class="main" data-do="close" data-t="close"></button></div></section>
+      <section class="passport forks" hidden><div class="card"><h2 data-t="whichRoad"></h2><p data-t="forkInfo"></p><div class="roads"></div><button class="quiet" data-do="unfork" data-t="close"></button></div></section>
       <section class="atlas" hidden></section>
       <div class="confetti" aria-hidden="true"></div>`;
     this.$ = (q) => root.querySelector(q);
     const acts = {
       start: () => game.start(), pause: () => game.pause(), resume: () => game.resume(), title: () => game.title(),
       stop: () => game.toggleStop(), mute: () => game.toggleMute(), left: () => game.steerTo(-1), right: () => game.steerTo(1),
+      listen: () => game.listen(), forks: () => this.openForks(), unfork: () => this.closeForks(), from: (b) => { this.closeForks(); game.start(b.dataset.road); },
       hide: () => this.closeCard(), info: () => game.showInfo(), speak: (b) => this.#speak(b.dataset.lang),
       region: (b) => this.atlas.region(+b.dataset.region), nearer: () => this.atlas.zoom(1.8, undefined, undefined, true), wider: () => this.atlas.zoom(1 / 1.8, undefined, undefined, true), surprise: () => this.atlas.surprise(), atlas: () => this.openAtlas(), shut: () => this.closeAtlas(), passport: () => this.openPassport(), close: () => this.closePassport(),
     };
@@ -138,14 +143,22 @@ export class Hud {
     c.querySelector('.pic').innerHTML = photo(this.loc, sight.id);
     c.querySelector('.tag').textContent = isNew ? t('newStamp') : '';
     c.querySelector('h2').textContent = sight.name; c.querySelector('p').textContent = sight.fact;
+    this.setTalking(false, true);
     c.classList.add('on'); this.$('.info').classList.remove('on');
     this.sightNear(false);
   }
   /** Takes the information away. While the bus is still parked at the sight, a button can bring it back. */
   closeCard() {
+    this.game.voice.stop();
     const c = this.$('.postcard'), open = c.classList.contains('on');
     c.classList.remove('on'); this.$('.info').classList.toggle('on', !!this.game.visiting);
     return open;
+  }
+  /** The button that reads the information aloud. When the phone has no voice for this language, it says so. */
+  setTalking(on, ok) {
+    const b = this.$('.listen');
+    b.innerHTML = `${on ? ICONS.still : ICONS.sound}<span>${t(!ok ? 'noVoice' : on ? 'quiet' : 'listen')}</span>`;
+    b.classList.toggle('on', on); b.classList.toggle('mute', !ok);
   }
   /** The first few times, say what the glow is for. */
   sightNear(tell) {
@@ -164,6 +177,7 @@ export class Hud {
       <div class="result">${this.map(driven)}<div><div class="hearts">${HEART}<b>${hearts}</b></div>${record ? `<p class="tag">${t('best')}</p>` : ''}<p>${t(seen.length === 1 ? 'visited1' : 'visited', { n: seen.length })}</p><p>${esc(t('byWay', { roads: names.join(` ${t('and')} `) }))}</p></div></div>
       <p class="next">${esc(missed ? t(missed === 1 ? 'waiting1' : 'waiting', { n: missed }) : t('full', { place: this.loc.name }))}</p>
       <button class="main" data-do="atlas">${t('whereNext')}</button>
+      <button class="branch" data-do="forks">${ICONS.fork}<span>${t('otherRoad')}</span></button>
       <button class="quiet" data-do="start">${t('again')}</button>
       <button class="quiet" data-do="passport">${t('seePassport')}</button>
       <button class="quiet" data-do="title">${t('toStart')}</button>`;
@@ -185,6 +199,17 @@ export class Hud {
       : `<li class="empty"><div>?</div><span>${t('notYet')}</span></li>`).join('');
     p.hidden = false;
   }
+  /** Every road that leaves a fork, to start the ride there. */
+  openForks() {
+    const driven = new Set(this.save.routes.filter((r) => r.startsWith(`${this.loc.id}:`)).flatMap((r) => r.split(':')[1].split('>')));
+    const forks = this.loc.segments.filter((s) => s.next.length > 1), byId = new Map(this.loc.segments.map((s) => [s.id, s]));
+    this.$('.roads').innerHTML = forks.map((f, i) => `${forks.length > 1 ? `<h3>${esc(t('forkNumber', { n: i + 1 }))}</h3>` : ''}<div>${f.next.map((id) => {
+      const sights = this.loc.sights.filter((s) => s.on === id), found = sights.length > 0 && sights.every((s) => this.save.stamps.includes(s.id));
+      return `<button data-do="from" data-road="${id}">${sights.length ? photo(this.loc, sights[0].id) : ''}<span>${esc(byId.get(id).name)}</span><small class="${driven.has(id) ? '' : 'new'}">${t(!driven.has(id) ? 'newRoad' : found ? 'roadFull' : 'roadDriven')}</small></button>`;
+    }).join('')}</div>`).join('');
+    this.$('.forks').hidden = false;
+  }
+  closeForks() { const p = this.$('.forks'); if (p.hidden) return false; p.hidden = true; return true; }
   openAtlas() { document.body.classList.add('mapping'); this.atlas.show(this.loc.id); }
   closeAtlas() { if (!this.atlas.open) return false; document.body.classList.remove('mapping'); this.atlas.hide(); return true; }
   closePassport() { const p = this.$('.stamps'); if (p.hidden) return false; p.hidden = true; return true; }

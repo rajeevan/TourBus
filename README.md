@@ -18,9 +18,9 @@ cd ../android && ./gradlew assembleRelease  # app/build/outputs/apk/release/app-
 
 ## Releases
 
-Create a release on GitHub with a new version as its tag, such as `v1.8`. Nothing is built on an ordinary push. Two things then happen:
+Create a release on GitHub with a new version as its tag, such as `v1.9`. Nothing is built on an ordinary push. Two things then happen:
 
-- `.github/workflows/release.yml` builds the Android app and adds `TourBus-1.8.apk` to the release.
+- `.github/workflows/release.yml` builds the Android app and adds `TourBus-1.9.apk` to the release.
 - `.github/workflows/pages.yml` puts the browser version of that release on GitHub Pages. It is skipped for a pre-release. You can also start it by hand under Actions.
 
 This needs two settings, once:
@@ -39,6 +39,8 @@ The game speaks English, Dutch and German. It starts in the language of the phon
 
 ## World map
 
+`web/src/voice.js` reads the information aloud. In the app it uses the voices of the phone through `Voice.java`, because a web view cannot speak. In a browser it uses the voices of the browser.
+
 `web/src/atlas.js` draws the flat world map with a flag for every destination and drives the bus to the flag you tap. Flags and positions are listed in `web/src/places.js`. Run `node tools/worldmap.mjs` after changing that list. It redraws the borders (`worldmap.json`) and the flags (`flags.webp`).
 
 ## Sights
@@ -51,7 +53,7 @@ The quick way is a `country({...})`, as in `web/src/countries/one.js`: a name, a
 
 Put each sight in its real surroundings with `by: 'river town'`. The words are explained in `countries/settings.js`. Use `at: 'water'` for sights in the sea.
 
-For a longer map with its own roads, copy `web/src/locations/egypt.js`. Its comments explain the basics. Landmarks for those live in `web/src/landmarks*.js`.
+For a longer map with its own roads, copy `web/src/locations/egypt.js`. Its comments explain the basics, and `climbs` sets the ups and downs of the road. Landmarks for those live in `web/src/landmarks*.js`.
 
 Either way, give every sight an `id` that no other map uses, list the map in `web/src/locations/index.js` and `web/src/places.js`, run `node tools/worldmap.mjs`, add its texts to `web/src/lang/`, then build, run `npm run postcards -- your-map`, and build again. New trees and roadside things go in `web/src/props.js`, and music themes in `web/src/audio.js`.
 
