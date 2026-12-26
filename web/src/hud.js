@@ -65,7 +65,7 @@ export class Hud {
       start: () => game.start(), pause: () => game.pause(), resume: () => game.resume(), title: () => game.title(),
       stop: () => game.toggleStop(), mute: () => game.toggleMute(), left: () => game.steerTo(-1), right: () => game.steerTo(1),
       hide: () => this.closeCard(), info: () => game.showInfo(), speak: (b) => this.#speak(b.dataset.lang),
-      region: (b) => this.atlas.region(+b.dataset.region), nearer: () => this.atlas.zoom(1.8, undefined, undefined, true), wider: () => this.atlas.zoom(1 / 1.8, undefined, undefined, true), atlas: () => this.openAtlas(), shut: () => this.closeAtlas(), passport: () => this.openPassport(), close: () => this.closePassport(),
+      region: (b) => this.atlas.region(+b.dataset.region), nearer: () => this.atlas.zoom(1.8, undefined, undefined, true), wider: () => this.atlas.zoom(1 / 1.8, undefined, undefined, true), surprise: () => this.atlas.surprise(), atlas: () => this.openAtlas(), shut: () => this.closeAtlas(), passport: () => this.openPassport(), close: () => this.closePassport(),
     };
     const press = (e) => { const b = e.target.closest('[data-do]'); if (b) { game.sound.start(); game.sound.tap(); acts[b.dataset.do](b); b.blur(); } };
     // Chrome drops the click of a tap that quickly follows a steering swipe, so touches act on release.
@@ -75,7 +75,7 @@ export class Hud {
     const sights = new Map(locations.map((l) => [l.id, l.sights.map((q) => q.id)]));
     this.atlas = new Atlas(this.$('.atlas'), {
       locations, sound: game.sound, arrive: (id) => this.#travel(id),
-      progress: (id) => [sights.get(id).filter((q) => save.stamps.includes(q)).length, sights.get(id).length],
+      progress: (id) => { const all = sights.get(id), got = all.filter((q) => save.stamps.includes(q)).length; return { visited: got > 0 || id in save.best, full: got === all.length }; },
     });
     this.relabel();
   }

@@ -68,7 +68,12 @@ const pick = async (id) => {
 await p.tap('[data-do=atlas]'); await frames(60);
 assert.deepEqual(await p.evaluate(() => { const a = game.hud.atlas; return a.flags.filter((f) => { a.glide = null; Object.assign(a.view, { x: f.X, y: f.Y, z: 46 }); for (let k = 0; k < 24; k++) a.frame(1 / 30); return a.pick(a.toX(f.X), a.toY(f.Y) - 18) !== f; }).map((f) => f.id); }), [], 'every flag can be tapped');
 assert.equal(await p.evaluate(() => game.hud.atlas.flags.length), await p.evaluate(() => game.hud.locations.length), 'every map has a flag');
+assert.deepEqual(await p.evaluate(() => { const a = game.hud.atlas, go = () => { Object.assign(a.view, a.glide); a.glide = null; a.frame(1); a.frame(1); }; return a.flags.filter((f) => { a.region(0); go(); for (let n = 0; f.under && n < 4; n++) { const l = a.lenses.find((q) => q.flags.includes(f)); a.tap(l.x, l.y); go(); } return f.under || a.trip; }).map((f) => f.id); }), [], 'magnifying glasses lead to every flag');
 assert.deepEqual(await p.evaluate(() => [game.back(), game.hud.atlas.open]), [true, false], 'back closes the world map');
+await p.tap('[data-do=atlas]'); await frames(60); await p.tap('[data-do=surprise]');
+assert.ok(await p.evaluate(() => game.hud.atlas.trip && game.hud.atlas.trip.to.id !== game.location.id), 'the surprise button picks another country');
+for (let i = 0; i < 40 && (await frames(15))[0]; i++) await new Promise((q) => setTimeout(q, 150));
+await p.waitForSelector('body.ready:not(.mapping)', { timeout: 60000 }); await new Promise((q) => setTimeout(q, 600));
 await pick('egypt');
 assert.equal(await p.evaluate(() => game.location.id), 'egypt', 'picker changes the map');
 await pick('india');

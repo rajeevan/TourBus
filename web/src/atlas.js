@@ -13,6 +13,7 @@ const MOST = 46; // closest zoom, in pixels per degree
 const REGIONS = [['world', WEST, 78, EAST, -56], ['europe', -11, 62, 42, 36], ['asia', 34, 52, 146, -8], ['africa', -16, 36, 52, -34], ['americas', -126, 56, -36, -46], ['oceania', 110, -4, 180, -47]];
 const LAND = ['#8fd07a', '#ffd97f', '#f9b98a', '#a7dba0', '#f7a9a0', '#c9b6ee', '#ffe79c', '#9fd8c8'];
 const FW = 46, FH = 34.5, COLS = 10;
+const LENS = 23; // size of a magnifying glass
 
 const decode = () => {
   const [sx, sy, tx, ty] = map.t;
@@ -47,6 +48,7 @@ export class Atlas {
     this.arrive = arrive; this.sound = sound; this.progress = progress;
     root.innerHTML = `<canvas></canvas><h2></h2><button class="round shut" data-do="shut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       <div class="zoom"><button class="round" data-do="nearer">+</button><button class="round" data-do="wider">−</button></div>
+      <button class="surprise" data-do="surprise"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="#f2385a"/><g fill="#fff"><circle cx="8" cy="8" r="1.9"/><circle cx="16" cy="8" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="8" cy="16" r="1.9"/><circle cx="16" cy="16" r="1.9"/></g></svg><span></span></button>
       <nav>${REGIONS.map((_, i) => `<button data-do="region" data-region="${i}"></button>`).join('')}</nav>`;
     this.root = root; this.canvas = root.querySelector('canvas'); this.x = this.canvas.getContext('2d');
     this.countries = decode();
@@ -56,17 +58,17 @@ export class Atlas {
       const [, lon, lat] = places[l.id], n = order.indexOf(l.id);
       return { id: l.id, place: l, X: lon, Y: up(lat), n, size: sizes.get(l.id) ?? 0, grow: 0, pop: 0 };
     }).sort((a, b) => b.size - a.size);
-    this.view = { x: 10, y: up(40), z: 5 }; this.t = 0; this.open = false;
+    this.lenses = []; this.view = { x: 10, y: up(40), z: 5 }; this.t = 0; this.open = false;
     this.#touch(); this.relabel();
   }
   relabel() {
     const $ = (q) => this.root.querySelector(q);
-    $('h2').textContent = t('whereTo');
+    $('h2').textContent = t('whereTo'); $('.surprise span').textContent = t('surprise');
     for (const [q, key] of [['canvas', 'worldMap'], ['.shut', 'closeMap'], ['[data-do=nearer]', 'zoomIn'], ['[data-do=wider]', 'zoomOut']]) $(q).setAttribute('aria-label', t(key));
     this.root.querySelectorAll('nav button').forEach((b, i) => { b.textContent = t(REGIONS[i][0]); });
   }
   show(id) {
-    this.open = true; this.trip = null; this.goal = null; this.glide = null; this.home = this.flags.find((f) => f.id === id) ?? this.flags[0];
+    this.open = true; this.lenses = []; this.trip = null; this.goal = null; this.glide = null; this.home = this.flags.find((f) => f.id === id) ?? this.flags[0];
     this.root.hidden = false; this.root.classList.remove('driving'); this.resize();
     const z = clamp((this.h - 60) / (SOUTH - NORTH), this.least, 9);
     Object.assign(this.view, { x: this.home.X, y: this.home.Y, z: z * 0.8 });
@@ -114,8 +116,22 @@ export class Atlas {
   }
   tap(px, py) {
     if (this.trip) { this.trip.t = Math.max(this.trip.t, this.trip.time - 0.35); return; }
+    const lens = this.lenses.find((q) => Math.hypot(px - q.x, py - q.y) < LENS + 6);
+    if (lens) { this.sound.tap?.(); this.#closer(lens.flags); return; }
     const f = this.pick(px, py);
     if (f) this.go(f);
+  }
+  /** Zooms in until these flags have room. */
+  #closer(list) {
+    const X = list.map((f) => f.X), Y = list.map((f) => f.Y), x0 = Math.min(...X), x1 = Math.max(...X), y0 = Math.min(...Y), y1 = Math.max(...Y);
+    const z = Math.min((this.w - 90) / Math.max(0.1, x1 - x0), (this.h - 330) / Math.max(0.1, y1 - y0));
+    this.glide = { x: (x0 + x1) / 2, y: (y0 + y1) / 2, z: clamp(Math.max(z, this.view.z * 1.8), this.least, MOST) }; this.fling = null;
+  }
+  /** Drives to a country picked by chance, first of all one that was not visited yet. */
+  surprise() {
+    if (this.trip) return;
+    const others = this.flags.filter((f) => f !== this.home), fresh = others.filter((f) => !this.progress(f.id).visited), from = fresh.length ? fresh : others;
+    this.go(from[Math.floor(Math.random() * from.length)]);
   }
   go(f) {
     if (typeof f === 'string') f = this.flags.find((q) => q.id === f);
@@ -198,6 +214,7 @@ export class Atlas {
       line(0, 1, [], 'rgba(255,255,255,.4)', 9); line(0, T.k ?? 0, [], '#fff', 9); line(0, T.k ?? 0, [1, 11], '#f0602a', 5);
     }
     this.#flags(dt);
+    this.#drawLenses();
     this.#docked();
     this.#bus();
   }
@@ -237,19 +254,17 @@ export class Atlas {
   }
   #flags(dt) {
     const c = this.x, z = this.view.z, taken = [], names = z > 6.5, target = this.trip?.to;
-    const items = this.flags.map((f) => ({ f, x: this.toX(f.X), y: this.toY(f.Y) })).filter((q) => q.x > -60 && q.x < this.w + 60 && q.y > -30 && q.y < this.h + 80);
-    const first = (f) => (f === target ? 2 : f === this.home ? 1 : 0);
-    items.sort((a, b) => first(b.f) - first(a.f));
+    const first = (f) => (f === target ? 2 : f === this.home ? 1 : 0), box = (q) => { const half = names ? Math.max(FW / 2, q.f.place.name.length * 3.2) + 1 : FW / 2 + 2; return [q.x - half, q.y - FH - 13, q.x + half, q.y + (names ? 13 : 0)]; };
+    const cross = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    const all = this.flags.map((f) => ({ f, x: this.toX(f.X), y: this.toY(f.Y) })).sort((a, b) => first(b.f) - first(a.f));
     // A flag shows in full when there is room for it. Otherwise it is a dot until you come closer.
-    for (const q of items) {
-      const half = names ? Math.max(FW / 2, q.f.place.name.length * 3.2) + 1 : FW / 2 + 2, b = [q.x - half, q.y - FH - 13, q.x + half, q.y + (names ? 13 : 0)];
-      q.full = q.f === target || !taken.some((t) => t[0] < b[2] && t[2] > b[0] && t[1] < b[3] && t[3] > b[1]);
-      if (q.full) taken.push(b);
-      q.f.grow = damp(q.f.grow, q.full ? 1 : 0, 14, dt || 1); q.f.pop = damp(q.f.pop, 0, 3, dt);
-    }
+    for (const q of all) { const b = box(q); q.full = q.f === target || !taken.some((t) => cross(t, b)); if (q.full) taken.push(b); }
+    this.#lenses(all, box, cross, dt);
+    for (const q of all) { q.f.grow = damp(q.f.grow, q.full ? 1 : 0, 14, dt || 1); q.f.pop = damp(q.f.pop, 0, 3, dt); }
+    const items = all.filter((q) => q.x > -60 && q.x < this.w + 60 && q.y > -30 && q.y < this.h + 80);
     items.sort((a, b) => a.y - b.y);
     for (const { f, x, y } of items) {
-      if (f.grow < 0.5) { c.beginPath(); c.arc(x, y, 5.5, 0, 7); c.fillStyle = '#fff'; c.fill(); c.beginPath(); c.arc(x, y, 3.4, 0, 7); c.fillStyle = '#f2385a'; c.fill(); }
+      if (f.grow < 0.5 && !f.under) { c.beginPath(); c.arc(x, y, 5.5, 0, 7); c.fillStyle = '#fff'; c.fill(); c.beginPath(); c.arc(x, y, 3.4, 0, 7); c.fillStyle = this.progress(f.id).visited ? '#3aa655' : '#f2385a'; c.fill(); }
     }
     for (const { f, x, y } of items) if (f.grow > 0.05) {
       const s = f.grow * (1 + f.pop * 0.5 * Math.abs(Math.sin(f.pop * 9)));
@@ -261,12 +276,53 @@ export class Atlas {
       c.save(); c.beginPath(); c.roundRect(-FW / 2, t, FW, FH, 5); c.clip();
       if (this.sheet.complete) c.drawImage(this.sheet, (f.n % COLS) * 96, Math.floor(f.n / COLS) * 72, 96, 72, -FW / 2, t, FW, FH);
       c.restore();
-      const [got, all] = this.progress(f.id);
-      if (got) {
-        c.beginPath(); c.arc(FW / 2, t, 9, 0, 7); c.fillStyle = got === all ? '#ffc52e' : '#1f93b2'; c.fill(); c.lineWidth = 2; c.strokeStyle = '#fff'; c.stroke();
-        c.fillStyle = '#fff'; c.font = '11px "Lilita One"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(got === all ? '★' : got, FW / 2, t + 0.5);
+      // A tick for a country you have been to, on gold once every sight there is found.
+      const been = this.progress(f.id);
+      if (been.visited) {
+        c.beginPath(); c.arc(FW / 2, t, 9, 0, 7); c.fillStyle = been.full ? '#f5a800' : '#3aa655'; c.fill(); c.lineWidth = 2; c.strokeStyle = '#fff'; c.stroke();
+        c.beginPath(); c.moveTo(FW / 2 - 4, t + 0.4); c.lineTo(FW / 2 - 1.1, t + 3.3); c.lineTo(FW / 2 + 4.2, t - 3); c.lineWidth = 2.6; c.lineCap = c.lineJoin = 'round'; c.stroke();
       }
       if (names && f.grow > 0.6) { c.font = '14px "Lilita One"'; c.textAlign = 'center'; c.textBaseline = 'top'; c.lineWidth = 4; c.strokeStyle = 'rgba(255,250,235,.95)'; c.strokeText(f.place.name, 0, 4); c.fillStyle = '#5a3418'; c.fillText(f.place.name, 0, 4); }
+      c.restore();
+    }
+  }
+  /** Where many flags have no room, one magnifying glass stands in for them. Tapping it zooms in. */
+  #lenses(all, box, cross, dt) {
+    for (const f of this.flags) f.under = false;
+    const old = this.lenses; this.lenses = [];
+    if (this.trip || this.view.z > MOST * 0.6) return;
+    let rest = all.filter((q) => !q.full); const REACH = 46, near = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+    for (;;) {
+      let group = []; for (const q of rest) { const g = rest.filter((o) => near(q, o) < REACH); if (g.length > group.length) group = g; }
+      if (group.length < 3) break;
+      rest = rest.filter((q) => !group.includes(q));
+      const mid = { x: group.reduce((a, q) => a + q.x, 0) / group.length, y: group.reduce((a, q) => a + q.y, 0) / group.length }, twin = this.lenses.find((l) => near(l, mid) < LENS * 2 + 8);
+      if (twin) twin.group.push(...group); else this.lenses.push({ ...mid, group });
+    }
+    const home = all.find((q) => q.f === this.home), b = home && box(home), keep = b && [Math.min(b[0], home.x - 32), b[1], Math.max(b[2], home.x + 32), home.y + 62];
+    for (const l of this.lenses) {
+      const around = (x, y) => [x - LENS - 2, y - LENS - 2, x + LENS + 2, y + LENS + 2];
+      // Step aside for the bus and its flag. Other flags make room and go under the glass.
+      if (keep && cross(keep, around(l.x, l.y))) {
+        const spots = [[keep[0] - LENS - 4, l.y], [keep[2] + LENS + 4, l.y], [l.x, keep[1] - LENS - 4], [l.x, keep[3] + LENS + 4]].filter(([x, y]) => !this.lenses.some((o) => o !== l && near(o, { x, y }) < LENS * 2 + 4));
+        [l.x, l.y] = spots.sort((p, q) => near(l, { x: p[0], y: p[1] }) - near(l, { x: q[0], y: q[1] }))[0] ?? [l.x, l.y];
+      }
+      for (const q of all) if (q.full && q.f !== this.home && cross(box(q), around(l.x, l.y))) { q.full = false; l.group.push(q); }
+      l.flags = l.group.map((q) => q.f); for (const f of l.flags) f.under = true;
+      const was = old.find((o) => o.flags?.some((f) => l.flags.includes(f))); l.grow = damp(was?.grow ?? 0, 1, 12, dt || 1);
+    }
+  }
+  #drawLenses() {
+    const c = this.x;
+    for (const l of this.lenses) {
+      if (l.x < -40 || l.x > this.w + 40 || l.y < -40 || l.y > this.h + 40) continue;
+      c.save(); c.translate(l.x, l.y); c.scale(l.grow, l.grow); c.lineCap = 'round';
+      c.shadowColor = 'rgba(60,30,10,.35)'; c.shadowBlur = 5 * this.r; c.shadowOffsetY = 2 * this.r;
+      c.strokeStyle = '#8a4a22'; c.lineWidth = 8; c.beginPath(); c.moveTo(12, 12); c.lineTo(22, 22); c.stroke();
+      c.fillStyle = '#fff'; c.beginPath(); c.arc(-2, -2, 19, 0, 7); c.fill(); c.shadowColor = 'transparent';
+      c.fillStyle = '#d3f0fb'; c.beginPath(); c.arc(-2, -2, 16.5, 0, 7); c.fill(); c.strokeStyle = '#f0602a'; c.lineWidth = 4; c.beginPath(); c.arc(-2, -2, 18, 0, 7); c.stroke();
+      c.strokeStyle = 'rgba(255,255,255,.95)'; c.lineWidth = 2.6; c.beginPath(); c.arc(-2, -2, 12.6, 3.5, 4.5); c.stroke();
+      c.fillStyle = '#5a3418'; c.font = '17px "Lilita One"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(l.flags.length, -2, -1);
       c.restore();
     }
   }
