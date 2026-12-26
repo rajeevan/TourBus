@@ -8,6 +8,7 @@ import { Highlight } from './highlight.js';
 import { Sound } from './audio.js';
 import { Hud } from './hud.js';
 import { Voice } from './voice.js';
+import { catchBack, keepOffline } from './install.js';
 import { language, phoneLanguage, setLanguage, t } from './i18n.js';
 import { clamp, damp, lerp, smooth } from './util.js';
 
@@ -111,9 +112,9 @@ class Game {
     }
   }
   toggleMute() { save.muted = !save.muted; store.write(save); this.sound.start(); this.sound.setMuted(save.muted); this.hud.setMuted(save.muted); }
-  /** Android back button. Returns false when the app may close. */
+  /** The back button of the phone. Returns false when the app may close. */
   back() {
-    if (this.hud.closePassport() || this.hud.closeForks() || this.hud.closeAtlas()) return true;
+    if (this.hud.closeHowTo() || this.hud.closePassport() || this.hud.closeForks() || this.hud.closeAtlas()) return true;
     if (this.visiting) { if (!this.hud.closeCard()) this.toggleStop(); return true; }
     if (this.state === 'ride') { this.pause(); return true; }
     if (this.state === 'paused' || this.state === 'finish') { this.title(); return true; }
@@ -170,6 +171,8 @@ class Game {
     });
     addEventListener('keyup', (e) => this.keys.delete(e.key));
     document.addEventListener('visibilitychange', () => { this.sound.setHidden(document.hidden); if (document.hidden) this.pause(); });
+    // Keep the screen on during a ride. The browser lets go of it whenever the page is hidden.
+    setInterval(() => { if (this.state === 'ride' && !document.hidden && (!this.awake || this.awake.released)) navigator.wakeLock?.request('screen').then((w) => { this.awake = w; }, () => {}); else if (this.state !== 'ride' && this.awake && !this.awake.released) this.awake.release(); }, 2000);
   }
 
   #drive(dt) {
@@ -330,8 +333,7 @@ document.fonts.load('40px "Lilita One"').catch(() => {}).then(() => {
   requestAnimationFrame(() => setTimeout(() => {
     try {
       const game = (window.game = new Game());
-      window.onAndroidBack = () => game.back();
-      window.onAndroidHidden = (h) => { game.sound.setHidden(h); if (h) game.pause(); };
+      catchBack(() => game.back()); keepOffline();
       if (!location.hash.includes('manual')) game.run();
       document.body.classList.add('ready');
     } catch (e) {

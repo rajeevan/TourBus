@@ -1,6 +1,4 @@
-# The signing key stays out of the repository. See "Releases" in README.md.
+.DS_Store
+# Signing keys of the Android app that was here until version 1.9. Never add them, the repository is public.
 *.keystore
 *.jks
-# Written by web/build.mjs
-android/app/src/main/assets/index.html
-.DS_Store

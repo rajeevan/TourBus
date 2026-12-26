@@ -1,32 +1,49 @@
 # Tour Bus
 
-A relaxed sightseeing ride for Android. Steer an orange bus, collect hearts, pick a road at each fork and find all the sights.
+**Play it now: https://code.rajeevan.dev/TourBus/**
 
-- `web/` is the game itself (JavaScript with three.js).
-- `android/` is the Android app that shows it. The game is bundled inside and needs no internet.
+A relaxed sightseeing ride in the browser, for phones, tablets and computers. Steer an orange bus, collect hearts, pick a road at each fork and find all the sights. There is no timer and nothing to lose.
+
+- 122 countries with 624 sights, picked on a world map or by the "Surprise me" button
+- Tap a glowing sight to stop, look around, and read about it or have it read aloud
+- Stamps in a passport for every sight you visit
+- Start at the beginning or at any fork
+- English, Dutch and German
+- Free, without ads or accounts. Progress stays on your own device
+
+## Install it
+
+The game is a web app (PWA), so it can live on the home screen and open full screen, also without internet.
+
+- **Android, Windows, Mac, Linux (Chrome or Edge):** open the link and press **Install** on the start screen, or choose Install in the browser menu.
+- **iPhone and iPad (Safari):** open the link, tap Share, then **Add to Home Screen**.
+
+An installed game updates by itself when there is internet. Versions up to 1.9 also came as an Android app. That app is no longer made, and its stamps do not move to the browser version.
 
 ## Build
 
-You need Node 20+, JDK 17+ and the Android SDK (Android Studio brings both of the last two).
+The game is JavaScript with three.js, in `web/`. You need Node 20 or newer.
 
 ```
-cd web && npm install && npm run build      # writes the game into the Android app
-cd ../android && ./gradlew assembleRelease  # app/build/outputs/apk/release/app-release.apk
+cd web
+npm install
+npm run build     # writes the game to web/dist
+npx serve dist    # play it on your own computer
 ```
 
-`npm test` drives every route on every map in Chrome (`npm test -- india,france` checks some maps, `web/tools/ride-all.sh id id ...` runs them side by side). `npm run postcards -- france` retakes the passport photos of a map. `node tools/tour.mjs out-dir france` makes a contact sheet of a map, `node tools/map-shots.mjs out-dir egypt france` photographs the world map and a trip, and `node tools/check-models.mjs` looks for broken landmarks. `./release.sh 1.6 out-dir` builds everything with that version. All expect Chrome at `/usr/bin/google-chrome`.
+`dist/index.html` holds the whole game. The files next to it make it installable: the manifest, the icons and `sw.js`, which keeps the game on the device. They come from `web/src/app/`. After changing `icon.svg` there, run `node tools/icons.mjs`.
+
+## Test
+
+`npm test` drives every route on every map in Chrome (`npm test -- india,france` checks some maps, `web/tools/ride-all.sh id id ...` runs them side by side). `npm run postcards -- france` retakes the passport photos of a map. `node tools/tour.mjs out-dir france` makes a contact sheet of a map, `node tools/map-shots.mjs out-dir egypt france` photographs the world map and a trip, and `node tools/check-models.mjs` looks for broken landmarks. `npm run test:offline` checks installing, playing without internet, updating and the back button. All expect Chrome at `/usr/bin/google-chrome`.
 
 ## Releases
 
-Create a release on GitHub with a new version as its tag, such as `v1.9`. Nothing is built on an ordinary push. Two things then happen:
+Create a release on GitHub with a new version as its tag, such as `v2.0`. That puts this version online. An ordinary push does not, and neither does a pre-release.
 
-- `.github/workflows/release.yml` builds the Android app and adds `TourBus-1.9.apk` to the release.
-- `.github/workflows/pages.yml` puts the browser version of that release on GitHub Pages. It is skipped for a pre-release. You can also start it by hand under Actions.
+`.github/workflows/release.yml` notices the release and starts `.github/workflows/pages.yml`, which builds the game and puts it on GitHub Pages. You can also start "Online version" by hand under Actions, for example to go back to an older version.
 
-This needs two settings, once:
-
-1. Settings, Pages, Source: **GitHub Actions**.
-2. Settings, Secrets and variables, Actions: a secret `ANDROID_KEYSTORE` with the signing key as text (`base64 -w0 android/sideload.keystore`). Keep the key itself private. Phones only accept an update that is signed with the same key.
+This needs one setting, once: Settings, Pages, Source: **GitHub Actions**. With "Deploy from a branch", every push replaces the game with this page.
 
 ## Languages
 
@@ -39,13 +56,11 @@ The game speaks English, Dutch and German. It starts in the language of the phon
 
 ## World map
 
-`web/src/voice.js` reads the information aloud. In the app it uses the voices of the phone through `Voice.java`, because a web view cannot speak. In a browser it uses the voices of the browser.
-
 `web/src/atlas.js` draws the flat world map with a flag for every destination and drives the bus to the flag you tap. Flags and positions are listed in `web/src/places.js`. Run `node tools/worldmap.mjs` after changing that list. It redraws the borders (`worldmap.json`) and the flags (`flags.webp`).
 
 ## Sights
 
-A sight glows when the bus comes near. Driving past does nothing. Tapping it stops the bus, turns the camera, shows the information and stamps the passport. The cross closes the information, so you can look around, and a button brings it back.
+A sight glows when the bus comes near. Driving past does nothing. Tapping it stops the bus, turns the camera, shows the information and stamps the passport. The cross closes the information, so you can look around, and a button brings it back. The Listen button reads it aloud (`web/src/voice.js`) with the voices of the browser and the device.
 
 ## Add a destination
 
@@ -57,10 +72,8 @@ For a longer map with its own roads, copy `web/src/locations/egypt.js`. Its comm
 
 Either way, give every sight an `id` that no other map uses, list the map in `web/src/locations/index.js` and `web/src/places.js`, run `node tools/worldmap.mjs`, add its texts to `web/src/lang/`, then build, run `npm run postcards -- your-map`, and build again. New trees and roadside things go in `web/src/props.js`, and music themes in `web/src/audio.js`.
 
-## Before publishing
+## Good to know
 
-The game was first called Heart Bus. The app id `nl.rajeevan.heartbus` and the storage key `heart-bus` keep that name, so updates install over older versions and players keep their stamps. The app id can never change after a release on Google Play, so choose the final one before that.
-
-`sideload.keystore` is a simple key for installing the app yourself. Google Play needs a stronger one of your own.
+The game was first called Heart Bus. Progress is stored in the browser under `heart-bus`. Keep that name, or players lose their stamps.
 
 Fonts: Lilita One and Nunito (SIL Open Font License). three.js is MIT licensed. Country borders: Natural Earth (public domain). Flags: flag-icons (MIT).

@@ -1,11 +1,12 @@
 {
   "name": "tour-bus",
-  "version": "1.9.0",
+  "version": "2.0.0",
   "description": "A sightseeing bus ride",
   "scripts": {
     "build": "node build.mjs",
     "postcards": "node tools/postcards.mjs && node build.mjs",
-    "test": "node tools/ride-test.mjs"
+    "test": "node tools/ride-test.mjs",
+    "test:offline": "node tools/offline-test.mjs"
   },
   "license": "ISC",
   "dependencies": {

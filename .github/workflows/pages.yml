@@ -1,11 +1,11 @@
-# Puts the browser version on GitHub Pages. The Release workflow starts it, or you can under Actions.
+# Puts the game on GitHub Pages. The Release workflow starts it, or you can under Actions.
 name: Online version
 
 on:
   workflow_dispatch:
     inputs:
       version:
-        description: Release tag to put online, such as v1.6
+        description: Release tag to put online, such as v2.0
         required: true
 
 permissions: {}
@@ -32,7 +32,7 @@ jobs:
           node-version: 22
       - name: Build the game
         working-directory: web
-        run: npm ci && npm run build
+        run: npm ci && node tools/check-text.mjs && npm run build
       - uses: actions/upload-pages-artifact@v5
         with:
           path: web/dist

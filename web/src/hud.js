@@ -2,6 +2,7 @@ import { postcards } from 'virtual:postcards';
 import { Atlas } from './atlas.js';
 import { language, languages, t } from './i18n.js';
 import { ui } from './lang/ui.js';
+import { Install } from './install.js';
 
 // Each map has one strip of photos, in the order of its sights.
 const photos = document.createElement('style');
@@ -18,6 +19,7 @@ const ICONS = {
   pause: icon('<path d="M8 5v14M16 5v14"/>'),
   sound: icon('<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM16 9a4.500 4.500 0 0 1 0 6M18.500 6a8.500 8.500 0 0 1 0 12"/>'),
   fork: icon('<path d="M12 21v-7M12 14C12 9 6 10 5 4M12 14c0-5 6-4 7-10M2.500 6.500L5 3.500l3 2.500M16 6l3-2.500 2.500 3"/>'),
+  install: icon('<path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/>'),
   still: icon('<path d="M7 7h10v10H7z"/>'),
   close: icon('<path d="M6 6l12 12M18 6L6 18"/>'),
   info: icon('<path d="M12 11v7M12 6v.01"/>'),
@@ -34,7 +36,8 @@ export class Hud {
       <section class="screen title" data-screen="title">
         <header><h1>${bigText('Tour Bus', 'gt', 330, 84, 70, '#ffc2cf')}</h1><p data-t="title"></p></header>
         <div class="depart">
-          <button class="passport-btn" data-do="passport"></button>
+          <div class="pills"><button class="passport-btn" data-do="passport"></button>
+            <button class="passport-btn install" data-do="install" hidden>${ICONS.install}<span data-t="install"></span></button></div>
           <button class="place" data-do="atlas"></button>
           <button class="main go" data-do="start"></button>
           <button class="branch" data-do="forks">${ICONS.fork}<span data-t="fromFork"></span></button>
@@ -62,6 +65,7 @@ export class Hud {
       <section class="screen sheet" data-screen="finish"><div class="card end"></div></section>
       <section class="passport stamps" hidden><div class="card"><h2 data-t="travelPassport"></h2><p></p><ul></ul><button class="main" data-do="close" data-t="close"></button></div></section>
       <section class="passport forks" hidden><div class="card"><h2 data-t="whichRoad"></h2><p data-t="forkInfo"></p><div class="roads"></div><button class="quiet" data-do="unfork" data-t="close"></button></div></section>
+      <section class="passport howto" hidden><div class="card"><h2 data-t="installTitle"></h2><p data-t="installHow"></p><button class="main" data-do="gotIt" data-t="close"></button></div></section>
       <section class="atlas" hidden></section>
       <div class="confetti" aria-hidden="true"></div>`;
     this.$ = (q) => root.querySelector(q);
@@ -69,6 +73,7 @@ export class Hud {
       start: () => game.start(), pause: () => game.pause(), resume: () => game.resume(), title: () => game.title(),
       stop: () => game.toggleStop(), mute: () => game.toggleMute(), left: () => game.steerTo(-1), right: () => game.steerTo(1),
       listen: () => game.listen(), forks: () => this.openForks(), unfork: () => this.closeForks(), from: (b) => { this.closeForks(); game.start(b.dataset.road); },
+      install: () => { if (this.install.way === 'ask') { this.install.ask(); this.#offer(); } else this.$('.howto').hidden = false; }, gotIt: () => this.closeHowTo(),
       hide: () => this.closeCard(), info: () => game.showInfo(), speak: (b) => this.#speak(b.dataset.lang),
       region: (b) => this.atlas.region(+b.dataset.region), nearer: () => this.atlas.zoom(1.8, undefined, undefined, true), wider: () => this.atlas.zoom(1 / 1.8, undefined, undefined, true), surprise: () => this.atlas.surprise(), atlas: () => this.openAtlas(), shut: () => this.closeAtlas(), passport: () => this.openPassport(), close: () => this.closePassport(),
     };
@@ -82,8 +87,12 @@ export class Hud {
       locations, sound: game.sound, arrive: (id) => this.#travel(id),
       progress: (id) => { const all = sights.get(id), got = all.filter((q) => save.stamps.includes(q)).length; return { visited: got > 0 || id in save.best, full: got === all.length }; },
     });
-    this.relabel();
+    this.install = new Install(() => this.#offer());
+    this.relabel(); this.#offer();
   }
+  /** Shows the install button where installing is possible. */
+  #offer() { this.$('.install').hidden = !this.install.way; }
+  closeHowTo() { const p = this.$('.howto'); if (p.hidden) return false; p.hidden = true; return true; }
   /** Writes the texts that stay on screen in the chosen language. */
   relabel() {
     this.root.querySelectorAll('[data-t]').forEach((e) => { e.textContent = t(e.dataset.t); });

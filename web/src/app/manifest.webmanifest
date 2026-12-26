@@ -1,0 +1,16 @@
+{
+  "name": "Tour Bus",
+  "short_name": "Tour Bus",
+  "description": "A relaxed sightseeing bus ride through 122 countries",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#63c4f7",
+  "theme_color": "#63c4f7",
+  "categories": ["games", "kids", "travel"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

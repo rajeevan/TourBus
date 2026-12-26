@@ -1,4 +1,4 @@
-# Builds the Android app when a release is published, and asks for the online version to be updated.
+# Puts a release online when it is published.
 name: Release
 
 on:
@@ -8,49 +8,6 @@ on:
 permissions: {}
 
 jobs:
-  android:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write # to add the app to the release
-    env:
-      TAG: ${{ github.event.release.tag_name }}
-    steps:
-      - name: Read the version from the tag
-        run: |
-          version=${TAG#v}
-          if ! printf '%s' "$version" | grep -qxE '[0-9]+\.[0-9]{1,2}(\.[0-9]{1,2})?'; then
-            echo "::error::Name the tag after the version, such as v1.6 or v1.6.2. This one is '$TAG'."; exit 1
-          fi
-          echo "VERSION=$version" >> "$GITHUB_ENV"
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
-      - uses: actions/setup-java@v6
-        with:
-          distribution: temurin
-          java-version: 17
-      - name: Unpack the signing key
-        env:
-          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
-        run: |
-          if [ -z "$ANDROID_KEYSTORE" ]; then
-            echo "::error::The secret ANDROID_KEYSTORE is missing. See Releases in README.md."; exit 1
-          fi
-          printf '%s' "$ANDROID_KEYSTORE" | base64 -d > android/sideload.keystore
-      - name: Build the game
-        working-directory: web
-        run: npm ci && node tools/check-text.mjs && npm run build
-      - name: Build the app
-        working-directory: android
-        run: ./gradlew assembleRelease -PappVersion="$VERSION" --no-daemon
-      - name: Add the app to the release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          cp android/app/build/outputs/apk/release/app-release.apk "TourBus-$VERSION.apk"
-          gh release upload "$TAG" "TourBus-$VERSION.apk" --clobber
-
   online:
     if: ${{ !github.event.release.prerelease }}
     runs-on: ubuntu-latest

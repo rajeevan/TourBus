@@ -4,7 +4,7 @@ import puppeteer from 'puppeteer-core';
 // Usage: node tools/ride-test.mjs [all|touch|map ids joined by commas] [screenshot folder]
 // "touch" checks only the buttons and gestures. Several copies can run side by side with different maps.
 const [only = 'all', shots] = process.argv.slice(2);
-const b = await puppeteer.launch({ protocolTimeout: 240000, executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const b = await puppeteer.launch({ protocolTimeout: 240000, executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--allow-file-access-from-files', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const p = await b.newPage(), errors = [];
 p.on('pageerror', (e) => errors.push(e.message)); p.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
 await p.setViewport({ width: 412, height: 892, hasTouch: true, isMobile: true });
@@ -52,7 +52,7 @@ for (const [n, picks] of routes.entries()) {
 }
 assert.equal(seen.size, routes.length, 'every route is different');
 }
-// Real touches: start, steer, stop, pause, resume, Android back.
+// Real touches: start, steer, stop, pause, resume, back.
 await p.evaluate(() => game.title()); await new Promise((q) => setTimeout(q, 500));
 // The world map: every flag answers its own tap, and a tapped flag sends the bus there before the map opens.
 const frames = (n) => p.evaluate((k) => { for (let i = 0; i < k; i++) game.hud.atlas.frame(1 / 30); return [game.hud.atlas.open, game.location.id]; }, n);
@@ -110,14 +110,14 @@ await p.tap('.info'); assert.deepEqual(await info(), [true, false, true, true], 
 assert.deepEqual([await p.evaluate(() => game.back()), ...await info()], [true, false, true, true, true], 'back closes the information first');
 assert.deepEqual([await p.evaluate(() => game.back()), ...await info()], [true, false, false, false, false], 'and then drives on');
 // Reading aloud: the card and its button both start it, a second tap ends it, and closing the card or driving on does too.
-await p.evaluate(() => { window.said = []; window.AndroidVoice = { say: (...a) => said.push(a), stop: () => said.push('stop') }; game.start(); for (let i = 0; i < 4000 && !game.sight; i++) game.step(1 / 30); game.visit(); });
+await p.evaluate(() => { window.said = []; Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [], speak: (u) => said.push(u), cancel: () => said.push('stop') } }); game.start(); for (let i = 0; i < 4000 && !game.sight; i++) game.step(1 / 30); game.visit(); });
 await new Promise((q) => setTimeout(q, 700)); await p.tap('.listen');
-assert.deepEqual(await p.evaluate(() => [said.length, said[0][0].startsWith(game.visiting.name), said[0][1], game.voice.talking]), [1, true, 'en', true], 'the button reads the information aloud');
-await p.evaluate(() => onAndroidVoice(said[0][2], true)); assert.equal(await p.evaluate(() => game.voice.talking), false);
+assert.deepEqual(await p.evaluate(() => [said.length, said[0].text.startsWith(game.visiting.name), said[0].lang, game.voice.talking]), [1, true, 'en-GB', true], 'the button reads the information aloud');
+await p.evaluate(() => said[0].onend()); assert.equal(await p.evaluate(() => game.voice.talking), false);
 await p.tap('.postcard p'); assert.deepEqual(await p.evaluate(() => [said.length, game.voice.talking]), [2, true], 'so does tapping the card');
 await p.tap('.listen'); assert.deepEqual(await p.evaluate(() => [said[2], game.voice.talking]), ['stop', false], 'a second tap ends it');
 await p.tap('.listen'); await p.tap('.x'); assert.deepEqual(await p.evaluate(() => [said[4], game.voice.talking]), ['stop', false], 'closing the card ends it');
-await p.tap('.info'); await p.tap('.listen'); await p.evaluate(() => onAndroidVoice(said.at(-1)[2], false));
+await p.tap('.info'); await p.tap('.listen'); await p.evaluate(() => said.at(-1).onerror({ error: 'language-unavailable' }));
 assert.equal(await p.evaluate(() => document.querySelector('.listen').textContent), 'This phone has no English voice');
 // Starting at a fork: every road that leaves one can be chosen, and the bus takes it.
 await p.evaluate(() => game.title()); await new Promise((q) => setTimeout(q, 400));

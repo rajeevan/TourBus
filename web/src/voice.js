@@ -2,21 +2,16 @@ import { language } from './i18n.js';
 
 const ACCENTS = { en: 'en-GB', nl: 'nl-NL', de: 'de-DE' };
 
-/**
- * Reads information aloud with the voices of the phone. A web view has no voices of its own,
- * so the Android app lends its own as `AndroidVoice`. In a browser the browser speaks.
- */
+/** Reads information aloud with the voices of the browser. */
 export class Voice {
   /** `changed(talking, ok)` is called when reading starts or ends. `ok` is false when there is no voice for this language. */
   constructor(changed) {
     this.changed = changed; this.talking = false; this.turn = 0;
-    window.onAndroidVoice = (turn, ok) => this.#end(turn, ok);
   }
   say(text) {
     this.stop();
     const turn = ++this.turn, lang = language(), synth = window.speechSynthesis;
     this.talking = true; this.changed(true, true);
-    if (window.AndroidVoice) { window.AndroidVoice.say(text, lang, turn); return; }
     const voices = synth?.getVoices() ?? [], own = voices.filter((v) => v.lang.toLowerCase().startsWith(lang));
     if (!synth || (voices.length && !own.length)) { this.#end(turn, false); return; }
     // Kept on `this`, because Chrome forgets to report the end of a text that nothing holds on to.
@@ -31,7 +26,7 @@ export class Voice {
   stop() {
     if (!this.talking) return;
     this.#end(this.turn, true);
-    window.AndroidVoice ? window.AndroidVoice.stop() : window.speechSynthesis?.cancel();
+    window.speechSynthesis?.cancel();
   }
   #end(turn, ok) {
     // An earlier text may report its end after the next one has started.

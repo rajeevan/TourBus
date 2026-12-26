@@ -32,6 +32,7 @@ button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 .depart { width: min(100%, 380px); }
 .passport-btn { background: var(--cream); padding: 10px 20px; border-radius: 16px; margin-bottom: 16px; min-height: 48px; box-shadow: 0 4px 0 #cda766; }
 .passport-btn b { font-weight: 400; color: var(--heart); margin-left: 6px; }
+.pills { display: flex; justify-content: center; gap: 10px; } .install { display: flex; align-items: center; gap: 7px; background: #63b52f; color: #fff; box-shadow: 0 4px 0 #34701a; } .install[hidden] { display: none; } .install svg { width: 22px; }
 .photo { display: block; background-color: var(--sand); background-repeat: no-repeat; }
 .place { display: flex; align-items: center; gap: 14px; width: 100%; padding: 8px; margin-bottom: 14px; text-align: left; background: var(--cream); border-radius: 20px; font-size: 25px; box-shadow: 0 5px 0 #cda766; }
 .place .photo { width: 68px; height: 68px; border-radius: 13px; flex: none; }
