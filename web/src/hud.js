@@ -45,7 +45,7 @@ export class Hud {
         </div>
       </section>
       <section class="screen ride" data-screen="ride">
-        <div class="top"><div class="count">${HEART}<div class="num"></div></div>
+        <div class="top"><div class="count">${HEART}<div class="num"><b aria-hidden="true"></b><b></b></div></div>
           <div class="track" aria-hidden="true"><i></i></div></div>
         <button class="round pause" data-do="pause" data-label="pause">${ICONS.pause}</button>
         <div class="fork"><button data-do="left"></button><button data-do="right"></button></div>
@@ -128,9 +128,10 @@ export class Hud {
   }
   steered() { if (!this.hintDone) { this.hintDone = true; this.$('.hint').classList.remove('on'); } }
   setHearts(n, gold) {
-    this.$('.num').innerHTML = bigText(String(n), 'gn', 44 + 46 * String(n).length, 92, 86);
-    const c = this.$('.count');
-    if (n && c.animate) c.animate([{ transform: `scale(${gold ? 1.3 : 1.12})` }, { transform: 'scale(1)' }], { duration: 260, easing: 'ease-out' });
+    // Plain text in elements that stay: on some phones a drawing that is replaced and animated on every heart disappears.
+    for (const e of this.$('.num').children) e.textContent = n;
+    const c = this.$('.count > svg');
+    if (n && c.animate) c.animate([{ transform: `scale(${gold ? 1.35 : 1.18})` }, { transform: 'scale(1)' }], { duration: 260, easing: 'ease-out' });
   }
   setStopped(on) { this.$('.stop').textContent = t(on ? 'go' : 'stop'); this.$('.stop').classList.toggle('go', on); this.root.classList.toggle('looking', on); this.$('.hint').textContent = t(on ? 'look' : 'steer'); }
   setMuted(m) { this.root.querySelector('[data-do=mute]').innerHTML = `${m ? ICONS.muted : ICONS.sound} ${t(m ? 'soundOff' : 'soundOn')}`; }

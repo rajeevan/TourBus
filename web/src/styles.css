@@ -40,8 +40,10 @@ button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 
 .top { position: absolute; top: calc(var(--t) + 6px); left: 0; right: 0; display: flex; flex-direction: column; align-items: center; }
 .count { display: flex; align-items: center; gap: 8px; }
-.count > svg { width: 58px; filter: drop-shadow(0 3px 0 rgba(90, 10, 30, .4)); }
-.count .num .big { height: 62px; width: auto; }
+.count > svg { width: 58px; flex: none; }
+.num { display: grid; font: 400 58px/62px "Lilita One", sans-serif; padding: 0 5px; }
+.num b { grid-area: 1 / 1; font-weight: 400; color: #e2f8cd; }
+.num b:first-child { color: #1d5c23; -webkit-text-stroke: 7px #1d5c23; text-shadow: 0 4px 0 rgba(20, 50, 20, .55); }
 .track { --f: 0%; width: min(44vw, 200px); height: 12px; margin-top: 8px; border-radius: 9px; background: rgba(255, 255, 255, .75); border: 3px solid #fff; position: relative; }
 .track i { position: absolute; left: 0; top: 0; bottom: 0; width: var(--f); background: var(--orange); border-radius: 6px; }
 .round { position: absolute; width: 52px; height: 52px; border-radius: 50%; background: var(--cream); display: grid; place-items: center; box-shadow: 0 4px 0 #cda766; }

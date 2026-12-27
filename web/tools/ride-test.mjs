@@ -27,6 +27,7 @@ for (const [n, picks] of routes.entries()) {
         if (next) g.target = g.seg.project(next.x, next.z, next.s).lat;
       }
       was = f; g.step(1 / 30);
+      if (document.querySelector('.num b:last-child').textContent !== String(g.count)) wrong.push(`the counter does not show ${g.count}`);
       // Driving past a sight must not stop the bus or show anything. Tapping it must do both.
       const card = () => !!document.querySelector('.postcard.on');
       if (g.sight && !g.seen.includes(g.sight.id)) {

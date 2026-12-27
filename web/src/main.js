@@ -256,7 +256,7 @@ class Game {
       this.hearts.collect(this.activeSegments(), { x: p.x, z: p.z, dx: fx, dz: fz }, (h) => {
         this.streak = t - this.lastHeart < 1.3 ? this.streak + 1 : 0; this.lastHeart = t;
         this.count += h.gold ? GOLD_WORTH : 1;
-        this.sound.heart(this.streak, h.gold); this.hud.setHearts(this.count, h.gold); this.bus.hop();
+        this.hud.setHearts(this.count, h.gold); this.bus.hop(); this.sound.heart(this.streak, h.gold);
       });
       if (this.speed > 6 && Math.random() < dt * 22) { const o = Math.random() < 0.5 ? -1.35 : 1.35; this.hearts.dust(p.x - fx * 3.2 - fz * o, y, p.z - fz * 3.2 + fx * o); }
     }
