@@ -74,6 +74,7 @@ export class Hud {
       stop: () => game.toggleStop(), mute: () => game.toggleMute(), left: () => game.steerTo(-1), right: () => game.steerTo(1),
       listen: () => game.listen(), forks: () => this.openForks(), unfork: () => this.closeForks(), from: (b) => { this.closeForks(); game.start(b.dataset.road); },
       install: () => { if (this.install.way === 'ask') { this.install.ask(); this.#offer(); } else this.$('.howto').hidden = false; }, gotIt: () => this.closeHowTo(),
+      lookBack: () => game.lookBack(),
       hide: () => this.closeCard(), info: () => game.showInfo(), speak: (b) => this.#speak(b.dataset.lang),
       region: (b) => this.atlas.region(+b.dataset.region), nearer: () => this.atlas.zoom(1.8, undefined, undefined, true), wider: () => this.atlas.zoom(1 / 1.8, undefined, undefined, true), surprise: () => this.atlas.surprise(), atlas: () => this.openAtlas(), shut: () => this.closeAtlas(), passport: () => this.openPassport(), close: () => this.closePassport(),
     };
@@ -179,7 +180,7 @@ export class Hud {
     const colors = ['#f2385a', '#ffd54a', '#2aa7c9', '#7ccf46', '#fff'];
     this.$('.confetti').innerHTML = Array.from({ length: 70 }, (_, i) => `<i style="left:${Math.random() * 100}%;background:${colors[i % 5]};animation-delay:${Math.random() * 1.8}s;animation-duration:${2.6 + Math.random() * 2}s"></i>`).join('');
   }
-  finish({ hearts, record, seen, driven }) {
+  finish({ hearts, record, seen, driven, left }) {
     const names = this.loc.segments.filter((s) => driven.includes(s.id) && s.next.length === 1 && this.loc.segments.some((o) => o.next.length > 1 && o.next.includes(s.id))).map((s) => s.name);
     const missed = this.loc.sights.length - this.loc.sights.filter((s) => this.save.stamps.includes(s.id)).length;
     this.$('.end').innerHTML = `
@@ -187,9 +188,10 @@ export class Hud {
       <div class="result">${this.map(driven)}<div><div class="hearts">${HEART}<b>${hearts}</b></div>${record ? `<p class="tag">${t('best')}</p>` : ''}<p>${t(seen.length === 1 ? 'visited1' : 'visited', { n: seen.length })}</p><p>${esc(t('byWay', { roads: names.join(` ${t('and')} `) }))}</p></div></div>
       <p class="next">${esc(missed ? t(missed === 1 ? 'waiting1' : 'waiting', { n: missed }) : t('full', { place: this.loc.name }))}</p>
       <button class="main" data-do="atlas">${t('whereNext')}</button>
+      ${left ? `<button class="quiet" data-do="lookBack">${ICONS.info}<span>${esc(t('lookLast', { name: left.name }))}</span></button>` : ''}
       <button class="branch" data-do="forks">${ICONS.fork}<span>${t('otherRoad')}</span></button>
       <button class="quiet" data-do="start">${t('again')}</button>
-      <button class="quiet" data-do="passport">${t('seePassport')}</button>
+      ${left ? '' : `<button class="quiet" data-do="passport">${t('seePassport')}</button>`}
       <button class="quiet" data-do="title">${t('toStart')}</button>`;
     this.show('finish');
   }

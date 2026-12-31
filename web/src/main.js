@@ -83,7 +83,7 @@ class Game {
     this.hearts.points.material.uniforms.px.value = (h * this.ratio) / (2 * Math.tan((this.camera.fov * Math.PI) / 360));
   }
   reset() {
-    Object.assign(this, { seg: this.world.network.start, s: 12, lat: 0, target: 0, speed: 0, side: 0, count: 0, streak: 0, lastHeart: 0, stopped: false, sight: null, visiting: null, yaw: 0, finishTime: 0, slope: 0 });
+    Object.assign(this, { seg: this.world.network.start, s: 12, lat: 0, target: 0, speed: 0, side: 0, count: 0, streak: 0, lastHeart: 0, stopped: false, sight: null, visiting: null, yaw: 0, finishTime: 0, rest: 0, slope: 0 });
     this.driven = [this.seg.id]; this.travelled = 0; this.seen = [];
     this.look.yaw = this.look.pitch = 0; this.camHeading = null;
     this.hearts.reset(); this.glow.clear();
@@ -106,6 +106,7 @@ class Game {
   toggleStop() {
     this.stopped = !this.stopped;
     this.hud.setStopped(this.stopped);
+    if (!this.stopped && this.finishTime) this.rest = 2;
     if (!this.stopped && this.visiting) {
       // Hand the view over smoothly from the sight back to the road.
       this.visiting = null; this.hud.closeCard();
@@ -213,10 +214,18 @@ class Game {
     }
     if (ending && this.state === 'ride' && !this.finishTime) {
       this.finishTime = this.time; this.sound.fanfare(); this.hud.confetti();
-      if (this.stopped) this.toggleStop();
+      this.rest = this.seen.includes(this.lastSight?.id) ? 4.6 : 9; // time to tap the last sight
     }
-    if (this.finishTime && this.state === 'ride' && this.time - this.finishTime > 4.6) this.#finish();
+    // The result waits while somebody is reading or looking around.
+    if (this.finishTime && this.state === 'ride' && !this.stopped && (this.rest -= dt) < 0) this.#finish();
   }
+  /** The sight beyond the finish line. It can be visited for as long as the bus stands there. */
+  get lastSight() {
+    const end = this.location.segments.find((q) => !q.next.length).id;
+    return this.location.sights.filter((q) => q.on === end).sort((a, b) => b.span[1] - a.span[1])[0];
+  }
+  /** From the result back to the parked bus, to tap the last sight after all. */
+  lookBack() { if (this.state === 'finish') { this.state = 'ride'; this.hud.show('ride'); if (!this.stopped) this.toggleStop(); } }
   #finish() {
     this.state = 'finish';
     const id = this.location.id, before = save.best[id] || 0;
@@ -224,14 +233,14 @@ class Game {
     const key = `${id}:${this.driven.join('>')}`;
     if (!save.routes.includes(key)) save.routes.push(key);
     store.write(save);
-    this.hud.finish({ hearts: this.count, record: this.count > before && before > 0, seen: this.seen, driven: this.driven });
+    this.hud.finish({ hearts: this.count, record: this.count > before && before > 0, seen: this.seen, driven: this.driven, left: this.lastSight && !this.seen.includes(this.lastSight.id) ? this.lastSight : null });
   }
   #sights(p) {
-    const y = -p.z, now = this.location.sights.find((q) => q.on === this.seg.id && y > q.span[0] && y < q.span[1]);
+    const y = -p.z, now = this.location.sights.find((q) => q.on === this.seg.id && y > q.span[0] && (y < q.span[1] || q === this.lastSight));
     const next = this.visiting ?? (this.state === 'ride' && now ? now : null);
     if (next !== this.sight) {
       this.sight = next;
-      if (next) { this.sound.shimmer(); this.hud.sightNear(!save.stamps.length); } else this.hud.sightNear(false);
+      if (next) { this.sound.shimmer(); this.hud.sightNear(!save.stamps.length || next === this.lastSight && !this.seen.includes(next.id)); } else this.hud.sightNear(false);
     }
     // Light it up until it has been visited on this ride.
     this.glow.set(next && !this.visiting && !this.seen.includes(next.id) ? this.world.landmarkFor(next) : null);

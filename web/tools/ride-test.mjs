@@ -47,12 +47,34 @@ for (const [n, picks] of routes.entries()) {
     }
     return { state: g.state, route: g.driven.join('>'), place: g.world.location.id, time: Math.round(g.finishTime ? g.travelled / 15 : 0), hearts: g.count, taps, wrong, jump: +jump.toFixed(2), off: +off.toFixed(1), blocked };
   }, picks);
+  // The last sight answers taps after the finish line, and again from the result.
+  const end = await p.evaluate(() => {
+    const g = game, id = g.lastSight.id, run = (s) => { for (let i = 0; i < s * 30; i++) g.step(1 / 30); }, out = [];
+    if (!document.querySelector('.end [data-do=lookBack]')) g.seen = g.seen.filter((q) => q !== id);
+    g.lookBack(); run(1); g.render();
+    let taps = 0; for (let y = 60; y < innerHeight - 100; y += 12) for (let x = 10; x < innerWidth; x += 12) if (g.glow.hit(x, y, g.camera, innerWidth, innerHeight)) taps++;
+    out.push(g.state, g.sight?.id === id, taps > 60);
+    g.visit(); run(20); out.push(g.state, g.visiting?.id === id && g.seen.includes(id), !!document.querySelector('.postcard.on'));
+    g.toggleStop(); run(3); out.push(g.state, !document.querySelector('.end [data-do=lookBack]'));
+    return out;
+  });
+  assert.deepEqual(end, ['ride', true, true, 'ride', true, true, 'finish', true], `the last sight of ${place} can be tapped at the finish`);
   console.log(JSON.stringify(r)); seen.add(r.route);
   assert.equal(r.state, 'finish'); assert.deepEqual(r.wrong, []); assert.ok(r.jump < 1.2, 'bus moves smoothly'); assert.ok(r.off < 0, 'bus stays on the road'); assert.equal(r.blocked, 0);
   if (shots && n === 0) { await p.evaluate(() => game.render()); await new Promise((q) => setTimeout(q, 900)); await p.screenshot({ path: `${shots}/finish-${place}.jpg`, type: 'jpeg' }); await p.tap('.end [data-do=passport]'); await new Promise((q) => setTimeout(q, 300)); await p.screenshot({ path: `${shots}/passport-${place}.jpg`, type: 'jpeg' }); assert.equal(await p.evaluate(() => game.back()), true); }
 }
 assert.equal(seen.size, routes.length, 'every route is different');
 }
+// Without a tap before the line, the bus waits a while after it. Opening the last sight there holds the result back.
+assert.deepEqual(await p.evaluate(() => {
+  const g = game; g.start(); const out = [], last = g.lastSight; g.seg = g.world.network.byId.get(last.on); g.s = g.location.finishAt - 5; g.speed = 15;
+  while (!g.finishTime) g.step(1 / 30);
+  for (let i = 0; i < 30 * 6; i++) g.step(1 / 30);
+  out.push(g.state, g.sight === last); g.visit(); for (let i = 0; i < 30 * 30; i++) g.step(1 / 30);
+  out.push(g.state, !!document.querySelector('.postcard.on')); g.toggleStop(); for (let i = 0; i < 90; i++) g.step(1 / 30);
+  out.push(g.state); g.start(); g.seg = g.world.network.byId.get(last.on); g.s = g.location.finishAt - 1; g.speed = 15; g.step(1 / 30); g.visit(); for (let i = 0; i < 90; i++) g.step(1 / 30);
+  out.push(g.finishTime > 0, !!document.querySelector('.postcard.on')); return out;
+}), ['ride', true, 'ride', true, 'finish', true, true], 'the last sight stays open around the finish line');
 // Real touches: start, steer, stop, pause, resume, back.
 await p.evaluate(() => game.title()); await new Promise((q) => setTimeout(q, 500));
 // The world map: every flag answers its own tap, and a tapped flag sends the bus there before the map opens.

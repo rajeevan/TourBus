@@ -23,7 +23,7 @@ button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 .main small { display: block; font: 800 15px "Nunito", sans-serif; }
 .main:active, .stop:active, .round:active { transform: translateY(4px); box-shadow: none; }
 .quiet { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 48px; background: none; color: var(--teal-deep); }
-.quiet svg { width: 24px; }
+.quiet svg { width: 24px; flex: none; }
 
 .title { display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: calc(var(--t) + 26px) 22px calc(var(--b) + 6px); text-align: center; }
 .title .big { width: min(86vw, 400px); }
